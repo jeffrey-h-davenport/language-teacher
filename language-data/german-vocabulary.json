@@ -1074,12 +1074,13 @@
     {
       "id": "a2f5c8e7-c3c9-4e90-ac7a-9dddd9c24dfa",
       "part-of-speech": "verb",
-      "english": "accomplish",
+      "english": "to reach, to achieve",
       "german": "erreichen",
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "attain"
     },
     {
       "id": "71feb617-5c48-4a1c-aaa0-8674f2e39ba7",
@@ -1925,12 +1926,13 @@
     {
       "id": "d7417243-07b8-4624-9c3b-63f11a1b5752",
       "part-of-speech": "verb",
-      "english": "accomplish",
+      "english": "to manage, to get done; to create",
       "german": "schaffen",
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "attain"
     },
     {
       "id": "9c6753dd-79b9-4a78-845f-ebb937e40945",
@@ -7907,6 +7909,7 @@
       "gender": "neuter",
       "plural": "Krankenhäuser",
       "cefr": "A1",
+      "morphology": "kranken (sick) + Haus (house)",
       "register": [
         "All"
       ],
@@ -11636,6 +11639,7 @@
       "gender": "masculine",
       "plural": "Flughäfen",
       "cefr": "A1",
+      "morphology": "Flug (flight) + Hafen (harbor)",
       "register": [
         "All"
       ],
@@ -13079,7 +13083,7 @@
       "register": [
         "All"
       ],
-      "image": "live"
+      "image": "home"
     },
     {
       "id": "10d0c6fb-5905-4b9b-9521-e2450de92c41",
@@ -33583,6 +33587,7 @@
       "gender": "masculine",
       "plural": "Kühlschränke",
       "cefr": "A1",
+      "morphology": "kühl (cool) + Schrank (cupboard)",
       "register": [
         "All"
       ],

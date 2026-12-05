@@ -1671,7 +1671,8 @@
       "ipa": "[heːlt]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "completely"
     },
     {
       "id": "1ee05b01-5675-463d-9e46-443879dac2b6",
@@ -4374,7 +4375,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[²ɡanska]"
+      "ipa": "[²ɡanska]",
+      "image": "quite"
     },
     {
       "id": "8da40692-bc28-4605-8e6e-7e1439ac096b",
@@ -5689,7 +5691,8 @@
       "ipa": "[noː]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "attain"
     },
     {
       "id": "7c7d423d-a519-4948-8001-9806947d6bdc",
@@ -6130,14 +6133,14 @@
     {
       "id": "5526e33e-97c4-46c4-825f-b67e9fcfc9cd",
       "part-of-speech": "verb",
-      "english": "to live (reside)",
+      "english": "to reside",
       "swedish": "bo",
       "cefr": "A1",
       "ipa": "[buː]",
       "register": [
         "All"
       ],
-      "image": "live"
+      "image": "home"
     },
     {
       "id": "63ea45b8-9bec-43fe-b878-6e8138d66173",
@@ -8638,7 +8641,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[fɵlt]"
+      "ipa": "[fɵlt]",
+      "image": "completely"
     },
     {
       "id": "c15cc711-ce3d-4740-881d-0094300d02a4",
@@ -10724,13 +10728,14 @@
     {
       "id": "87ee3df4-6a20-4057-aca8-d9e6b67b52b6",
       "part-of-speech": "verb",
-      "english": "to manage",
+      "english": "to succeed, to manage (to)",
       "swedish": "lyckas",
       "cefr": "A2",
       "register": [
         "All"
       ],
-      "ipa": "[²lʏkːas]"
+      "ipa": "[²lʏkːas]",
+      "image": "attain"
     },
     {
       "id": "abd24ea6-1c76-4766-a826-47325ed51585",
@@ -11565,6 +11570,7 @@
       "swedish": "sjukhus",
       "cefr": "A1",
       "ipa": "[²ɧʉːkˌhʉːs]",
+      "morphology": "sjuk (sick) + hus (house)",
       "register": [
         "All"
       ],
@@ -12309,7 +12315,7 @@
     {
       "id": "bf642794-2def-4939-9ce3-f4bd06d79079",
       "part-of-speech": "pronoun",
-      "english": "their",
+      "english": "their, theirs",
       "swedish": "deras",
       "cefr": "A1",
       "ipa": "[ˈdeːras]",
@@ -12658,6 +12664,7 @@
       "gender": "common",
       "plural": "flygplatser",
       "ipa": "[²flyːɡˌplats]",
+      "morphology": "flyg (flight) + plats (place)",
       "register": [
         "All"
       ],
@@ -13879,7 +13886,7 @@
     {
       "id": "0d882992-39d1-4ead-b1ee-5fd8c278b557",
       "part-of-speech": "pronoun",
-      "english": "her (possessive)",
+      "english": "her, hers",
       "swedish": "hennes",
       "cefr": "A1",
       "ipa": "[²hɛnːɛs]",
@@ -14591,10 +14598,11 @@
     {
       "id": "52c6bdf2-5601-44db-82da-d35dfb6191e9",
       "part-of-speech": "pronoun",
-      "english": "my",
+      "english": "my, mine",
       "swedish": "min",
       "cefr": "A1",
       "ipa": "[mɪnː]",
+      "context": "mitt with ett-words, mina with plurals",
       "register": [
         "All"
       ],
@@ -14603,7 +14611,7 @@
     {
       "id": "dcb3dde1-629d-4d2f-a12a-33d373da7c2e",
       "part-of-speech": "pronoun",
-      "english": "my (plural)",
+      "english": "my, mine (plural)",
       "swedish": "mina",
       "cefr": "A1",
       "ipa": "[²miːna]",
@@ -14779,10 +14787,11 @@
     {
       "id": "eeaedaf2-e4c8-45b8-9e08-5dc8db13b23b",
       "part-of-speech": "pronoun",
-      "english": "our",
+      "english": "our, ours",
       "swedish": "vår",
       "cefr": "A1",
       "ipa": "[voːr]",
+      "context": "vårt with ett-words, våra with plurals",
       "register": [
         "All"
       ],
@@ -14791,7 +14800,7 @@
     {
       "id": "eacde256-d567-4b7b-9e40-278da1ab0226",
       "part-of-speech": "pronoun",
-      "english": "our (plural)",
+      "english": "our, ours (plural)",
       "swedish": "våra",
       "cefr": "A1",
       "ipa": "[²voːra]",
@@ -15151,6 +15160,7 @@
       "gender": "neuter",
       "plural": "kylskåp",
       "ipa": "[²ɕyːlˌskoːp]",
+      "morphology": "kyl (cool) + skåp (cupboard)",
       "register": [
         "All"
       ],
@@ -16295,10 +16305,11 @@
     {
       "id": "0341d201-5e8e-4377-93a6-58e6ced10b2e",
       "part-of-speech": "pronoun",
-      "english": "your",
+      "english": "your, yours",
       "swedish": "din",
       "cefr": "A1",
       "ipa": "[dɪnː]",
+      "context": "ditt with ett-words, dina with plurals",
       "register": [
         "All"
       ],
@@ -16307,7 +16318,7 @@
     {
       "id": "efbe3067-308b-449b-b20f-bbda7ff0f2ea",
       "part-of-speech": "pronoun",
-      "english": "your (plural)",
+      "english": "your, yours (plural)",
       "swedish": "dina",
       "cefr": "A1",
       "ipa": "[²diːna]",
@@ -16319,10 +16330,11 @@
     {
       "id": "7a2d4598-6bbc-414b-9dfe-8a3bafd9de23",
       "part-of-speech": "pronoun",
-      "english": "your (plural owners)",
+      "english": "your, yours (plural owners)",
       "swedish": "er",
       "cefr": "A1",
       "ipa": "[eːr]",
+      "context": "ert with ett-words, era with plurals",
       "register": [
         "All"
       ],
@@ -16331,7 +16343,7 @@
     {
       "id": "39db4f39-5d64-4ebc-81b5-743b96dad06f",
       "part-of-speech": "pronoun",
-      "english": "your (plural owners, plural)",
+      "english": "your, yours (plural owners, plural)",
       "swedish": "era",
       "cefr": "A1",
       "ipa": "[²eːra]",

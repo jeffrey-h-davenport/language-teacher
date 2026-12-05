@@ -1,5 +1,191 @@
 # Changelog
 
+## 0.80.2 — 2026-12-05
+- Finnish word parts for 13 more compounds that the Wiktionary pass missed: isovanhemmat "iso (big) + vanhemmat (parents)", lohikäärme, mielihyvin, ilmiselvästi, lääketieteellinen, pääosin, pääepäilty, kilometri, radioaktiivinen, valtameri, arkkipiispa, sivuvaikutus, elinikäinen
+- Fixed parts for lapsenlapsi "lapsen (child's) + lapsi (child)" and kymppitonni "tonni (grand, thousand)"
+
+## 0.80.1 — 2026-12-04
+- New "like this / like that" picture (ainsi, así, näin): one person does jumping jacks, a second points at them while copying the move, and a third stands still, waiting to be shown
+
+## 0.80.0 — 2026-12-04
+- Word parts for 777 Finnish compounds, taken from Wiktionary etymologies and glossed in English, e.g. lentokenttä "lento (flight) + kenttä (field)", puheenjohtaja "puheen (of talk) + johtaja (leader)", epävakaa "epä- (un-, not) + vakaa (stable)"
+  - Genitive first parts are shown as they appear in the word (veren, maailman, perheen); prefixes and linking letters are labeled
+  - Removed word parts from the single-root words sairaala and kultaseni
+
+## 0.79.0 — 2026-12-04
+- Finnish B2–C2 cleanup, finishing the whole Finnish list
+  - All 2,026 contexts at B2 and above sorted: scraped definitions removed; grammar notes moved to Grammar; true contexts kept only where they tell senses apart (music notes, kruuna/klaava "in coins", in "in fashion", jaa, normaali). Finnish now has 14 contexts in all
+  - Glosses tidied across 540 entries: grammar taken out of the English ("[with illative ‘in’]"), lists cut to the main senses, Latin species names dropped, American spelling (color, program, -ize…)
+  - Homographs: 70 words that are also a form of a common word got a note saying so ("also a form of kirja, book (partitive plural)")
+  - B2 reviewed word by word: lasku now "bill, invoice", kuulua "to belong", sopia "to agree", tylsä "boring", kappale "song", kyttä "cop", mahtaa "I wonder", perin "very", märkä "wet"; 45 junk entries moved to C1–C2
+  - C1–C2: 252 overlong or wrong glosses rewritten, e.g. vanhanaikainen "old-fashioned" (was "the oldest trick in the book"), nolo "embarrassing" (was a card-game bid), moro "hi!" (was "gravel"), luominen "creation" (was "having many moles"), lukio "upper secondary school"
+
+## 0.78.3 — 2026-12-04
+- Finnish B1 cleanup
+  - All 170 contexts sorted: definitions removed, examples and usage moved to Notes, grammar moved to Grammar; true contexts kept only for the music notes (c, d, e, b), jaa ("in voting") and normaali ("in geometry")
+  - Main meanings added: kääntää "to translate", laskea "to count", puhelu "phone call" (was "talk"), rikki "broken" (was only "sulfur"), selvitä "to get through, survive", joutua "to have to; to end up", muistuttaa "to resemble", erota "to divorce", alus "vessel, ship", kiireinen "busy", jätkä "guy", henki "life; spirit", pyhä "holy", täyttää "to turn (an age)", malja "toast"
+  - Junk homographs moved out of B1 (to C1–C2), with a note on the everyday word: sanoja ("words"), poikia ("boys"), aikoja ("times"), suuria, pieniä, kesti, lähetä, lähetin, hanki, riitti, sulje, myy, mulla, menemään, puolen, oppinut, panna, täysi; military and police ranks (luutnantti, majuri, kersantti, komentaja, komisario) to B2
+  - Grammar taken out of glosses (kiinnostunut, nauttia, syytön, valehdella, kyllästynyt, syyttää…) and long glosses shortened
+
+## 0.78.2 — 2026-12-04
+- Finnish A2 cleanup
+  - All 91 contexts sorted: definitions removed, examples and usage moved to Notes, grammar moved to Grammar; one true context kept (a: "in music")
+  - Main meanings added where the scraped gloss missed them: kannattaa "to be worth it", saattaa "may, might", päättää "to decide", vaikuttaa "to seem", kestää "to last, take (time)", lähde "source", olo "feeling", ääni "voice", puoli "half; side"
+  - Junk homographs moved out of A2 (to B1–C2), each with a note on the everyday word it's mistaken for: etsin, kerroin, pidin, lasta (also the partitive of lapsi), otin, viestin, verta, käynyt, mentävä, sepä, tom, henry, ammu, saatava, hra; kenraali, eversti, oikoluku and pitkä ("a pint") to B2, jätti to B1
+  - Long scraped glosses shortened (mitenkään, mahdollisuus, loistava, laita…), grammar taken out of glosses (ylpeä, kiittää, taitaa), and word parts added for kultaseni, eteenpäin, sairaanhoitaja, koulumatka, oikoluku, ohjelmistoyritys
+  - Notes on look-alikes: noita (also "those"), kuu (also "month"), kuusi (also "six"), alusta (also "from the beginning"), soitin and jätti (also verb forms)
+
+## 0.78.1 — 2026-12-04
+- New picture for "ready" (valmis, klar, redo, fertig, prêt, listo): "ready, set, go", a sprinter crouched at the start line, with the first of three starting lights lit
+
+## 0.78.0 — 2026-12-04
+- Notes: a new vocabulary field for examples and usage ("pidän kahvista: I like coffee", "in speech often mä"). Word cards show notes with the meaning; on the quiz card they appear once you've answered, so they're never a hint. The word editor has a Notes field, and Browse can show Notes and Word Parts columns
+- The context field is back to its purpose, telling apart the senses of a word with several meanings; the editor's placeholder says so
+- Finnish A1 cleanup of all 121 contexts:
+  - 31 dictionary definitions removed ("perceive with the eyes" for nähdä, "month" for the months, "adult male human being" for mies…)
+  - examples and usage notes moved to Notes
+  - case government moved to Grammar ("follows the genitive" for kanssa, läpi, jälkeen; "takes the partitive" for ilman; "the genitive of minä" for minun…)
+  - one true context kept: tohtori "as a title"
+
+## 0.77.0 — 2026-12-04
+- Word parts: words built from several roots can carry a "morphology" field in the vocabulary, e.g. yläpuolella = ylä (upper) + puole (side) + -lla (on, at)
+  - Word cards (new words and Review) show the parts with the meaning, each part over its English
+  - On the quiz card they're behind "Show word parts (hint)"; opening them before answering counts as a hint, and they show by themselves once you've answered
+  - The word editor has a "Word parts" field
+  - Filled in so far: Finnish yläpuolella, lentokone, lentokenttä, jääkaappi, sairaala; German Krankenhaus, Flughafen, Kühlschrank; Swedish sjukhus, flygplats, kylskåp
+
+## 0.76.0 — 2026-11-30
+- Check-ups: learned words now come back now and then to make sure they haven't been forgotten
+  - About one question in seven goes to a learned word whose check-up is due, most overdue first; with none due, sessions are unchanged
+  - Each check-up passed pushes the next one further out: 3 days after learning, then 1 week, 2 weeks, 1 month, 3 months, 6 months
+  - A wrong answer sends the word back to the start (0 points, not learned), so it returns later with its study card like a new word
+  - Answering correctly after opening a hint doesn't count as passing; the check-up comes around again
+  - Check-up questions carry a "🔁 Check-up" badge, and the session summary shows how many were remembered or forgotten
+  - Words already learned, or marked learned in bulk, get a first check-up spread over the next 3–30 days
+  - The schedule is kept in your progress file
+
+## 0.75.2 — 2026-11-29
+- French: the noun précis now reads "summary, synopsis" (its meaning no longer repeats the word itself)
+
+## 0.75.1 — 2026-11-28
+- Swedish: bo now reads "to reside"
+- Swedish bo and German wohnen now use the person-in-a-house picture (as French habiter does) instead of the heartbeat picture for "to be alive"
+
+## 0.75.0 — 2026-11-28
+- Memory hooks: write your own way to remember a word ("💡 Add a memory hook") on the quiz card or on a word card (new words and Review)
+  - Hooks are yours: they're saved in your progress file, not the vocabulary, so content updates never touch them
+  - On the quiz card a saved hook stays hidden behind "💡 Show my memory hook (hint)"; opening it before answering counts as a hint (a correct answer earns no point), and it shows by itself once you've answered
+  - On word cards it appears with the meaning, with an Edit link; save it empty to remove it. ⌘↩ saves, Esc cancels
+
+## 0.74.2 — 2026-11-28
+- Finnish: tästä split into "from here" (adverb, with a note on how it differs from täältä) and a new entry "about this" (pronoun)
+
+## 0.74.1 — 2026-11-28
+- New picture for "enough" (riittää, nog, genug, assez, bastante): a height-requirement measuring stick, with a short child below the line and a child who just reaches it
+
+## 0.74.0 — 2026-11-28
+- Word cards (new words and Review) reveal in stages: first the word and its pronunciation, then the picture about a second later, then the meaning, grammar and context, so there's a moment to guess first
+  - Click the card, or press Next, to show everything at once; on a card still revealing, Next shows the meaning rather than skipping it
+  - Going Back to a card you've already seen shows it whole
+  - Honors the Mac's "Reduce motion" setting (fades only, no sliding)
+
+## 0.73.6 — 2026-11-28
+- Spanish: "toma" now reads "taking"
+
+## 0.73.5 — 2026-11-28
+- Spanish: "toma" now reads just "conquest"
+
+## 0.73.4 — 2026-11-27
+- French: "et alors" now reads "and...?"
+
+## 0.73.3 — 2026-11-27
+- French: "ah bon" now reads "oh really!"
+
+## 0.73.2 — 2026-11-27
+- Inflections quiz: the left column (the kinds of form) is now shuffled too, not just the forms on the right
+
+## 0.73.1 — 2026-11-27
+- Inflections quiz: case forms are labeled with an English phrase instead of the case name; hover a label to see the case name
+  - Finnish: "of the house" (genitive), "some of the house" (partitive), "in", "out of", "into", "on", "off", "onto", "as" and "becoming the house", and the plural "the houses"; adjectives read "the good one(s)"; personal and demonstrative pronouns use "me", "us", "this", "these"…
+  - Czech uses the forms' own English ("of the house", "to the house", "about the house", "with the houses"), shortened where the scraped gloss ran long; if two forms of a word would read the same, the case name is added
+  - Verb forms keep their labels ("present · we")
+
+## 0.73.0 — 2026-11-27
+- Inflections quiz for Finnish: 616 A1 and A2 words now carry their forms (12,334 in all), taken from Wiktionary's inflection tables
+  - Nouns, adjectives and pronouns: the nominative plural and ten cases in singular and plural (genitive, partitive, inessive, elative, illative, adessive, ablative, allative, essive, translative); adjectives also comparative and superlative
+  - Verbs: present, past and conditional for all six persons
+  - Personal pronouns keep their own number (minä has singular forms, me plural); numbers keep singular forms
+  - Words that are already forms (minun, mitä), never change (viime, pikku) or are plural-only (vanhemmat, vaatteet) have no forms to practice
+- As with Czech, a Finnish word now counts as learned once its meaning and all its forms are learned
+
+## 0.72.4 — 2026-11-27
+- Pictures: "to help" is now a person kneeling at a car's wheel with a wrench, changing the tire, while the car's owner stands by
+
+## 0.72.3 — 2026-11-27
+- Pictures: the dial now has three steps. "Quite" is turned about two-thirds of the way up, "very" about 85%, and the new "completely, totally" all the way up; each fills its scale only to the needle
+- "Completely" is used for Finnish aivan and kokonaan, French totalement and entièrement, Spanish completamente and totalmente, Swedish helt and fullt, and Czech úplně, zcela, naprosto and plně
+
+## 0.72.2 — 2026-11-27
+- New picture: "quite, pretty" — the "very" dial turned about two-thirds of the way up, with the scale filled only to the needle. Used for Finnish ihan and melko, Swedish ganska, Czech docela and celkem, and French plutôt; "very" keeps the dial turned all the way up
+- Finnish ihan now reads "quite, pretty; totally" (ihan hyvä: pretty good) and aivan "completely, quite; exactly" (aivan oikein: exactly right)
+
+## 0.72.1 — 2026-11-27
+- New picture: "what's new?" (Finnish mitä on uutta?) — two people talking, the question bubble holding a "?" and the sparkles of "new". The other new A1 phrases use existing pictures: hei hei (goodbye), paljon kiitoksia (thanks), terve (hello)
+
+## 0.72.0 — 2026-11-27
+- Finnish greetings and courtesy phrases: added mitä on uutta? (what's new?), hei hei (bye-bye), paljon kiitoksia (thank you very much), pikaisiin näkemiin (see you soon), ei kestä kiittää (don't mention it), antaa anteeksi (to forgive), pyytää anteeksi (to apologize), pyydän anteeksi (I apologize), älkää unohtako (don't forget!), eipä tietenkään (of course not!) and olen samaa mieltä (I agree)
+- Updated: hyvää päivää also "good afternoon"; terve "hi; cheers" is A1; hyvästi is the interjection "farewell"; tervehtiä "to greet, to say hello" and hyvästellä "to say goodbye" are A2; ole hyvä notes its "please" use (Ole hyvä ja istu); riittää notes "Riittää!: That's enough!"
+
+## 0.71.9 — 2026-11-26
+- Pictures: the banana in the "fruit" bowl is replaced by a pineapple, with its leafy crown and crosshatched skin, between the apple and the pear
+
+## 0.71.8 — 2026-11-26
+- Pictures: "fruit" is now a fruit bowl holding an apple and a pear, with a banana arching across the top
+
+## 0.71.7 — 2026-11-26
+- Pictures: in "right away, immediately" the timeline marker now lands right at the person's feet, so it no longer looks like "soon", whose marker stays a stretch ahead
+
+## 0.71.6 — 2026-11-26
+- Pictures: "poor" now contrasts a person beside tall stacks of coins and bills with a person holding a single coin, who is circled
+
+## 0.71.5 — 2026-11-26
+- Pictures: "only, just" is now one person let in through a lit doorway (✓) while three faded people wait outside (✗), showing inclusion and exclusion
+
+## 0.71.4 — 2026-11-26
+- Finnish: selvä is split into two entries, the interjection "okay, got it" (selvä!, with the got-it picture) and the adjective "clear, obvious" (with the clear picture)
+
+## 0.71.3 — 2026-11-26
+- Pictures: "thirst" is now a sweating person running toward a drinking fountain, reaching for its arc of water
+
+## 0.71.2 — 2026-11-26
+- Pictures: "lemon" is now a whole lemon with its knobbed tip and mottled skin (no stem), plus a cut half showing the rind, pith, segments and seeds
+
+## 0.71.1 — 2026-11-26
+- Pictures: "their, theirs" now shows two people talking (facing each other, with speech bubbles) who both point at another pair holding a box together farther back
+
+## 0.71.0 — 2026-11-24
+- Pronunciation: in languages where p, t and k are unaspirated (no puff of air, unlike English), they now carry the IPA unaspirated mark ˭, as a reminder: Finnish kauppa [ˈk˭ɑu̯p˭ːɑ], Spanish peso [ˈp˭eso], Czech tak [ˈt˭ak˭]. Applies to French, Spanish, Italian, Portuguese, Finnish, Czech, Polish, Russian, Ukrainian, Serbo-Croatian, Romanian, Dutch, Hungarian, Indonesian, Hindi, Bengali and Marathi; not to affricates (ts, t͡s, tɕ) or to sounds already marked aspirated (Hindi kʰ). German, Swedish and the other languages that aspirate like English are unchanged
+
+## 0.70.7 — 2026-11-24
+- Finnish possessives now read "my, mine", "your, yours", "his, her, hers", "our, ours", "their, theirs", with a note naming the pronoun each is the genitive of (teidän: genitive of te)
+- Swedish possessives get the same "my, mine"-style meanings, with notes on their ett-word and plural forms (min, mitt, mina)
+
+## 0.70.6 — 2026-11-22
+- New picture: "attain, achieve" is a climber at the summit of a mountain beside a planted flag. Used for Spanish conseguir, French atteindre and réussir, German erreichen and schaffen, Finnish saavuttaa and onnistua, Swedish nå and lyckas
+- Plainer meanings for conseguir ("to achieve, to get; to manage to"), erreichen ("to reach, to achieve"), schaffen ("to manage, to get done; to create"), saavuttaa ("to reach, to achieve") and lyckas ("to succeed, to manage (to)")
+
+## 0.70.5 — 2026-11-22
+- Pictures: the English tooltip now appears when hovering anywhere over a picture, including the large picture at the top of a question (before, only the drawn lines triggered it)
+
+## 0.70.4 — 2026-11-22
+- Pictures: every picture choice now shows its English on hover, not just the right answer
+
+## 0.70.3 — 2026-11-22
+- Pictures: hovering over a picture shows its English word, in the quiz (prompt and picture choices) and on new-word cards
+
+## 0.70.2 — 2026-11-22
+- Pictures: "time, occasion" (fois, Mal, vez, kerta, gång) is now a clock with dotted arrows pointing to three moments on a timeline; the number 3 is gone
+
 ## 0.70.1 — 2026-11-22
 - Czech A1 and A2 cleanup
   - Core words that were scraped with a rare meaning now have the everyday one: jak "how" (was "yak", with yak case forms), jen "only" (was "yen"), moc "very, a lot" (was "power"), bez "without" (was the elder plant), líto "sorry" (was a dialect word for summer), třeba "maybe; needed" (was "a pagan offering"), dál "further; come in!", no "well; yeah", aha "I see" (was "toilet"), druh "kind, type" (was "companion")

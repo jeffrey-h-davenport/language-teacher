@@ -1,4 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path class="pic-accent" d="M14 52c6-18 24-28 40-26s30 12 32 26c-6 16-22 24-40 22S16 64 14 52z"/>
-  <path d="M14 52l-6-2M86 52l6-2" stroke-width="3"/>
+  <g transform="rotate(-18 38 36)">
+    <path class="pic-accent" d="M8 36c0-12 14-20 30-20s27 8 30 16c4 0 9 3 9 5s-5 5-9 5c-3 7-14 15-30 15S8 47 8 36z" stroke-width="2.5"/>
+    <circle cx="18" cy="30" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="26" cy="24" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="34" cy="30" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="44" cy="24" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="52" cy="30" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="60" cy="28" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="22" cy="40" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="30" cy="44" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="40" cy="38" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="50" cy="42" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="58" cy="38" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="36" cy="48" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="46" cy="48" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="14" cy="36" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+    <circle cx="64" cy="34" r="1.1" fill="#fff" stroke="none" opacity="0.8"/>
+  </g>
+  <circle class="pic-accent" cx="64" cy="66" r="27" stroke-width="2.5"/>
+  <circle cx="64" cy="66" r="23" fill="#fff" stroke="none"/>
+  <circle class="pic-accent-soft" cx="64" cy="66" r="21" stroke="none"/>
+  <path d="M64 66L85.0 66.0" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L80.1 79.5" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L67.6 86.7" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L53.5 84.2" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L44.3 73.2" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L44.3 58.8" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L53.5 47.8" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L67.6 45.3" stroke="#fff" stroke-width="2.2"/>
+  <path d="M64 66L80.1 52.5" stroke="#fff" stroke-width="2.2"/>
+  <circle cx="64" cy="66" r="3" fill="#fff" stroke="none"/>
+  <ellipse cx="74.3" cy="69.8" rx="1.6" ry="2.6" transform="rotate(110 74.3 69.8)" fill="#fff" stroke="none"/>
+  <ellipse cx="55.9" cy="73.4" rx="1.6" ry="2.6" transform="rotate(228 55.9 73.4)" fill="#fff" stroke="none"/>
+  <ellipse cx="59.6" cy="55.9" rx="1.6" ry="2.6" transform="rotate(336 59.6 55.9)" fill="#fff" stroke="none"/>
 </svg>

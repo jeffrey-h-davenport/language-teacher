@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <circle class="pic-accent" cx="36" cy="60" r="18"/>
-  <path class="pic-accent" d="M68 32c10 0 16 10 16 24 0 18-10 28-18 28s-14-10-14-24c0-16 6-28 16-28z"/>
-  <path d="M36 42c0-6 4-10 8-12M68 32v-10" stroke-width="3"/>
+  <path d="M50 26l-6-12M50 26l0-16M50 26l6-12M50 26l-11-6M50 26l11-6" stroke-width="3"/>
+  <ellipse class="pic-accent" cx="50" cy="44" rx="12" ry="18" stroke="#fff" stroke-width="3"/>
+  <path d="M41 34l18 18M41 46l12 12M44 28l15 15M59 34L41 52M59 46L47 58M56 28L41 43" stroke="#fff" stroke-width="1.6"/>
+  <circle class="pic-accent" cx="26" cy="52" r="12" stroke="#fff" stroke-width="3"/>
+  <path d="M26 40c0-5 3-8 7-10" stroke-width="3"/>
+  <path class="pic-accent" d="M72 36c4 0 5 5 5 8 0 4 7 7 7 14 0 6-5 8-12 8s-12-2-12-8c0-7 7-10 7-14 0-3 1-8 5-8z" stroke="#fff" stroke-width="3"/>
+  <path d="M72 36v-6" stroke-width="3"/>
+  <path d="M8 60h84c0 18-19 30-42 30S8 78 8 60z" fill="#fff"/>
+  <path d="M30 92h40" stroke-width="3"/>
 </svg>

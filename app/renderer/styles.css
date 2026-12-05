@@ -534,6 +534,62 @@ html, body {
   font-style: italic;
 }
 
+.word-notes {
+  font-size: 0.88rem;
+  color: var(--text-2);
+  margin: 0 0 10px;
+  text-align: center;
+  white-space: pre-wrap;
+}
+
+.morph {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 6px 0 10px;
+}
+.morph-part {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.morph-root  { font-weight: 600; font-size: 1rem; color: var(--text); }
+.morph-gloss { font-size: 0.78rem; color: var(--text-2); }
+.morph-plus  { align-self: center; color: var(--text-2); font-weight: 600; }
+
+.mnemonic-area {
+  margin-bottom: 12px;
+  text-align: center;
+}
+.mnemonic-text {
+  display: inline;
+  font-size: 0.9rem;
+  color: var(--text);
+  margin-right: 8px;
+  white-space: pre-wrap;
+}
+.mnemonic-input {
+  width: 100%;
+  box-sizing: border-box;
+  font: 0.9rem var(--font);
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  resize: vertical;
+}
+.mnemonic-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+}
+.btn-small { padding: 6px 14px; font-size: 0.85rem; }
+
 .word-progress-row {
   display: flex;
   align-items: center;
@@ -1012,6 +1068,23 @@ html, body {
 .next-btn.hidden { display: none; }
 
 /* ── Word Intro Screen ─────────────────────────────── */
+/* Staged reveal: hidden parts keep their space so the card doesn't jump. */
+#intro-picture, #intro-meaning, #intro-morph, #intro-grammar, #intro-context, #intro-notes, #intro-mnemonic {
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+}
+#intro-picture.reveal-hidden { transform: scale(0.92); }
+#intro-card.revealing { cursor: pointer; }
+#intro-card.reveal-instant * { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  #intro-picture, #intro-meaning, #intro-morph, #intro-grammar, #intro-context, #intro-notes, #intro-mnemonic { transition: opacity 0.2s linear; }
+  .reveal-hidden, #intro-picture.reveal-hidden { transform: none; }
+}
+
 .intro-meaning {
   font-size: 1.35rem;
   font-weight: 600;
@@ -1154,6 +1227,14 @@ html, body {
 
 .score-badge.learned-badge    { background: #dcfce7; color: #166534; }
 .score-badge.progress-badge   { background: #fef9c3; color: #854d0e; }
+.score-badge.forgotten-badge  { background: #fee2e2; color: #991b1b; }
+.checkup-summary {
+  font-size: 0.9rem;
+  color: var(--text-2);
+  margin: -4px 0 12px;
+  text-align: center;
+}
+.word-level-badge.checkup-badge { background: #e0f2fe; color: #075985; }
 
 .summary-actions {
   display: flex;

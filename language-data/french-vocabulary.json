@@ -3476,7 +3476,8 @@
       "ipa": "/ply.to/",
       "register": [
         "All"
-      ]
+      ],
+      "image": "quite"
     },
     {
       "id": "dbee7bd0-e954-4a3e-8f6e-61f3eeb558b8",
@@ -12341,7 +12342,8 @@
       "ipa": "/tɔ.tal.mɑ̃/",
       "register": [
         "All"
-      ]
+      ],
+      "image": "completely"
     },
     {
       "id": "f192a924-2ec6-4a1b-a7f6-62c0929ac3a9",
@@ -15833,13 +15835,14 @@
     {
       "id": "84f7e158-4be2-4356-84c5-f0379f94c89d",
       "part-of-speech": "verb",
-      "english": "to attain",
+      "english": "to attain, to reach",
       "french": "atteindre",
       "cefr": "B1",
       "ipa": "/a.tɛ̃dʁ/",
       "register": [
         "All"
-      ]
+      ],
+      "image": "attain"
     },
     {
       "id": "bc5319f0-0691-4df1-8987-760da5037b67",
@@ -20126,7 +20129,8 @@
       "ipa": "/ʁe.y.siʁ/",
       "register": [
         "All"
-      ]
+      ],
+      "image": "attain"
     },
     {
       "id": "b9b7989b-dbb3-4ec9-948a-d8cb47f7845a",
@@ -22108,7 +22112,8 @@
       "ipa": "/ɑ̃.tjɛʁ.mɑ̃/",
       "register": [
         "All"
-      ]
+      ],
+      "image": "completely"
     },
     {
       "id": "0c8b67a4-8e28-4ac6-8b23-3abe51944c95",
@@ -23030,7 +23035,7 @@
     {
       "id": "fd8f5294-169b-45a6-bd13-db7afb20b3e6",
       "part-of-speech": "noun",
-      "english": "a concise summary; précis",
+      "english": "summary, synopsis",
       "french": "précis",
       "gender": "masculine",
       "cefr": "B1",
@@ -116290,7 +116295,7 @@
     {
       "id": "aaa6a924-e6fa-4817-a66f-672dd71f56e9",
       "part-of-speech": "interjection",
-      "english": "really? oh?",
+      "english": "oh really!",
       "french": "ah bon",
       "cefr": "A2",
       "ipa": "/a bɔ̃/",
@@ -116302,7 +116307,7 @@
     {
       "id": "5df82c54-58f6-4813-a30c-e395629e9563",
       "part-of-speech": "interjection",
-      "english": "so what?; and then?",
+      "english": "and...?",
       "french": "et alors",
       "cefr": "A2",
       "ipa": "/e a.lɔʁ/",

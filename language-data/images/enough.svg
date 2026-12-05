@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M28 20l6 64h32l6-64"/>
-  <path class="pic-accent" d="M31 44l4 38h30l4-38z" stroke="none"/>
-  <path d="M22 44h56" stroke-width="2.5" stroke-dasharray="3 4"/>
-  <path class="pic-accent-line" d="M74 22l5 5 10-10" stroke-width="3.5"/>
-</svg>
+  <path d="M6 92h88"/>
+  <rect x="8" y="14" width="12" height="78" rx="2" stroke-width="3"/>
+  <path d="M20 22h-5M20 30h-3M20 38h-5M20 46h-3M20 54h-5M20 62h-3M20 70h-5M20 78h-3M20 86h-5" stroke-width="2"/>
+  <path class="pic-accent" d="M22 34l7-5v10z" stroke-width="2"/>
+  <path d="M31 34h61" stroke-width="2.5" stroke-dasharray="3 4"/>
+  <g class="pic-faded">
+    <circle cx="44" cy="58" r="6"/>
+    <path d="M44 64v14M44 78l-5 13M44 78l5 13M44 68l-6 7M44 68l6 7"/>
+  </g>
+  <g class="pic-accent-line">
+    <circle cx="74" cy="41.5" r="6"/>
+    <path d="M74 47.5v21M74 68.5l-6 22M74 68.5l6 22M74 54l-8 10M74 54l8 10"/>
+  </g><path class="pic-accent-line" d="M82 16l5 5 9-10"/></svg>

@@ -1,10 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
   <path d="M4 84h88M86 78l6 6-6 6" stroke-width="3"/>
-  <path class="pic-accent" d="M16 60h12l-6 12z" stroke-width="2.5"/>
-  <path class="pic-accent-line" d="M22 52v8" stroke-width="3"/>
-  <path class="pic-accent" d="M42 60h12l-6 12z" stroke-width="2.5"/>
-  <path class="pic-accent-line" d="M48 52v8" stroke-width="3"/>
-  <path class="pic-accent" d="M68 60h12l-6 12z" stroke-width="2.5"/>
-  <path class="pic-accent-line" d="M74 52v8" stroke-width="3"/>
-  <text class="pic-accent-text" x="48" y="38" font-family="-apple-system, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">3</text>
+  <path class="pic-accent" d="M16 64h12l-6 12z" stroke-width="2.5"/>
+  <path class="pic-accent-line" d="M22 57v7" stroke-width="3"/>
+  <path class="pic-accent" d="M42 64h12l-6 12z" stroke-width="2.5"/>
+  <path class="pic-accent-line" d="M48 57v7" stroke-width="3"/>
+  <path class="pic-accent" d="M68 64h12l-6 12z" stroke-width="2.5"/>
+  <path class="pic-accent-line" d="M74 57v7" stroke-width="3"/>
+  <circle cx="48" cy="20" r="13" stroke-width="3"/>
+  <path d="M48 12v8l5 3" stroke-width="2.5"/>
+  <path d="M36.3 35L22.0 52" stroke-width="2" stroke-dasharray="1 4"/>
+  <path d="M22.5 45.9L22.0 52L27.9 50.4" stroke-width="2.5"/>
+  <path d="M48.0 35L48.0 52" stroke-width="2" stroke-dasharray="1 4"/>
+  <path d="M44.5 47.0L48.0 52L51.5 47.0" stroke-width="2.5"/>
+  <path d="M59.7 35L74.0 52" stroke-width="2" stroke-dasharray="1 4"/>
+  <path d="M68.1 50.4L74.0 52L73.5 45.9" stroke-width="2.5"/>
 </svg>

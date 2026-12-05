@@ -2903,7 +2903,7 @@
     {
       "id": "b4bc4a55-e7df-4c92-95a9-6c63723f958f",
       "part-of-speech": "noun",
-      "english": "conquest, capture, taking, takeover",
+      "english": "taking",
       "spanish": "toma",
       "gender": "feminine",
       "plural": "tomas",
@@ -3938,13 +3938,14 @@
     {
       "id": "2381375a-f060-4289-8036-2759cde0353b",
       "part-of-speech": "verb",
-      "english": "to achieve, succeed in, reach, accomplish, attain",
+      "english": "to achieve, to get; to manage to",
       "spanish": "conseguir",
       "cefr": "B1",
       "ipa": "[konseˈɣiɾ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "attain"
     },
     {
       "id": "45944233-2722-410f-9a43-ae21790c8e24",
@@ -6145,7 +6146,8 @@
       "ipa": "[kompletaˈmente]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "completely"
     },
     {
       "id": "ccb0c422-7512-4548-b1d0-dd4c240365de",
@@ -6170,7 +6172,8 @@
       "ipa": "[totalˈmente]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "completely"
     },
     {
       "id": "11dd0e7d-842b-48d0-8158-94e4af01ffe7",

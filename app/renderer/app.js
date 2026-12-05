@@ -187,6 +187,8 @@ const AVAILABLE_COLUMNS = [
   { id: 'ipa',          label: 'IPA',           default: false, render: w => escHtml(formatPronunciation(w) || '—') },
   { id: 'grammar',      label: 'Grammar',       default: false, render: w => escHtml(w.grammar || '—') },
   { id: 'context',      label: 'Context',       default: false, render: w => escHtml(isolateRTL(w.context) || '—') },
+  { id: 'notes',        label: 'Notes',         default: false, render: w => escHtml(isolateRTL(w.notes) || '—') },
+  { id: 'morphology',   label: 'Word Parts',    default: false, render: w => escHtml(w.morphology || '—') },
   { id: 'plural',       label: 'Plural',        default: false, render: w => escHtml(w.plural || '—') },
   { id: 'countability', label: 'Countability',  default: false, render: w => escHtml(w.countability || 'countable') },
 ]
@@ -472,9 +474,27 @@ const TONE_SETS = {
 function toneSet(lang = currentMeta?.languageCode) {
   return TONE_SETS[lang] || TONE_SETS.zh
 }
+// Languages whose p, t, k are unaspirated (no puff of air, unlike English):
+// their pronunciations get the IPA "unaspirated" mark ˭ on display — [p˭],
+// [t̪˭], [k˭] — as a reminder not to aspirate. The data keeps plain IPA.
+// Not marked: affricates (t͡s, ts, tʃ, tɕ…) and stops already marked
+// aspirated (ʰ, as in Hindi).
+const UNASPIRATED_LANGS = new Set(['fr', 'es', 'it', 'pt', 'fi', 'cs', 'pl', 'ru', 'uk', 'sh', 'ro', 'nl', 'hu', 'id', 'hi', 'bn', 'mr'])
+function displayIpa(ipa, lang = currentLangCode()) {
+  if (!ipa || !UNASPIRATED_LANGS.has(lang)) return ipa
+  const AFTER_NOT_STOP = /[ʰ˭sʃɕʂʒʐz\u0361\u035C]/u
+  return ipa.replace(/([ptkcʈ])([\u0300-\u036F]*)/gu, (m, stop, marks, at, all) => {
+    if (/[\u0361\u035C]/.test(marks)) return m                    // tied affricate t͡s
+    const rest = all.slice(at + m.length)
+    if (AFTER_NOT_STOP.test(rest[0] || '')) return m                // aspirated, or ts / tɕ
+    if (rest[0] === stop && AFTER_NOT_STOP.test(rest[1] || '')) return m  // doubled affricate: Italian ttso
+    return `${stop}${marks}˭`
+  })
+}
+
 function formatPronunciation(word) {
   if (!word.ipa) return ''
-  if (!word.tone || !word.tone.length) return word.ipa
+  if (!word.tone || !word.tone.length) return displayIpa(word.ipa)
   const set = toneSet()
   if (set.perSyllable && word.ipaSyllables?.length === word.tone.length) {
     return '[' + word.ipaSyllables.map((syl, i) => syl + (set.text[word.tone[i]] || '')).join(' ') + ']'
@@ -541,7 +561,7 @@ function renderPronunciationInto(container, word) {
   container.innerHTML = ''
   if (!word.ipa) return
   const bracket = buildToneBracket(word)
-  container.appendChild(bracket || document.createTextNode(word.ipa))
+  container.appendChild(bracket || document.createTextNode(displayIpa(word.ipa)))
 }
 
 function articleFor(word) {
@@ -604,7 +624,7 @@ function ensureDefaults(word) {
   return word
 }
 
-const PROGRESS_FIELDS = ['score', 'learned', 'totalAttempts', 'correctAttempts', 'lastSeen', 'inflectionProgress']
+const PROGRESS_FIELDS = ['score', 'learned', 'totalAttempts', 'correctAttempts', 'lastSeen', 'inflectionProgress', 'mnemonic', 'checkLevel', 'nextCheck']
 
 function stripProgress(word) {
   const content = {}
@@ -631,7 +651,8 @@ function persistProgress() {
   const progress = {}
   for (const w of allWords) {
     const forms = w.inflectionProgress && Object.keys(w.inflectionProgress).length ? w.inflectionProgress : null
-    if (w.score > 0 || w.learned || w.totalAttempts > 0 || w.lastSeen || forms) {
+    const hook = w.mnemonic?.trim()
+    if (w.score > 0 || w.learned || w.totalAttempts > 0 || w.lastSeen || forms || hook) {
       progress[w.id] = {
         score:           w.score,
         learned:         w.learned,
@@ -640,6 +661,11 @@ function persistProgress() {
         lastSeen:        w.lastSeen,
       }
       if (forms) progress[w.id].inflectionProgress = forms
+      if (hook)  progress[w.id].mnemonic = hook
+      if (w.nextCheck) {
+        progress[w.id].checkLevel = w.checkLevel ?? 0
+        progress[w.id].nextCheck  = w.nextCheck
+      }
     }
   }
   window.api.saveProgress({ meta: { languageCode: currentMeta.languageCode }, progress })
@@ -742,6 +768,13 @@ function pickSessionWords() {
   const inProgress = shuffle(allWords.filter(w => w.score > 0 && !w.learned))
   const learned    = shuffle(allWords.filter(w => w.learned))
 
+  // Check-ups: about one question in seven goes to a learned word that is
+  // due, most overdue first. With none due, the slots go to learning.
+  const now = Date.now()
+  const due = allWords.filter(w => checkupDue(w, now))
+    .sort((a, b) => Date.parse(a.nextCheck) - Date.parse(b.nextCheck))
+  const checkups = due.slice(0, Math.min(due.length, Math.max(1, Math.round(sessionSize / 7))))
+
   // Expand CEFR levels one at a time until the fresh pool is large enough —
   // and within a level, expand tiers one at a time the same way, so e.g.
   // Hindi's single-letter basics surface before contrast pairs.
@@ -766,7 +799,7 @@ function pickSessionWords() {
   // (in-progress words have priority, so with a small in-progress pool the
   // same handful of words would keep opening every session). Shuffle the
   // final selection so question order is independent of category.
-  const combined = [...inProgress, ...freshPool, ...learned]
+  const combined = [...checkups, ...inProgress, ...freshPool, ...learned]
   const seen = new Set()
   const deduped = []
   for (const w of combined) {
@@ -895,6 +928,7 @@ function pictureElement(name) {
   svg.removeAttribute('height')
   svg.classList.add('picture')
   svg.setAttribute('aria-hidden', 'true')
+  svg.querySelectorAll('title').forEach(t => t.remove())
   return document.importNode(svg, true)
 }
 
@@ -911,6 +945,15 @@ function canUsePicture(word) {
 // Wrong pictures come first from words of the same part of speech in this
 // language, so a verb's picture isn't the only action among objects; the
 // rest of the library fills in when there aren't enough.
+// English for a picture that isn't the answer (its hover tooltip): the
+// meaning of this language's lowest-level word drawn with it, or else the
+// picture's own name ("good-morning" → "good morning").
+function pictureEnglish(name) {
+  const rank = w => { const i = CEFR_ORDER.indexOf(w.cefr); return i < 0 ? 99 : i }
+  const best = allWords.filter(w => w.image === name).sort((a, b) => rank(a) - rank(b))[0]
+  return best?.english || name.replace(/-/g, ' ')
+}
+
 function makePictureChoices(word) {
   const others = Object.keys(pictureLibrary).filter(n => n !== word.image)
   if (others.length < CHOICES_COUNT - 1) return null
@@ -921,7 +964,7 @@ function makePictureChoices(word) {
   const preferred = shuffle(others.filter(n => samePos.has(n)))
   const rest      = shuffle(others.filter(n => !samePos.has(n)))
   const distractors = [...preferred, ...rest].slice(0, CHOICES_COUNT - 1)
-    .map(name => ({ id: `picture:${name}`, image: name }))
+    .map(name => ({ id: `picture:${name}`, image: name, english: pictureEnglish(name) }))
   return { word, showNative: false, mode: 'picture-choices', choices: shuffle([word, ...distractors]) }
 }
 
@@ -1010,11 +1053,20 @@ function displayQuestion(q) {
   $('cefr-level-chip').textContent = level ? `Your level: ${level}` : '✓ All'
   $('cefr-level-chip').title = 'The level you are working through'
   const wordLevel = $('word-level-badge')
-  wordLevel.className = `cefr-badge word-level-badge${word.cefr ? ` cefr-${word.cefr}` : ' hidden'}`
-  wordLevel.textContent = word.cefr ? `Word: ${word.cefr}` : ''
+  const checkup = !!wordById(word.id)?.learned
+  wordLevel.className = `cefr-badge word-level-badge${word.cefr ? ` cefr-${word.cefr}` : checkup ? '' : ' hidden'}${checkup ? ' checkup-badge' : ''}`
+  wordLevel.textContent = checkup
+    ? `🔁 Check-up${word.cefr ? ` · ${word.cefr}` : ''}`
+    : word.cefr ? `Word: ${word.cefr}` : ''
+  wordLevel.title = checkup
+    ? 'A word you have learned, checked to make sure it has not been forgotten. A wrong answer sends it back to the start'
+    : 'The level of this word'
 
   const display = $('word-display')
   display.classList.toggle('word-display-picture', mode === 'picture-prompt')
+  // Hovering anywhere on a picture shows its English (a title on the box,
+  // not inside the SVG, where only the drawn lines would trigger it).
+  display.title = mode === 'picture-prompt' ? word.english : ''
   if (mode === 'picture-prompt') display.replaceChildren(pictureElement(word.image))
   else setEmphasizedText(display, showNative ? word.english : formatTarget(word))
 
@@ -1053,6 +1105,20 @@ function displayQuestion(q) {
     $('context-area').classList.add('hidden')
   }
 
+  // Notes (examples, usage) often contain the answer, so they appear only
+  // once the question is answered.
+  $('word-notes').classList.add('hidden')
+  $('word-notes').textContent = isolateRTL(word.notes?.trim() || '')
+
+  // Word parts give the meaning away, so before answering they're a hint.
+  const morph = word.morphology?.trim() || ''
+  $('morph-area').classList.toggle('hidden', !morph)
+  $('morph-reveal-btn').classList.remove('hidden')
+  $('word-morph').classList.add('hidden')
+  renderMorphology($('word-morph'), morph)
+
+  renderMnemonic($('mnemonic-area'), word, { hidden: true })
+
   const pct = Math.min((word.score / learnedThreshold()) * 100, 100)
   $('word-progress-fill').style.width  = `${pct}%`
   $('word-progress-label').textContent = word.learned
@@ -1074,6 +1140,7 @@ function displayQuestion(q) {
     btn.className  = 'choice-btn'
     btn.dataset.id = choice.id
     if (mode === 'picture-choices') {
+      btn.title = choice.english || ''
       btn.appendChild(pictureElement(choice.image))
       btn.addEventListener('click', () => handleChoice(btn, choice))
       grid.appendChild(btn)
@@ -1092,7 +1159,7 @@ function displayQuestion(q) {
     if (showNative && choice.ipa) {
       const tooltip = document.createElement('div')
       tooltip.className = 'choice-tooltip'
-      tooltip.appendChild(buildToneBracket(choice) || document.createTextNode(choice.ipa))
+      tooltip.appendChild(buildToneBracket(choice) || document.createTextNode(displayIpa(choice.ipa)))
       const breakdown = (choice.letterBreakdown || [])
         .map(u => `${u.letter}${u.ipa}`).join(' ')
       if (breakdown) tooltip.appendChild(document.createTextNode(` ${breakdown}`))
@@ -1166,6 +1233,7 @@ function fullyLearned(word) {
 }
 function setFullyLearned(word, learned) {
   if (learned) {
+    if (!word.learned) startCheckups(word, { spread: true })
     word.learned = true
     word.score   = Math.max(word.score, learnedThreshold())
     for (const inf of word.inflections || []) {
@@ -1178,6 +1246,7 @@ function setFullyLearned(word, learned) {
     // history and should stay distinguishable from "never studied" in the
     // progress file (which only keeps entries for engaged words).
     word.learned = false
+    clearCheckups(word)
     word.score   = Math.max(1, learnedThreshold() - 1)
     for (const p of Object.values(word.inflectionProgress || {})) {
       if (p.learned) { p.learned = false; p.score = Math.max(1, inflectionThreshold(word) - 1) }
@@ -1193,7 +1262,11 @@ function scoreText(w) {
 
 // Grammar labels as stored: "genitive sg", "fem., accusative pl",
 // "past 3sg masc.", "cond. 1pl", "present 2sg".
-const CASE_ORDER   = ['nominative', 'genitive', 'dative', 'accusative', 'vocative', 'locative', 'instrumental']
+// Czech cases, with Finnish's interleaved in its usual teaching order
+// (partitive right after genitive; the six location cases, then essive and
+// translative).
+const CASE_ORDER   = ['nominative', 'genitive', 'partitive', 'dative', 'accusative', 'vocative', 'locative', 'instrumental',
+                      'inessive', 'elative', 'illative', 'adessive', 'ablative', 'allative', 'essive', 'translative']
 const TENSE_ORDER  = ['present', 'past', 'future', 'cond.']
 const GENDER_ORDER = ['masc', 'fem', 'neut']
 const GENDER_NAME  = { masc: 'masculine', fem: 'feminine', neut: 'neuter' }
@@ -1221,6 +1294,8 @@ function parseGrammar(grammar) {
 
 function grammarSortKey(grammar) {
   const t = parseGrammar(grammar)
+  // Forms with no case or tense (comparative, superlative) come last.
+  if (!t.case && !t.tense) return [99, 0, 0, 0, grammar === 'superlative' ? 1 : 0]
   return [TENSE_ORDER.indexOf(t.tense), t.number === 'pl' ? 1 : 0, GENDER_ORDER.indexOf(t.gender),
           t.person || 0, CASE_ORDER.indexOf(t.case)]
 }
@@ -1228,6 +1303,82 @@ function compareGrammar(a, b) {
   const ka = grammarSortKey(a.grammar), kb = grammarSortKey(b.grammar)
   for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] - kb[i]
   return 0
+}
+
+// Case forms are labeled with an English phrase instead of the case name
+// ("of the house", "into the houses"); the case name stays as the tooltip.
+// Czech forms carry their own English gloss; Finnish phrases are built from
+// the word's meaning. Verb forms keep the grammar label ("present · we").
+const CASE_PHRASE = {
+  nominative: '{the}', genitive: 'of {the}', partitive: 'some of {the}',
+  inessive: 'in {the}', elative: 'out of {the}', illative: 'into {the}',
+  adessive: 'on {the}', ablative: 'off {the}', allative: 'onto {the}',
+  essive: 'as {the}', translative: 'becoming {the}',
+}
+// Personal and demonstrative pronouns take an English object form, no "the".
+const PRONOUN_OBJECT = {
+  minä: 'me', sinä: 'you', hän: 'him / her', me: 'us', te: 'you all', he: 'them',
+  se: 'it', ne: 'them', tämä: 'this', nämä: 'these', tuo: 'that', nuo: 'those',
+}
+const PRONOUN_OBJECT_PLURAL = { se: 'them', tämä: 'these', tuo: 'those' }
+const IRREGULAR_PLURAL = { man: 'men', woman: 'women', child: 'children', person: 'people', foot: 'feet', tooth: 'teeth',
+  mouse: 'mice', wife: 'wives', knife: 'knives', life: 'lives', leaf: 'leaves', fish: 'fish', sheep: 'sheep', money: 'money' }
+function englishHead(word) {
+  let e = (word.english || '').split(/[;,]/)[0].replace(/\([^)]*\)/g, '').trim()
+  return e.replace(/^(a|an|the|to)\s+/i, '')
+}
+function englishPlural(noun) {
+  const words = noun.split(' '), last = words.pop()
+  const lower = last.toLowerCase()
+  let pl = IRREGULAR_PLURAL[lower]
+    || (/[^aeiou]y$/.test(lower) ? last.slice(0, -1) + 'ies'
+      : /(s|x|z|ch|sh)$/.test(lower) ? last + 'es' : last + 's')
+  return [...words, pl].join(' ')
+}
+// Scraped Czech glosses can run long ("(have the) years, the time it takes…"):
+// keep the first comma-separated part, not splitting inside parentheses.
+function shortGloss(text) {
+  // Short notes like "(man)" or "(have the)" stay; long definitions in
+  // parentheses ("(24 hours, usually from midnight…)") go.
+  const e = text.replace(/\s*\(([^()]{13,})\)/g, '').replace(/\s+/g, ' ').trim()
+  if (e.length <= 28) return e
+  let depth = 0
+  for (let i = 0; i < e.length; i++) {
+    if (e[i] === '(') depth++
+    else if (e[i] === ')') depth--
+    else if (e[i] === ',' && depth === 0) return e.slice(0, i)
+  }
+  return e
+}
+
+// Labels for all of a word's forms; two forms whose English came out the
+// same get their case name added so every label stays distinct.
+function formLabels(word) {
+  const labels = new Map(word.inflections.map(i => [i.grammar, formLabel(word, i)]))
+  const counts = new Map()
+  for (const l of labels.values()) counts.set(l, (counts.get(l) || 0) + 1)
+  for (const [g, l] of labels) if (counts.get(l) > 1) labels.set(g, `${l} (${grammarLabel(g)})`)
+  return labels
+}
+
+function formLabel(word, inf) {
+  const t = parseGrammar(inf.grammar)
+  if (inf.english) return shortGloss(inf.english)
+  if (!t.case || !CASE_PHRASE[t.case]) return grammarLabel(inf.grammar)
+  const pos = word['part-of-speech']
+  let thing
+  if (pos === 'pronoun') {
+    const w = word[targetFieldName()]
+    thing = (t.number === 'pl' && PRONOUN_OBJECT_PLURAL[w]) || PRONOUN_OBJECT[w]
+    if (!thing) return grammarLabel(inf.grammar)
+  } else {
+    let head = englishHead(word)
+    if (!head) return grammarLabel(inf.grammar)
+    if (pos === 'adjective') head += t.number === 'pl' ? ' ones' : ' one'
+    else if (t.number === 'pl') head = englishPlural(head)
+    thing = 'the ' + head
+  }
+  return CASE_PHRASE[t.case].replace('{the}', thing)
 }
 
 function grammarLabel(grammar) {
@@ -1319,20 +1470,24 @@ function displayInflectionRound() {
   lvl.textContent = word.cefr ? `Word: ${word.cefr}` : ''
   updateInflWordProgress()
 
-  const labels = $('infl-labels'), forms = $('infl-forms')
-  labels.replaceChildren(); forms.replaceChildren()
-  items.forEach((item, idx) => {
+  const labels = formLabels(word)
+  const labelList = $('infl-labels'), forms = $('infl-forms')
+  labelList.replaceChildren(); forms.replaceChildren()
+  // Both columns are shuffled, so neither one gives away the teaching order.
+  shuffle(items.map((_, i) => i)).forEach(idx => {
+    const item = items[idx]
     const el = document.createElement('div')
     el.className = 'infl-chip infl-label'
     el.dataset.kind = 'label'; el.dataset.idx = idx
     const text = document.createElement('span')
     text.className = 'infl-label-text'
-    text.textContent = grammarLabel(item.grammar)
+    text.textContent = labels.get(item.grammar) || formLabel(word, item)
+    el.dataset.caseName = grammarLabel(item.grammar)
     const answer = document.createElement('bdi')
     answer.className = 'infl-answer'
     el.append(text, answer)
-    if (formLearned(word, item.grammar)) el.title = 'Review: already learned'
-    labels.appendChild(el)
+    el.title = grammarLabel(item.grammar) + (formLearned(word, item.grammar) ? ' · review: already learned' : '')
+    labelList.appendChild(el)
   })
   shuffle(items.map((_, i) => i)).forEach(idx => {
     const el = document.createElement('bdi')
@@ -1341,7 +1496,7 @@ function displayInflectionRound() {
     el.textContent = items[idx].form
     forms.appendChild(el)
   })
-  for (const el of [...labels.children, ...forms.children]) wireInflChip(el)
+  for (const el of [...labelList.children, ...forms.children]) wireInflChip(el)
 
   inflSelected = null
   $('infl-feedback').classList.add('hidden')
@@ -1424,7 +1579,6 @@ function attemptInflMatch(labelIdx, formIdx) {
     labelEl.classList.remove('wrong', 'selected')
     labelEl.classList.add('matched')
     labelEl.querySelector('.infl-answer').textContent = label.form
-    if (label.english) labelEl.title = label.english
     formEl.classList.add('used')
   } else {
     if (!label.missed) {
@@ -1495,13 +1649,160 @@ function showInflectionSummary() {
   showScreen('infl-summary-screen')
 }
 
+// ── Word parts (morphology) ───────────────────────────
+// For words built from several roots, the vocabulary's "morphology" field
+// spells out the pieces: "ylä (upper) + puole (side) + -lla (on)". Each
+// "part (meaning)" is drawn as a small block, the part over its meaning;
+// anything not in that shape is shown as written.
+function renderMorphology(el, text) {
+  el.replaceChildren()
+  if (!text) return
+  text.split(/\s+\+\s+/).forEach((piece, i) => {
+    if (i > 0) {
+      const plus = document.createElement('span')
+      plus.className = 'morph-plus'
+      plus.textContent = '+'
+      el.appendChild(plus)
+    }
+    const m = piece.match(/^(.+?)\s*\((.+)\)$/)
+    const part = document.createElement('span')
+    part.className = 'morph-part'
+    const root = document.createElement('span')
+    root.className = 'morph-root'
+    root.textContent = isolateRTL(m ? m[1] : piece)
+    part.appendChild(root)
+    if (m) {
+      const gloss = document.createElement('span')
+      gloss.className = 'morph-gloss'
+      gloss.textContent = m[2]
+      part.appendChild(gloss)
+    }
+    el.appendChild(part)
+  })
+}
+
+// ── Check-ups ─────────────────────────────────────────
+// Learned words come back now and then to make sure they haven't been
+// forgotten. Each one has a next check-up date; every check-up passed
+// pushes the next one further out (spaced repetition), and a wrong answer
+// sends the word back to the start.
+const CHECKUP_DAYS = [3, 7, 14, 30, 90, 180]
+const DAY_MS = 24 * 60 * 60 * 1000
+
+function checkupInterval(level) {
+  return CHECKUP_DAYS[Math.min(level, CHECKUP_DAYS.length - 1)]
+}
+function scheduleCheckup(word, days) {
+  word.nextCheck = new Date(Date.now() + days * DAY_MS).toISOString()
+}
+// Words marked learned in bulk (or learned before check-ups existed) get
+// their first check-up somewhere in the next 3 to 30 days, so they don't
+// all come due in the same week.
+function startCheckups(word, { spread = false } = {}) {
+  word.checkLevel = 0
+  scheduleCheckup(word, spread ? 3 + Math.random() * 27 : checkupInterval(0))
+}
+function clearCheckups(word) {
+  delete word.checkLevel
+  delete word.nextCheck
+}
+function checkupDue(word, now = Date.now()) {
+  return !!word.learned && !!word.nextCheck && Date.parse(word.nextCheck) <= now
+}
+function scheduleMissingCheckups() {
+  let added = 0
+  for (const w of allWords) {
+    if (w.learned && !w.nextCheck) { startCheckups(w, { spread: true }); added++ }
+  }
+  if (added) persistProgress()
+}
+
+// ── Memory hooks ──────────────────────────────────────
+// The learner's own mnemonic for a word. It's theirs, not part of the
+// vocabulary, so it lives in the progress file. On the quiz card it stays
+// hidden until asked for (it usually gives the meaning away, so before
+// answering, opening it counts as a hint, like the note); on study cards
+// and after answering it shows openly.
+function mnemonicOf(word) {
+  return (wordById(word.id) || word).mnemonic?.trim() || ''
+}
+
+function saveMnemonic(word, text) {
+  const t = text.trim()
+  for (const w of new Set([wordById(word.id), word].filter(Boolean))) {
+    if (t) w.mnemonic = t
+    else delete w.mnemonic
+  }
+  persistProgress()
+}
+
+function renderMnemonic(container, word, { hidden }) {
+  const hook = mnemonicOf(word)
+  container.replaceChildren()
+
+  const link = (label, title, onClick) => {
+    const b = document.createElement('button')
+    b.type = 'button'
+    b.className = 'btn-show-context'
+    b.textContent = label
+    if (title) b.title = title
+    b.addEventListener('click', e => { e.stopPropagation(); onClick() })
+    return b
+  }
+  const openEditor = () => {
+    container.replaceChildren()
+    const box = document.createElement('textarea')
+    box.className = 'mnemonic-input'
+    box.rows = 2
+    box.value = hook
+    box.placeholder = 'Your own way to remember it, e.g. "nüchtern: not a sip"'
+    const save   = document.createElement('button')
+    const cancel = document.createElement('button')
+    save.type = cancel.type = 'button'
+    save.className = 'btn-primary btn-small'
+    save.textContent = 'Save'
+    cancel.className = 'btn-secondary btn-small'
+    cancel.textContent = 'Cancel'
+    const done = () => renderMnemonic(container, word, { hidden: false })
+    save.addEventListener('click', e => { e.stopPropagation(); saveMnemonic(word, box.value); done() })
+    cancel.addEventListener('click', e => { e.stopPropagation(); done() })
+    box.addEventListener('click', e => e.stopPropagation())
+    box.addEventListener('keydown', e => {
+      if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); save.click() }
+      if (e.key === 'Escape') { e.preventDefault(); cancel.click() }
+    })
+    const row = document.createElement('div')
+    row.className = 'mnemonic-buttons'
+    row.append(cancel, save)
+    container.append(box, row)
+    box.focus()
+  }
+
+  if (!hook) {
+    container.append(link('💡 Add a memory hook', 'Write your own way to remember this word', openEditor))
+    return
+  }
+  if (hidden) {
+    container.append(link('💡 Show my memory hook (hint)',
+      'Your memory hook may give the answer away: if you open it, a correct answer earns no point',
+      () => { contextHintUsed = true; renderMnemonic(container, word, { hidden: false }) }))
+    return
+  }
+  const text = document.createElement('div')
+  text.className = 'mnemonic-text'
+  text.textContent = '💡 ' + hook
+  container.append(text, link('Edit', 'Change or remove your memory hook (save it empty to remove)', openEditor))
+}
+
 // ── Answer Handling ───────────────────────────────────
 function handleChoice(btn, chosen) {
   const correct = chosen.id === currentQ.word.id
   const word    = wordById(currentQ.word.id)
 
-  const prevScore = word.score
-  const hinted    = correct && contextHintUsed
+  const prevScore  = word.score
+  const hinted     = correct && contextHintUsed
+  const wasLearned = word.learned
+  const wasDue     = checkupDue(word)
   if (hinted) {
     word.correctAttempts++
     sessionCorrect++
@@ -1516,7 +1817,27 @@ function handleChoice(btn, chosen) {
   word.totalAttempts++
   word.lastSeen = new Date().toISOString()
 
-  if (word.score >= learnedThreshold()) word.learned = true
+  // A learned word that comes up is a check-up. Remembering it (without a
+  // hint) when it was due pushes the next check-up further out; forgetting
+  // it sends it back to the start, to be studied again as a new word.
+  let checkup = null
+  if (wasLearned) {
+    if (!correct) {
+      word.score   = 0
+      word.learned = false
+      clearCheckups(word)
+      checkup = 'forgotten'
+    } else if (!hinted && wasDue) {
+      word.checkLevel = (word.checkLevel ?? 0) + 1
+      scheduleCheckup(word, checkupInterval(word.checkLevel))
+      checkup = 'remembered'
+    } else {
+      checkup = 'seen'
+    }
+  } else if (word.score >= learnedThreshold()) {
+    word.learned = true
+    startCheckups(word)
+  }
 
   sessionTotal++
 
@@ -1525,7 +1846,8 @@ function handleChoice(btn, chosen) {
     correct,
     prevScore,
     newScore:   word.score,
-    nowLearned: word.learned,
+    nowLearned: word.learned && !wasLearned,
+    checkup,
     hinted
   })
 
@@ -1534,6 +1856,12 @@ function handleChoice(btn, chosen) {
     $('context-reveal-btn').classList.add('hidden')
     $('context-text').classList.remove('hidden')
   }
+  $('word-notes').classList.toggle('hidden', !currentQ.word.notes?.trim())
+  if (currentQ.word.morphology?.trim()) {
+    $('morph-reveal-btn').classList.add('hidden')
+    $('word-morph').classList.remove('hidden')
+  }
+  renderMnemonic($('mnemonic-area'), currentQ.word, { hidden: false })
 
   document.querySelectorAll('.choice-btn').forEach(b => {
     b.disabled = true
@@ -1544,7 +1872,13 @@ function handleChoice(btn, chosen) {
   const fb = $('feedback-bar')
   fb.className = `feedback-bar ${correct ? 'correct-fb' : 'incorrect-fb'}`
   $('feedback-icon').textContent = correct ? '✓' : '✗'
-  if (correct) {
+  if (correct && checkup) {
+    const days = checkupInterval(word.checkLevel ?? 0)
+    $('feedback-text').textContent =
+      checkup === 'remembered' ? `Remembered! Next check-up in ${days < 30 ? `${days} days` : `about ${Math.round(days / 30)} month${days >= 60 ? 's' : ''}`}`
+      : hinted ? 'Correct, but a hint was used, so this check-up will come around again'
+      : 'Correct! Still learned'
+  } else if (correct) {
     const msg = hinted
       ? `Correct, but a hint was used, so no point this time (${word.score}/${learnedThreshold()} pts)`
       : word.score >= learnedThreshold() && !fullyLearned(word)
@@ -1562,7 +1896,9 @@ function handleChoice(btn, chosen) {
     // <bdi> keeps a right-to-left answer from reordering the English around it
     const bdi = document.createElement('bdi')
     bdi.textContent = answer
-    $('feedback-text').replaceChildren('The answer was: ', bdi)
+    $('feedback-text').replaceChildren(
+      checkup === 'forgotten' ? 'Forgotten: this word goes back to the start, to study again. The answer was: ' : 'The answer was: ',
+      bdi)
   }
 
   $('session-score').textContent = `${sessionScore >= 0 ? '+' : ''}${sessionScore} pts`
@@ -1588,6 +1924,7 @@ function markCurrentAsLearned() {
   word.score    = learnedThreshold()
   word.learned  = true
   word.lastSeen = new Date().toISOString()
+  startCheckups(word)
 
   sessionResults.push({
     word:       currentQ.word,
@@ -1630,6 +1967,8 @@ function showEditScreen() {
   $('edit-plural').value  = word.plural || ''
   $('edit-ipa').value             = word.ipa || ''
   $('edit-context').value         = word.context || ''
+  $('edit-morphology').value      = word.morphology || ''
+  $('edit-notes').value           = word.notes || ''
   $('edit-cefr').value            = word.cefr || ''
   $('edit-countability').value = word.countability || 'countable'
   $('edit-hmuet').checked      = !!word.hMuet
@@ -1731,6 +2070,12 @@ function saveEdit() {
   const context = $('edit-context').value.trim()
   if (context) word.context = context; else delete word.context
 
+  const notes = $('edit-notes').value.trim()
+  if (notes) word.notes = notes; else delete word.notes
+
+  const morphology = $('edit-morphology').value.trim()
+  if (morphology) word.morphology = morphology; else delete word.morphology
+
   const cefr  = $('edit-cefr').value
   if (cefr) word.cefr = cefr; else delete word.cefr
 
@@ -1800,6 +2145,14 @@ function showSummary() {
   $('stat-accuracy').textContent = `${accuracy}%`
   $('stat-learned').textContent  = sessionResults.filter(r => r.nowLearned).length
 
+  // Check-ups, by each word's last answer this session
+  const lastCheck = new Map()
+  for (const r of sessionResults) if (r.checkup) lastCheck.set(r.word.id, r.checkup)
+  const remembered = [...lastCheck.values()].filter(c => c !== 'forgotten').length
+  const forgotten  = [...lastCheck.values()].filter(c => c === 'forgotten').length
+  $('checkup-summary').classList.toggle('hidden', lastCheck.size === 0)
+  $('checkup-summary').textContent = `🔁 Check-ups: ${remembered} remembered, ${forgotten} forgotten`
+
   const list = $('results-list')
   list.innerHTML = ''
 
@@ -1811,11 +2164,17 @@ function showSummary() {
     const row = document.createElement('div')
     row.className = 'result-row'
 
-    const dotClass = r.nowLearned    ? 'learned'
+    const dotClass = r.checkup === 'forgotten' ? 'needs-work'
+                   : r.checkup       ? 'learned'
+                   : r.nowLearned    ? 'learned'
                    : r.newScore > 0  ? 'in-progress'
                    : 'needs-work'
 
-    const badgeHtml = r.nowLearned
+    const badgeHtml = r.checkup === 'forgotten'
+      ? '<span class="score-badge forgotten-badge">🔁 Forgotten</span>'
+      : r.checkup
+      ? '<span class="score-badge learned-badge">🔁 Remembered</span>'
+      : r.nowLearned
       ? '<span class="score-badge learned-badge">Learned!</span>'
       : r.newScore > 0
         ? `<span class="score-badge progress-badge">${r.newScore}/${learnedThreshold()}</span>`
@@ -1856,8 +2215,9 @@ function startSession() {
   introWords = sessionWords.filter(w => w.score === 0 && !w.learned)
   introIndex = 0
   introMode  = 'new'
+  introSeen  = new Set()
   if (introWords.length > 0) {
-    displayIntroCard()
+    showIntroCard()
     showScreen('intro-screen')
   } else {
     startQuiz()
@@ -1874,8 +2234,9 @@ function startQuiz() {
 }
 
 // ── Word Intro Cards ──────────────────────────────────
-// Unlike the quiz card, everything is shown up front — target word,
-// pronunciation, meaning, grammar and context — since the point is to study.
+// Unlike the quiz card, everything is shown — target word,
+// pronunciation, meaning, grammar and context — since the point is to study
+// (revealed in stages; see startReveal).
 function displayIntroCard() {
   const word   = introWords[introIndex]
   const total  = introWords.length
@@ -1897,8 +2258,17 @@ function displayIntroCard() {
   $('intro-pos').textContent = word['part-of-speech'] + (countabilityTag[word.countability] || '')
   $('intro-meaning').textContent = word.english
   const picture = hasPicture(word) ? pictureElement(word.image) : null
+  $('intro-picture').title = picture ? word.english : ''
   $('intro-picture').classList.toggle('hidden', !picture)
   $('intro-picture').replaceChildren(...(picture ? [picture] : []))
+
+  const morph = word.morphology?.trim() || ''
+  $('intro-morph').classList.toggle('hidden', !morph)
+  renderMorphology($('intro-morph'), morph)
+
+  const notes = word.notes?.trim() || ''
+  $('intro-notes').classList.toggle('hidden', !notes)
+  $('intro-notes').textContent = isolateRTL(notes)
 
   const grammar = word.grammar?.trim() || ''
   $('intro-grammar').classList.toggle('hidden', !grammar)
@@ -1908,6 +2278,8 @@ function displayIntroCard() {
   $('intro-context').classList.toggle('hidden', !context)
   $('intro-context').textContent = isolateRTL(context)
 
+  renderMnemonic($('intro-mnemonic'), word, { hidden: false })
+
   const review = introMode === 'review'
   $('intro-badge').textContent = review ? `📖 Review · ${word.learned ? 'learned' : `${word.score} / ${learnedThreshold()} pts`}` : '✨ New word'
   $('intro-quit-btn').classList.toggle('hidden', review)
@@ -1916,16 +2288,76 @@ function displayIntroCard() {
   $('intro-next-btn').textContent = isLast ? (review ? 'Back to Quiz →' : 'Start Quiz →') : 'Next Word →'
 }
 
+// ── Staged reveal ──
+// A card first shows only the word and its sound, then the picture, then the
+// meaning, giving a moment to guess before the answer appears. A card that
+// has already been seen (going Back) shows everything at once. Clicking the
+// card, or Next, reveals the rest immediately.
+const REVEAL_PICTURE_MS = 1300
+const REVEAL_MEANING_MS = 1100
+let revealTimers = []
+let revealStage  = 2
+let introSeen    = new Set()
+
+function setRevealStage(stage) {
+  // Hiding is instant (so a new card never flashes its meaning); only the
+  // reveal fades in.
+  const card = $('intro-card')
+  const hiding = stage < revealStage
+  if (hiding) card.classList.add('reveal-instant')
+  revealStage = stage
+  $('intro-picture').classList.toggle('reveal-hidden', stage < 1)
+  for (const id of ['intro-meaning', 'intro-morph', 'intro-grammar', 'intro-context', 'intro-notes', 'intro-mnemonic'])
+    $(id).classList.toggle('reveal-hidden', stage < 2)
+  card.classList.toggle('revealing', stage < 2)
+  if (hiding) { void card.offsetWidth; card.classList.remove('reveal-instant') }
+}
+
+function clearRevealTimers() {
+  revealTimers.forEach(clearTimeout)
+  revealTimers = []
+}
+
+function startReveal() {
+  clearRevealTimers()
+  const word = introWords[introIndex]
+  if (introSeen.has(word.id)) { setRevealStage(2); return }
+  introSeen.add(word.id)
+  const hasPic = !$('intro-picture').classList.contains('hidden')
+  setRevealStage(0)
+  if (hasPic) {
+    revealTimers.push(setTimeout(() => setRevealStage(1), REVEAL_PICTURE_MS))
+    revealTimers.push(setTimeout(() => setRevealStage(2), REVEAL_PICTURE_MS + REVEAL_MEANING_MS))
+  } else {
+    revealTimers.push(setTimeout(() => setRevealStage(2), REVEAL_PICTURE_MS + 400))
+  }
+}
+
+function revealAll() {
+  clearRevealTimers()
+  setRevealStage(2)
+}
+
+function showIntroCard() {
+  displayIntroCard()
+  startReveal()
+}
+
 function nextIntroCard() {
+  // The first press on a card that is still revealing shows the meaning
+  // instead of skipping past it.
+  if (revealStage < 2) { revealAll(); return }
+  clearRevealTimers()
   if (introIndex < introWords.length - 1) {
     introIndex++
-    displayIntroCard()
+    showIntroCard()
   } else {
     leaveIntro()
   }
 }
 
 function leaveIntro() {
+  revealAll()
   if (introMode === 'review') closeReview()
   else startQuiz()
 }
@@ -1954,7 +2386,8 @@ function openReview() {
   const here = answered ? words.findIndex(w => w.id === currentQ.word.id) : -1
   introIndex = Math.max(here, 0)
   introMode  = 'review'
-  displayIntroCard()
+  introSeen  = new Set()
+  showIntroCard()
   showScreen('intro-screen')
 }
 
@@ -1968,8 +2401,9 @@ function closeReview() {
 
 function prevIntroCard() {
   if (introIndex === 0) return
+  clearRevealTimers()
   introIndex--
-  displayIntroCard()
+  showIntroCard()
 }
 
 // ── Welcome Screen: Language / Mode Picker ────────────
@@ -2120,6 +2554,7 @@ async function loadVocabulary(slug, mode = 'vocabulary') {
   allWords = (result.vocab.words || [])
     .map(word => ensureDefaults(Object.assign({}, word, progressById[word.id])))
   wordFamilies = null
+  if (!editorMode) scheduleMissingCheckups()
 
   currentScript = result.script || null
   updateScriptGuideButton()
@@ -2769,11 +3204,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Nothing has been scored yet on the intro screen, so no confirm needed.
   $('intro-quit-btn').addEventListener('click', () => {
+    revealAll()
     resetWelcomePicker()
     showScreen('welcome-screen')
   })
   $('intro-next-btn').addEventListener('click', nextIntroCard)
   $('intro-back-btn').addEventListener('click', prevIntroCard)
+  $('intro-card').addEventListener('click', () => { if (revealStage < 2) revealAll() })
   $('intro-skip-btn').addEventListener('click', leaveIntro)
   $('review-btn-quiz').addEventListener('click', openReview)
   $('picture-toggle-btn').addEventListener('click', togglePictures)
@@ -2798,6 +3235,11 @@ document.addEventListener('DOMContentLoaded', () => {
     contextHintUsed = true
     $('context-reveal-btn').classList.add('hidden')
     $('context-text').classList.remove('hidden')
+  })
+  $('morph-reveal-btn').addEventListener('click', () => {
+    contextHintUsed = true
+    $('morph-reveal-btn').classList.add('hidden')
+    $('word-morph').classList.remove('hidden')
   })
   $('grammar-reveal-btn').addEventListener('click', () => {
     $('grammar-reveal-btn').classList.add('hidden')

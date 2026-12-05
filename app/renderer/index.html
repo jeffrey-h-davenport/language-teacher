@@ -89,10 +89,16 @@
           <button id="grammar-reveal-btn" class="btn-show-context">Show grammar</button>
           <span id="word-grammar" class="word-grammar hidden"></span>
         </div>
+        <div id="morph-area" class="context-area hidden">
+          <button id="morph-reveal-btn" class="btn-show-context" title="The word's parts may give the answer away: if you open them, a correct answer earns no point">Show word parts (hint)</button>
+          <div id="word-morph" class="morph hidden"></div>
+        </div>
         <div id="context-area" class="context-area hidden">
           <button id="context-reveal-btn" class="btn-show-context" title="The note may give the answer away: if you open it, a correct answer earns no point">Show context (hint)</button>
           <span id="context-text" class="context-text hidden"></span>
         </div>
+        <div id="word-notes" class="word-notes hidden"></div>
+        <div id="mnemonic-area" class="mnemonic-area learner-only"></div>
         <div id="word-progress" class="word-progress-row">
           <div class="word-progress-bar">
             <div id="word-progress-fill" class="word-progress-fill"></div>
@@ -214,15 +220,18 @@
     <div class="quiz-body">
       <div id="intro-badge" class="direction-badge">✨ New word</div>
 
-      <div class="question-card">
+      <div id="intro-card" class="question-card">
         <div id="intro-word" class="word-display"></div>
         <div id="intro-register" class="word-register hidden"></div>
         <div id="intro-ipa" class="word-ipa"></div>
         <div id="intro-pos" class="word-pos"></div>
         <div id="intro-picture" class="intro-picture hidden"></div>
         <div id="intro-meaning" class="intro-meaning"></div>
+        <div id="intro-morph" class="morph hidden"></div>
         <div id="intro-grammar" class="word-grammar hidden"></div>
         <div id="intro-context" class="context-text intro-context hidden"></div>
+        <div id="intro-notes" class="word-notes hidden"></div>
+        <div id="intro-mnemonic" class="mnemonic-area learner-only"></div>
       </div>
 
       <div class="intro-nav">
@@ -297,6 +306,7 @@
         </div>
       </div>
 
+      <div id="checkup-summary" class="checkup-summary hidden"></div>
       <div class="results-list" id="results-list"></div>
 
       <div class="summary-actions">
@@ -430,7 +440,17 @@
 
       <div class="form-group">
         <label for="edit-context">Context</label>
-        <input type="text" id="edit-context" autocomplete="off" spellcheck="false" placeholder="e.g. in computing, when referring to food…">
+        <input type="text" id="edit-context" autocomplete="off" spellcheck="false" placeholder="only to tell senses apart, e.g. of an animal, in music, in computing">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-notes">Notes</label>
+        <input type="text" id="edit-notes" autocomplete="off" spellcheck="false" placeholder="examples and usage, e.g. pidän kahvista: I like coffee; in speech often mä">
+      </div>
+
+      <div class="form-group">
+        <label for="edit-morphology">Word parts</label>
+        <input type="text" id="edit-morphology" autocomplete="off" spellcheck="false" placeholder="only for words built from several roots, e.g. ylä (upper) + puole (side) + -lla (on)">
       </div>
 
       <div class="edit-actions">

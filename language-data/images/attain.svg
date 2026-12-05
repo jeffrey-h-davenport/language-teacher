@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path class="pic-faded" d="M54 94l20-26 22 26" stroke-width="2.5"/>
+  <path d="M4 94L42 50h16l36 44" stroke-width="3"/>
+  <path d="M33 60l6 4 6-5 7 5 7-5 6 4" stroke-width="2" opacity="0.45"/>
+  <path d="M58 52V10" stroke-width="2.5"/>
+  <path class="pic-accent" d="M58 10h24l-6 7 6 7H58z" stroke-width="2"/>
+  <path d="M54 54l4-2 4 2" stroke-width="2"/>
+  <circle class="pic-accent-line" cx="45" cy="8.24" r="5.04"/>
+  <path class="pic-accent-line" d="M45 13.28V32.72M45 32.72l-5 17M45 32.72l5 17M45 17.6l13 -9M45 17.6l13 -2"/>
+</svg>
