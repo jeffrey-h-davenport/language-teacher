@@ -147,6 +147,7 @@
       "cefr": "A1",
       "ipa": "[fʌˈɛlˀdʁɐ]",
       "countability": "plural-only",
+      "morphology": "for- (fore-) + ældre (elders)",
       "register": [
         "All"
       ]
@@ -213,6 +214,7 @@
       "cefr": "A1",
       "ipa": "[ˈbɛsdəˌfɑː]",
       "context": "also farfar (father's father), morfar (mother's father)",
+      "morphology": "bedste (best) + far (father)",
       "register": [
         "All"
       ]
@@ -227,6 +229,7 @@
       "cefr": "A1",
       "ipa": "[ˈbɛsdəˌmoɐ̯]",
       "context": "also farmor, mormor",
+      "morphology": "bedste (best) + mor (mother)",
       "register": [
         "All"
       ]
@@ -526,6 +529,7 @@
       "plural": "eftermiddage",
       "cefr": "A1",
       "ipa": "[ˈɛfdɐmeˌdæˀ]",
+      "morphology": "efter (after) + middag (midday)",
       "register": [
         "All"
       ]
@@ -578,6 +582,7 @@
       "plural": "mandage",
       "cefr": "A1",
       "ipa": "[ˈmanˀda]",
+      "morphology": "man (moon) + dag (day)",
       "register": [
         "All"
       ]
@@ -591,6 +596,7 @@
       "plural": "tirsdage",
       "cefr": "A1",
       "ipa": "[ˈtˢiɐ̯ˀsda]",
+      "morphology": "tirs (Tyr, god of war) + dag (day)",
       "register": [
         "All"
       ]
@@ -604,6 +610,7 @@
       "plural": "onsdage",
       "cefr": "A1",
       "ipa": "[ˈonˀsda]",
+      "morphology": "ons (Odin) + dag (day)",
       "register": [
         "All"
       ]
@@ -617,6 +624,7 @@
       "plural": "torsdage",
       "cefr": "A1",
       "ipa": "[ˈtˢɒːˀsda]",
+      "morphology": "tors (Thor) + dag (day)",
       "register": [
         "All"
       ]
@@ -630,6 +638,7 @@
       "plural": "fredage",
       "cefr": "A1",
       "ipa": "[ˈfʁɛːda]",
+      "morphology": "fre (Frigg, Odin's wife) + dag (day)",
       "register": [
         "All"
       ]
@@ -643,6 +652,7 @@
       "plural": "lørdage",
       "cefr": "A1",
       "ipa": "[ˈlœɐ̯da]",
+      "morphology": "lør (washing) + dag (day)",
       "register": [
         "All"
       ]
@@ -656,6 +666,7 @@
       "plural": "søndage",
       "cefr": "A1",
       "ipa": "[ˈsœnda]",
+      "morphology": "søn (sun) + dag (day)",
       "register": [
         "All"
       ]
@@ -801,6 +812,7 @@
       "plural": "forår",
       "cefr": "A2",
       "ipa": "[ˈfɒːɔˀ]",
+      "morphology": "for (before) + år (year)",
       "register": [
         "All"
       ]
@@ -827,6 +839,7 @@
       "plural": "efterår",
       "cefr": "A2",
       "ipa": "[ˈɛfdɐˌɔˀ]",
+      "morphology": "efter (after) + år (year)",
       "register": [
         "All"
       ]
@@ -853,6 +866,7 @@
       "plural": "fødselsdage",
       "cefr": "A1",
       "ipa": "[ˈføsəlsˌdæˀ]",
+      "morphology": "fødsel (birth) + -s- (linking s) + dag (day)",
       "register": [
         "All"
       ]
@@ -957,6 +971,7 @@
       "plural": "soveværelser",
       "cefr": "A1",
       "ipa": "[ˈsɒwəˌvæɐ̯lsə]",
+      "morphology": "sove (to sleep) + værelse (room)",
       "register": [
         "All"
       ]
@@ -996,6 +1011,7 @@
       "plural": "badeværelser",
       "cefr": "A1",
       "ipa": "[ˈbæːðəˌvæɐ̯lsə]",
+      "morphology": "bade (to bathe) + værelse (room)",
       "register": [
         "All"
       ]
@@ -1126,6 +1142,7 @@
       "plural": "køleskabe",
       "cefr": "A2",
       "ipa": "[ˈkʰøːləˌsɡæˀb]",
+      "morphology": "køle (to cool) + skab (cupboard)",
       "register": [
         "All"
       ]
@@ -1139,6 +1156,7 @@
       "plural": "fjernsyn",
       "cefr": "A1",
       "ipa": "[ˈfjæɐ̯nˌsyˀn]",
+      "morphology": "fjern (distant) + syn (sight)",
       "register": [
         "All"
       ]
@@ -1373,6 +1391,7 @@
       "plural": "grøntsager",
       "cefr": "A1",
       "ipa": "[ˈɡʁœnˌsæˀ]",
+      "morphology": "grønt (greens) + sag (thing)",
       "register": [
         "All"
       ]
@@ -1530,6 +1549,7 @@
       "cefr": "A1",
       "ipa": "[ˈmɒːɒnˌmað]",
       "countability": "mass",
+      "morphology": "morgen (morning) + mad (food)",
       "register": [
         "All"
       ]
@@ -1556,6 +1576,7 @@
       "cefr": "A1",
       "ipa": "[ˈɑfdənsˌmað]",
       "countability": "mass",
+      "morphology": "aften (evening) + -s- (linking s) + mad (food)",
       "register": [
         "All"
       ]
@@ -1751,6 +1772,7 @@
       "plural": "supermarkeder",
       "cefr": "A1",
       "ipa": "[ˈsuːbɐˌmɑːkəð]",
+      "morphology": "super- (super-) + marked (market)",
       "register": [
         "All"
       ]
@@ -1933,6 +1955,7 @@
       "plural": "lufthavne",
       "cefr": "A1",
       "ipa": "[ˈlɔfdˌhɑwˀn]",
+      "morphology": "luft (air) + havn (harbor)",
       "register": [
         "All"
       ]
@@ -2610,6 +2633,7 @@
       "plural": "nederdele",
       "cefr": "A2",
       "ipa": "[ˈneðɐˌdeˀl]",
+      "morphology": "neder (lower) + del (part)",
       "register": [
         "All"
       ]
@@ -3169,6 +3193,7 @@
       "danish": "tredive",
       "cefr": "A1",
       "ipa": "[ˈtˢʁɑðvə]",
+      "morphology": "tre (three) + -dive (tens)",
       "register": [
         "All"
       ]
@@ -3192,6 +3217,7 @@
       "plural": "counted in twenties: 50 = \"half-third\" × 20",
       "cefr": "A1",
       "ipa": "[halˈtˢʁɛs]",
+      "morphology": "halvtred (two and a half) + -s (times twenty)",
       "register": [
         "All"
       ]
@@ -4183,6 +4209,7 @@
       "danish": "oversætte",
       "cefr": "A2",
       "ipa": "[ˈɒwɐˌsɛdə]",
+      "morphology": "over (over) + sætte (to set)",
       "register": [
         "All"
       ]
@@ -5111,6 +5138,7 @@
       "danish": "lyserød",
       "cefr": "A2",
       "ipa": "[ˈlyːsəˌʁœðˀ]",
+      "morphology": "lyse (light) + rød (red)",
       "register": [
         "All"
       ]
@@ -5210,6 +5238,7 @@
       "danish": "også",
       "cefr": "A1",
       "ipa": "[ˈʌsə]",
+      "morphology": "og (and) + så (so)",
       "register": [
         "All"
       ]
@@ -5265,6 +5294,7 @@
       "danish": "altid",
       "cefr": "A1",
       "ipa": "[ˈalˌtˢiðˀ]",
+      "morphology": "al (all) + tid (time)",
       "register": [
         "All"
       ]
@@ -5321,6 +5351,7 @@
       "danish": "allerede",
       "cefr": "A1",
       "ipa": "[aləˈʁæːðə]",
+      "morphology": "alle (all) + rede (ready)",
       "register": [
         "All"
       ]
@@ -5376,6 +5407,7 @@
       "danish": "måske",
       "cefr": "A1",
       "ipa": "[mʌˈsɡeˀ]",
+      "morphology": "må (may) + ske (happen)",
       "register": [
         "All"
       ]
@@ -5486,6 +5518,7 @@
       "danish": "selvfølgelig",
       "cefr": "A2",
       "ipa": "[sɛlˈføljəli]",
+      "morphology": "selv (self) + følgelig (consequently)",
       "register": [
         "All"
       ]
@@ -5553,6 +5586,7 @@
       "danish": "ligeud",
       "cefr": "A2",
       "ipa": "[ˈliːəˌuðˀ]",
+      "morphology": "lige (straight) + ud (out)",
       "register": [
         "All"
       ]
@@ -5609,6 +5643,7 @@
       "danish": "hvornår",
       "cefr": "A1",
       "ipa": "[vʌˈnɒˀ]",
+      "morphology": "hvor (where) + når (when)",
       "register": [
         "All"
       ]
@@ -5620,6 +5655,7 @@
       "danish": "hvordan",
       "cefr": "A1",
       "ipa": "[vʌˈdan]",
+      "morphology": "hvor (how) + dan (such)",
       "register": [
         "All"
       ]
@@ -5631,6 +5667,7 @@
       "danish": "hvorfor",
       "cefr": "A1",
       "ipa": "[ˈvɒːfʌ]",
+      "morphology": "hvor (where) + for (for)",
       "register": [
         "All"
       ]
@@ -5977,6 +6014,7 @@
       "danish": "ingenting",
       "cefr": "A2",
       "ipa": "[ˈeŋənˌtˢeŋˀ]",
+      "morphology": "ingen (no) + ting (thing)",
       "register": [
         "All"
       ]
@@ -6376,6 +6414,7 @@
       "danish": "selvom",
       "cefr": "A2",
       "ipa": "[sɛlˈʌm]",
+      "morphology": "selv (even) + om (if)",
       "register": [
         "All"
       ]
@@ -6431,6 +6470,7 @@
       "danish": "goddag",
       "cefr": "A1",
       "ipa": "[ɡoˈdæˀ]",
+      "morphology": "god (good) + dag (day)",
       "register": [
         "All"
       ]
@@ -6442,6 +6482,7 @@
       "danish": "godmorgen",
       "cefr": "A1",
       "ipa": "[ɡoˈmɒːɒn]",
+      "morphology": "god (good) + morgen (morning)",
       "register": [
         "All"
       ]
@@ -6453,6 +6494,7 @@
       "danish": "godaften",
       "cefr": "A1",
       "ipa": "[ɡoˈɑfdən]",
+      "morphology": "god (good) + aften (evening)",
       "register": [
         "All"
       ]
@@ -6464,6 +6506,7 @@
       "danish": "godnat",
       "cefr": "A1",
       "ipa": "[ɡoˈnat]",
+      "morphology": "god (good) + nat (night)",
       "register": [
         "All"
       ]
@@ -6475,6 +6518,7 @@
       "danish": "farvel",
       "cefr": "A1",
       "ipa": "[fɑˈvɛl]",
+      "morphology": "far (travel) + vel (well)",
       "register": [
         "All"
       ]
@@ -6544,6 +6588,7 @@
       "danish": "værsgo",
       "cefr": "A1",
       "ipa": "[ˈvæɐ̯sɡo]",
+      "morphology": "vær (be) + så (so) + go (good)",
       "register": [
         "All"
       ]
@@ -6556,6 +6601,7 @@
       "cefr": "A2",
       "ipa": "[ˈvɛlbeˌkʰʌmˀə]",
       "context": "after a meal",
+      "morphology": "vel (well) + bekomme (to agree with)",
       "register": [
         "All"
       ]
@@ -6567,6 +6613,7 @@
       "danish": "undskyld",
       "cefr": "A1",
       "ipa": "[ˈɔnˌsɡylˀ]",
+      "morphology": "und- (away from) + skyld (guilt)",
       "register": [
         "All"
       ]
@@ -6611,6 +6658,7 @@
       "danish": "tillykke",
       "cefr": "A2",
       "ipa": "[tˢeˈløɡə]",
+      "morphology": "til (to) + lykke (luck)",
       "register": [
         "All"
       ]
@@ -6645,6 +6693,7 @@
       "danish": "sodavand",
       "cefr": "A2",
       "ipa": "[ˈsoːdaˌvanˀ]",
+      "morphology": "soda (soda) + vand (water)",
       "register": [
         "All"
       ],
@@ -6697,6 +6746,7 @@
       "danish": "hanhund",
       "cefr": "A2",
       "ipa": "[ˈhanˌhunˀ]",
+      "morphology": "han (male) + hund (dog)",
       "register": [
         "All"
       ],
@@ -6710,6 +6760,7 @@
       "danish": "sygeplejerske",
       "cefr": "A2",
       "ipa": "[ˈsyːjəˌplɑjɐskə]",
+      "morphology": "syge (the sick) + plejerske (caregiver)",
       "register": [
         "All"
       ],
@@ -6748,6 +6799,7 @@
       "danish": "softwarevirksomhed",
       "cefr": "A2",
       "ipa": "[ˈsʌftwɛːɐ̯ˌviɐ̯ksɔmˌheðˀ]",
+      "morphology": "software (software) + virksomhed (company)",
       "register": [
         "All"
       ],

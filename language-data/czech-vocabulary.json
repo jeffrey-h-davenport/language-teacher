@@ -208,6 +208,7 @@
       "czech": "proč",
       "ipa": "[ˈprot͡ʃ]",
       "cefr": "A1",
+      "morphology": "pro (for) + č (what)",
       "register": [
         "All"
       ]
@@ -484,6 +485,7 @@
       "czech": "nikdy",
       "ipa": "[ˈɲɪɡdɪ]",
       "cefr": "A1",
+      "morphology": "ni- (not) + kdy (when)",
       "register": [
         "All"
       ]
@@ -841,6 +843,7 @@
       "czech": "opravdu",
       "ipa": "[ˈopravdu]",
       "cefr": "A1",
+      "morphology": "o (in) + pravdu (truth)",
       "register": [
         "All"
       ]
@@ -1254,6 +1257,7 @@
       "czech": "pořád",
       "ipa": "[ˈpor̝aːt]",
       "cefr": "A1",
+      "morphology": "po (in) + řád (order)",
       "register": [
         "All"
       ]
@@ -2220,6 +2224,7 @@
       "czech": "takhle",
       "ipa": "[ˈtaɡɦlɛ]",
       "cefr": "A1",
+      "morphology": "tak (so) + hle (look)",
       "register": [
         "All"
       ]
@@ -2242,6 +2247,7 @@
       "czech": "proto",
       "ipa": "[ˈproto]",
       "cefr": "A1",
+      "morphology": "pro (for) + to (that)",
       "register": [
         "All"
       ]
@@ -3553,6 +3559,7 @@
       "czech": "někdy",
       "ipa": "[ˈɲɛɡdɪ]",
       "cefr": "A1",
+      "morphology": "ně- (some) + kdy (when)",
       "register": [
         "All"
       ]
@@ -4013,6 +4020,7 @@
       "czech": "nejlepší",
       "ipa": "[ˈnɛjlɛpʃiː]",
       "cefr": "A1",
+      "morphology": "nej- (most) + lepší (better)",
       "register": [
         "All"
       ],
@@ -5665,6 +5673,7 @@
       "czech": "znovu",
       "ipa": "[ˈznovu]",
       "cefr": "A1",
+      "morphology": "z (from) + novu (new)",
       "register": [
         "All"
       ]
@@ -5792,6 +5801,7 @@
       "czech": "samozřejmě",
       "ipa": "[ˈsamozr̝ɛjm̩ɲɛ]",
       "cefr": "A1",
+      "morphology": "samo (self) + zřejmě (evidently)",
       "register": [
         "All"
       ]
@@ -6401,6 +6411,7 @@
       "czech": "zrovna",
       "ipa": "[ˈzrovna]",
       "cefr": "A1",
+      "morphology": "z (from) + rovna (straight, even)",
       "register": [
         "All"
       ]
@@ -6597,6 +6608,7 @@
       "czech": "potom",
       "ipa": "[ˈpotom]",
       "cefr": "A1",
+      "morphology": "po (after) + tom (that)",
       "register": [
         "All"
       ]
@@ -6912,6 +6924,7 @@
       "plural": "pomoci",
       "ipa": "[ˈpomot͡s]",
       "cefr": "A1",
+      "morphology": "po (by) + moc (power)",
       "register": [
         "All"
       ],
@@ -7027,6 +7040,7 @@
       "ipa": "[ˈpomot͡st]",
       "cefr": "A1",
       "context": "+ dative: pomoct někomu",
+      "morphology": "po (by) + moct (to be able)",
       "register": [
         "All"
       ],
@@ -8683,6 +8697,7 @@
       "czech": "nějak",
       "ipa": "[ˈɲɛjak]",
       "cefr": "A1",
+      "morphology": "ně- (some) + jak (how)",
       "register": [
         "All"
       ]
@@ -9826,6 +9841,7 @@
       "czech": "odsud",
       "ipa": "[ˈotsut]",
       "cefr": "A1",
+      "morphology": "od (from) + -sud (here)",
       "register": [
         "All"
       ]
@@ -9848,6 +9864,7 @@
       "czech": "docela",
       "ipa": "[ˈdot͡sɛla]",
       "cefr": "A1",
+      "morphology": "do (to) + cela (whole)",
       "register": [
         "All"
       ],
@@ -10409,6 +10426,7 @@
       "czech": "předtím",
       "ipa": "[ˈpr̝̊ɛtciːm]",
       "cefr": "A1",
+      "morphology": "před (before) + tím (that)",
       "register": [
         "All"
       ]
@@ -10500,6 +10518,7 @@
       "czech": "zatím",
       "ipa": "[ˈzaciːm]",
       "cefr": "A1",
+      "morphology": "za (during) + tím (that)",
       "register": [
         "All"
       ]
@@ -10511,6 +10530,7 @@
       "czech": "dovnitř",
       "ipa": "[ˈdovɲɪtr̝̊]",
       "cefr": "A1",
+      "morphology": "do (into) + vnitř (inside)",
       "register": [
         "All"
       ]
@@ -11307,6 +11327,7 @@
       "czech": "někde",
       "ipa": "[ˈɲɛɡdɛ]",
       "cefr": "A1",
+      "morphology": "ně- (some) + kde (where)",
       "register": [
         "All"
       ]
@@ -11318,6 +11339,7 @@
       "czech": "dokonce",
       "ipa": "[ˈdokont͡sɛ]",
       "cefr": "A1",
+      "morphology": "do (to) + konce (the end)",
       "register": [
         "All"
       ]
@@ -873881,6 +873903,7 @@
       "czech": "třicet",
       "ipa": "[ˈtr̝̊ɪt͡sɛt]",
       "cefr": "A1",
+      "morphology": "tři (three) + -cet (tens)",
       "register": [
         "All"
       ]

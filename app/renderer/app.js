@@ -213,6 +213,7 @@ const BASE_POS = new Set(['noun', 'verb', 'adjective', 'adverb', 'pronoun', 'pre
 // ── Language Data ─────────────────────────────────────
 const FLAGS = {
   'mr': '🇮🇳',
+  'ta': '🇮🇳',
   'bn': '🇧🇩',
   'af': '🇿🇦', 'ar': '🇸🇦', 'cs': '🇨🇿', 'da': '🇩🇰',
   'de': '🇩🇪', 'el': '🇬🇷', 'es': '🇪🇸', 'fi': '🇫🇮',
@@ -241,13 +242,14 @@ const ARTICLES = {
   'no': { masculine: 'en',  feminine: 'ei',  neuter: 'et' },
   'da': { common: 'en',     neuter: 'et' },
   'ro': { masculine: 'un',  feminine: 'o',   neuter: 'un' },
+  'el': { masculine: 'ο',   feminine: 'η',   neuter: 'το', plural: 'οι',  pluralNeuter: 'τα' },
 }
 
 // Register choices by language code, from most elevated to most informal —
 // each language's own established system, taken from the usage labels of its
 // standard dictionary (Duden, Le Robert, DLE, SSJČ, Kielitoimiston sanakirja,
 // Svensk ordbok, NAOB, Den Danske Ordbog, Van Dale, Treccani, Priberam, PWN,
-// Ozhegov, SUM, DEX, HJP, ÉrtSz, TDK, KBBI, 現代漢語詞典, 표준국어대사전, Hoàng Phê's Từ điển tiếng Việt …).
+// Ozhegov, SUM, Triantafyllidis, Cre-A, DEX, HJP, ÉrtSz, TDK, KBBI, 現代漢語詞典, 표준국어대사전, Hoàng Phê's Từ điển tiếng Việt …).
 // Each value is stored on words in the language's own term and carries an
 // English gloss for the editor, the Browse filter and card tooltips.
 // 'All' is universal and always prepended — it's the default, and selecting
@@ -280,6 +282,8 @@ const REGISTER_OPTIONS = {
          ['środowiskowy', 'slang, jargon'], ['wulgarny', 'vulgar']],
   'ru': [['книжное', 'bookish'], ['официальное', 'official'], ['нейтральное', 'neutral'], ['разговорное', 'colloquial'],
          ['просторечное', 'substandard'], ['жаргонное', 'slang'], ['грубое', 'coarse, vulgar']],
+  'el': [['λόγιο', 'learned'], ['επίσημο', 'formal'], ['ουδέτερο', 'neutral'], ['οικείο', 'familiar'],
+         ['λαϊκό', 'folk, casual'], ['αργκό', 'slang'], ['χυδαίο', 'vulgar']],
   'uk': [['книжне', 'bookish'], ['офіційне', 'official'], ['нейтральне', 'neutral'], ['розмовне', 'colloquial'],
          ['просторічне', 'substandard'], ['жаргонне', 'slang'], ['вульгарне', 'vulgar']],
   'sh': [['knjiški', 'bookish'], ['službeni', 'official'], ['neutralni', 'neutral'], ['razgovorni', 'colloquial'],
@@ -296,6 +300,8 @@ const REGISTER_OPTIONS = {
          ['अपशब्द', 'vulgar, abusive']],
   'mr': [['ग्रांथिक', 'bookish'], ['औपचारिक', 'formal'], ['प्रमाण', 'standard'], ['बोलीभाषा', 'colloquial'],
          ['अपशब्द', 'vulgar, abusive']],
+  'ta': [['செய்யுள் வழக்கு', 'poetic'], ['உயர் வழக்கு', 'elevated'], ['எழுத்து வழக்கு', 'written, formal'], ['பொது வழக்கு', 'neutral'],
+         ['பேச்சு வழக்கு', 'colloquial'], ['இழி வழக்கு', 'vulgar']],
   'bn': [['সাধু', 'sadhu (formal literary)'], ['আনুষ্ঠানিক', 'formal'], ['চলিত', 'standard colloquial'], ['ঘরোয়া', 'informal'],
          ['আঞ্চলিক', 'regional'], ['অপভাষা', 'slang'], ['অশ্লীল', 'vulgar']],
   'id': [['sastra', 'literary'], ['hormat', 'respectful'], ['baku', 'standard'], ['cakapan', 'colloquial'],
@@ -479,7 +485,7 @@ function toneSet(lang = currentMeta?.languageCode) {
 // [t̪˭], [k˭] — as a reminder not to aspirate. The data keeps plain IPA.
 // Not marked: affricates (t͡s, ts, tʃ, tɕ…) and stops already marked
 // aspirated (ʰ, as in Hindi).
-const UNASPIRATED_LANGS = new Set(['fr', 'es', 'it', 'pt', 'fi', 'cs', 'pl', 'ru', 'uk', 'sh', 'ro', 'nl', 'hu', 'id', 'hi', 'bn', 'mr'])
+const UNASPIRATED_LANGS = new Set(['fr', 'es', 'it', 'pt', 'fi', 'cs', 'pl', 'ru', 'uk', 'sh', 'ro', 'nl', 'hu', 'id', 'hi', 'bn', 'mr', 'el', 'ta'])
 function displayIpa(ipa, lang = currentLangCode()) {
   if (!ipa || !UNASPIRATED_LANGS.has(lang)) return ipa
   const AFTER_NOT_STOP = /[ʰ˭sʃɕʂʒʐz\u0361\u035C]/u
@@ -572,6 +578,7 @@ function articleFor(word) {
   const map  = ARTICLES[code] || {}
   if (word.countability === 'plural-only') {
     if (word.gender === 'feminine' && map.pluralFeminine) return map.pluralFeminine
+    if (word.gender === 'neuter' && map.pluralNeuter) return map.pluralNeuter
     return map.plural ?? ''
   }
   if (!word.gender) return ''

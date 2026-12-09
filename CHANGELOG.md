@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.83.0 — 2026-12-09
+- New language: Tamil, with 500 words (366 A1, 134 A2) in standard written Tamil
+  - Bracketed IPA following Tamil's voicing rules: stops voiceless at the start of a word or doubled (அப்பா [ɐpːaː]), voiced between vowels and after nasals (மகன் [mɐɡɐn], பந்து [pɐn̪d̪ɯ]); retroflex ட ண ள ழ, the two r's (ர [ɾ], ற [r]), final -u as [ɯ]
+  - Notes give the everyday spoken form where it differs (உணவகம்: in speech ஹோட்டல்; நலமா?: எப்படி இருக்கீங்க?)
+  - Grammar gives each verb's past tense (வா: வந்தேன்) and how dative verbs work (எனக்குத் தெரியும்: I know; எனக்கு காபி பிடிக்கும்: I like coffee)
+  - Word parts for 95 compounds, e.g. the weekdays (திங்கட்கிழமை: திங்கள் (moon) + கிழமை (weekday)) and தொலைக்காட்சி "தொலை (far) + காட்சி (sight)"
+  - 385 words share existing pictures; register labels from the Cre-A dictionary
+  - Vocabulary only for now: no script guide or reading passages
+
+## 0.82.0 — 2026-12-09
+- New language: Greek, with 558 words (396 A1, 162 A2)
+  - Bracketed IPA for every word, including the palatal sounds before e and i ([c], [ç], [ʝ]), i-glides (παιδιά [peˈðʝa], μια [mɲa]) and learned words that keep a full i (εστιατόριο [estiaˈtoɾio]); p, t, k shown as unaspirated
+  - Nouns shown with their article (ο, η, το; plurals οι, τα) and plural form; past tenses of irregular verbs in Grammar (τρώω: έφαγα, έρχομαι: ήρθα)
+  - 425 words share existing pictures
+  - Register labels from the Triantafyllidis dictionary (λόγιο … χυδαίο)
+  - Vocabulary only for now: no alphabet guide or reading passages
+
+## 0.81.1 — 2026-12-09
+- Danish word parts for 52 A1–A2 words, e.g. lufthavn "luft (air) + havn (harbor)", fjernsyn "fjern (distant) + syn (sight)", måske "må (may) + ske (happen)", køleskab "køle (to cool) + skab (cupboard)"; the weekdays show their moon, sun and Norse-god origins (onsdag "ons (Odin) + dag (day)")
+
+## 0.81.0 — 2026-12-09
+- Czech word parts for 23 A1 words, e.g. samozřejmě "samo (self) + zřejmě (evidently)", dokonce "do (to) + konce (the end)", nikdy "ni- (not) + kdy (when)", nejlepší "nej- (most) + lepší (better)", třicet "tři (three) + -cet (tens)"
+
 ## 0.80.2 — 2026-12-05
 - Finnish word parts for 13 more compounds that the Wiktionary pass missed: isovanhemmat "iso (big) + vanhemmat (parents)", lohikäärme, mielihyvin, ilmiselvästi, lääketieteellinen, pääosin, pääepäilty, kilometri, radioaktiivinen, valtameri, arkkipiispa, sivuvaikutus, elinikäinen
 - Fixed parts for lapsenlapsi "lapsen (child's) + lapsi (child)" and kymppitonni "tonni (grand, thousand)"

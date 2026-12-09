@@ -1,0 +1,6300 @@
+{
+  "meta": {
+    "language": "Tamil",
+    "languageCode": "ta",
+    "nativeLanguage": "English",
+    "targetField": "tamil",
+    "learnedThreshold": 10
+  },
+  "words": [
+    {
+      "id": "49dc29a3-a4e5-49c9-aaaa-0464168d8def",
+      "part-of-speech": "noun",
+      "english": "man",
+      "tamil": "ஆண்",
+      "plural": "ஆண்கள்",
+      "cefr": "A1",
+      "ipa": "[aːɳ]",
+      "register": [
+        "All"
+      ],
+      "image": "man"
+    },
+    {
+      "id": "953384e9-8919-4eaa-9369-578a93aadd7d",
+      "part-of-speech": "noun",
+      "english": "woman",
+      "tamil": "பெண்",
+      "plural": "பெண்கள்",
+      "cefr": "A1",
+      "ipa": "[peɳ]",
+      "register": [
+        "All"
+      ],
+      "image": "woman"
+    },
+    {
+      "id": "b0f44ec0-5159-464f-8047-8b7421360fc2",
+      "part-of-speech": "noun",
+      "english": "husband",
+      "tamil": "கணவர்",
+      "plural": "கணவர்கள்",
+      "cefr": "A1",
+      "ipa": "[kɐɳɐʋɐɾ]",
+      "grammar": "polite form; plain: கணவன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a8cd939f-cede-4c1f-bc99-e51f6b10db21",
+      "part-of-speech": "noun",
+      "english": "wife",
+      "tamil": "மனைவி",
+      "plural": "மனைவிகள்",
+      "cefr": "A1",
+      "ipa": "[mɐnɐjʋi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2ee000d8-8c26-42b8-b8c3-6783b0023607",
+      "part-of-speech": "noun",
+      "english": "child; baby",
+      "tamil": "குழந்தை",
+      "plural": "குழந்தைகள்",
+      "cefr": "A1",
+      "ipa": "[kuɻɐn̪d̪ɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "child"
+    },
+    {
+      "id": "3aa5861d-2cfb-494b-a9da-e9d142aad60e",
+      "part-of-speech": "noun",
+      "english": "boy",
+      "tamil": "பையன்",
+      "plural": "பையன்கள்",
+      "cefr": "A1",
+      "ipa": "[pɐjːɐn]",
+      "register": [
+        "All"
+      ],
+      "image": "boy"
+    },
+    {
+      "id": "e7bffa49-02b5-4040-90ae-fa5c63a699a2",
+      "part-of-speech": "noun",
+      "english": "girl",
+      "tamil": "சிறுமி",
+      "plural": "சிறுமிகள்",
+      "cefr": "A1",
+      "ipa": "[sirumi]",
+      "register": [
+        "All"
+      ],
+      "image": "girl"
+    },
+    {
+      "id": "25311005-7002-4e3c-ac80-17eac4901bf8",
+      "part-of-speech": "noun",
+      "english": "person",
+      "tamil": "நபர்",
+      "plural": "நபர்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪ɐbɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "person"
+    },
+    {
+      "id": "0a84cdc4-ae70-4236-bf6a-121d9b534e6d",
+      "part-of-speech": "noun",
+      "english": "father; dad",
+      "tamil": "அப்பா",
+      "plural": "அப்பாக்கள்",
+      "cefr": "A1",
+      "ipa": "[ɐpːaː]",
+      "register": [
+        "All"
+      ],
+      "image": "father"
+    },
+    {
+      "id": "9d5bc014-6788-4082-8ae0-defbaa6caece",
+      "part-of-speech": "noun",
+      "english": "mother; mom",
+      "tamil": "அம்மா",
+      "plural": "அம்மாக்கள்",
+      "cefr": "A1",
+      "ipa": "[ɐmːaː]",
+      "register": [
+        "All"
+      ],
+      "image": "mother"
+    },
+    {
+      "id": "279a9b58-e9d2-4aab-b02e-8a98fe2941eb",
+      "part-of-speech": "noun",
+      "english": "parents",
+      "tamil": "பெற்றோர்",
+      "plural": "பெற்றோர்கள்",
+      "cefr": "A1",
+      "ipa": "[petːroːɾ]",
+      "morphology": "பெற்ற (who gave birth) + -ஓர் (those)",
+      "register": [
+        "All"
+      ],
+      "image": "parents"
+    },
+    {
+      "id": "19a9d093-d3ba-46a2-bd72-ff1740f5a154",
+      "part-of-speech": "noun",
+      "english": "older brother",
+      "tamil": "அண்ணன்",
+      "plural": "அண்ணன்கள்",
+      "cefr": "A1",
+      "ipa": "[ɐɳːɐn]",
+      "register": [
+        "All"
+      ],
+      "image": "brother"
+    },
+    {
+      "id": "da7895b7-5602-4cf1-9cb1-e3848ecaa3bd",
+      "part-of-speech": "noun",
+      "english": "younger brother",
+      "tamil": "தம்பி",
+      "plural": "தம்பிகள்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐmbi]",
+      "register": [
+        "All"
+      ],
+      "image": "brother"
+    },
+    {
+      "id": "fb06c19e-8e68-48ab-8795-b33684f19571",
+      "part-of-speech": "noun",
+      "english": "older sister",
+      "tamil": "அக்கா",
+      "plural": "அக்காக்கள்",
+      "cefr": "A1",
+      "ipa": "[ɐkːaː]",
+      "register": [
+        "All"
+      ],
+      "image": "sister"
+    },
+    {
+      "id": "4b1116b6-e88e-4987-8640-05bb8526f9c8",
+      "part-of-speech": "noun",
+      "english": "younger sister",
+      "tamil": "தங்கை",
+      "plural": "தங்கைகள்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐŋɡɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "sister"
+    },
+    {
+      "id": "39e24d88-d9cd-4274-a037-1d8264e7b9c8",
+      "part-of-speech": "noun",
+      "english": "son",
+      "tamil": "மகன்",
+      "plural": "மகன்கள்",
+      "cefr": "A1",
+      "ipa": "[mɐɡɐn]",
+      "register": [
+        "All"
+      ],
+      "image": "son"
+    },
+    {
+      "id": "661f10e2-27e0-493c-a4e8-d66f1e5a9f8e",
+      "part-of-speech": "noun",
+      "english": "daughter",
+      "tamil": "மகள்",
+      "plural": "மகள்கள்",
+      "cefr": "A1",
+      "ipa": "[mɐɡɐɭ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4cf735d9-d267-47a1-ba62-df582b7f32af",
+      "part-of-speech": "noun",
+      "english": "grandfather",
+      "tamil": "தாத்தா",
+      "plural": "தாத்தாக்கள்",
+      "cefr": "A1",
+      "ipa": "[t̪aːt̪ːaː]",
+      "register": [
+        "All"
+      ],
+      "image": "grandfather"
+    },
+    {
+      "id": "7e3bec5a-8696-4ddb-9a88-49b910c7bb75",
+      "part-of-speech": "noun",
+      "english": "grandmother",
+      "tamil": "பாட்டி",
+      "plural": "பாட்டிகள்",
+      "cefr": "A1",
+      "ipa": "[paːʈːi]",
+      "register": [
+        "All"
+      ],
+      "image": "grandmother"
+    },
+    {
+      "id": "e2f1bc9a-48e1-4a50-979a-8524319d6756",
+      "part-of-speech": "noun",
+      "english": "family",
+      "tamil": "குடும்பம்",
+      "plural": "குடும்பங்கள்",
+      "cefr": "A1",
+      "ipa": "[kuɖumbɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "family"
+    },
+    {
+      "id": "59a29823-b002-4f6d-86f6-dfac4ecc79b5",
+      "part-of-speech": "noun",
+      "english": "friend",
+      "tamil": "நண்பர்",
+      "plural": "நண்பர்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪ɐɳbɐɾ]",
+      "grammar": "polite form; plain (male): நண்பன்",
+      "register": [
+        "All"
+      ],
+      "image": "friend"
+    },
+    {
+      "id": "7593ba15-4ce4-465d-9fd7-13475b6ad414",
+      "part-of-speech": "noun",
+      "english": "friend (female)",
+      "tamil": "தோழி",
+      "plural": "தோழிகள்",
+      "cefr": "A1",
+      "ipa": "[t̪oːɻi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5d54e110-de38-4494-84f8-7d1a8114048f",
+      "part-of-speech": "noun",
+      "english": "teacher",
+      "tamil": "ஆசிரியர்",
+      "plural": "ஆசிரியர்கள்",
+      "cefr": "A1",
+      "ipa": "[aːsiɾijɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "teacher"
+    },
+    {
+      "id": "a422a758-0db8-45c3-a351-0a13219b6522",
+      "part-of-speech": "noun",
+      "english": "student",
+      "tamil": "மாணவர்",
+      "plural": "மாணவர்கள்",
+      "cefr": "A1",
+      "ipa": "[maːɳɐʋɐɾ]",
+      "grammar": "female: மாணவி",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2a9f0007-b779-4d87-9bfa-2b82acbd82f0",
+      "part-of-speech": "noun",
+      "english": "doctor",
+      "tamil": "மருத்துவர்",
+      "plural": "மருத்துவர்கள்",
+      "cefr": "A1",
+      "ipa": "[mɐɾut̪ːuʋɐɾ]",
+      "notes": "in speech usually டாக்டர்",
+      "register": [
+        "All"
+      ],
+      "image": "doctor"
+    },
+    {
+      "id": "db4c03ed-1fc7-4b29-8c7b-205c94e24441",
+      "part-of-speech": "noun",
+      "english": "name",
+      "tamil": "பெயர்",
+      "plural": "பெயர்கள்",
+      "cefr": "A1",
+      "ipa": "[pejɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "name"
+    },
+    {
+      "id": "69a3cfab-a34b-48cd-a00f-c45123428ca6",
+      "part-of-speech": "noun",
+      "english": "time",
+      "tamil": "நேரம்",
+      "plural": "நேரங்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪eːɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "clock"
+    },
+    {
+      "id": "3f45590b-c02d-4efc-a882-0a59e731bc8d",
+      "part-of-speech": "noun",
+      "english": "hour; o'clock; bell",
+      "tamil": "மணி",
+      "plural": "மணிகள்",
+      "cefr": "A1",
+      "ipa": "[mɐɳi]",
+      "notes": "மணி என்ன? (what time is it?)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "388a2ca1-9baa-4d54-84ca-fbc54191ad64",
+      "part-of-speech": "noun",
+      "english": "day",
+      "tamil": "நாள்",
+      "plural": "நாட்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪aːɭ]",
+      "register": [
+        "All"
+      ],
+      "image": "day"
+    },
+    {
+      "id": "e1ccc407-3ef4-43d8-bfc1-53320fda1360",
+      "part-of-speech": "noun",
+      "english": "week",
+      "tamil": "வாரம்",
+      "plural": "வாரங்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋaːɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "week"
+    },
+    {
+      "id": "0f7a5aad-c49c-4a4f-9ffd-588240485fc2",
+      "part-of-speech": "noun",
+      "english": "month",
+      "tamil": "மாதம்",
+      "plural": "மாதங்கள்",
+      "cefr": "A1",
+      "ipa": "[maːd̪ɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "month"
+    },
+    {
+      "id": "7620c7b7-1868-4fc7-88b6-7b894528580c",
+      "part-of-speech": "noun",
+      "english": "year",
+      "tamil": "வருடம்",
+      "plural": "வருடங்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋɐɾuɖɐm]",
+      "notes": "formal: ஆண்டு",
+      "register": [
+        "All"
+      ],
+      "image": "year"
+    },
+    {
+      "id": "6370791f-e076-43bc-90ae-3ce8053d1533",
+      "part-of-speech": "noun",
+      "english": "minute",
+      "tamil": "நிமிடம்",
+      "plural": "நிமிடங்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪imiɖɐm]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "99399ae5-bdc5-4b5f-a31d-9a084df371f9",
+      "part-of-speech": "noun",
+      "english": "morning",
+      "tamil": "காலை",
+      "plural": "காலைகள்",
+      "cefr": "A1",
+      "ipa": "[kaːlɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "good-morning"
+    },
+    {
+      "id": "ef6fa85e-c8ea-48cc-91c0-defc949fd902",
+      "part-of-speech": "noun",
+      "english": "noon; early afternoon",
+      "tamil": "மதியம்",
+      "cefr": "A1",
+      "ipa": "[mɐd̪ijɐm]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b704284a-9e90-4926-85d0-b871b1de3dc9",
+      "part-of-speech": "noun",
+      "english": "evening",
+      "tamil": "மாலை",
+      "plural": "மாலைகள்",
+      "cefr": "A1",
+      "ipa": "[maːlɐj]",
+      "notes": "also \"garland\"",
+      "register": [
+        "All"
+      ],
+      "image": "good-evening"
+    },
+    {
+      "id": "7468fabb-bf02-46d5-ba63-2c77e4c389e6",
+      "part-of-speech": "noun",
+      "english": "night",
+      "tamil": "இரவு",
+      "plural": "இரவுகள்",
+      "cefr": "A1",
+      "ipa": "[iɾɐʋɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "good-night"
+    },
+    {
+      "id": "e88017cd-ca38-4b09-a97f-2abebfd633b8",
+      "part-of-speech": "noun",
+      "english": "weekend",
+      "tamil": "வார இறுதி",
+      "cefr": "A1",
+      "ipa": "[ʋaːɾɐ irud̪i]",
+      "morphology": "வார (week's) + இறுதி (end)",
+      "register": [
+        "All"
+      ],
+      "image": "weekend"
+    },
+    {
+      "id": "4f9d7a2d-4096-4e39-a51f-62f5ae4d71f5",
+      "part-of-speech": "noun",
+      "english": "Sunday",
+      "tamil": "ஞாயிற்றுக்கிழமை",
+      "cefr": "A1",
+      "ipa": "[ɲaːjitːrukːiɻɐmɐj]",
+      "morphology": "ஞாயிறு (sun) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "sunday"
+    },
+    {
+      "id": "1a309875-612f-495a-816a-288b9518ecdf",
+      "part-of-speech": "noun",
+      "english": "Monday",
+      "tamil": "திங்கட்கிழமை",
+      "cefr": "A1",
+      "ipa": "[t̪iŋɡɐʈkiɻɐmɐj]",
+      "morphology": "திங்கள் (moon) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "monday"
+    },
+    {
+      "id": "b8c11ebe-a04e-4ce7-bdd9-ac89d3494224",
+      "part-of-speech": "noun",
+      "english": "Tuesday",
+      "tamil": "செவ்வாய்க்கிழமை",
+      "cefr": "A1",
+      "ipa": "[seʋːaːjkːiɻɐmɐj]",
+      "morphology": "செவ்வாய் (Mars) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "tuesday"
+    },
+    {
+      "id": "951bc53d-9915-4a88-ae38-d5db466dcda0",
+      "part-of-speech": "noun",
+      "english": "Wednesday",
+      "tamil": "புதன்கிழமை",
+      "cefr": "A1",
+      "ipa": "[pud̪ɐŋɡiɻɐmɐj]",
+      "morphology": "புதன் (Mercury) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "wednesday"
+    },
+    {
+      "id": "9faf83a2-a390-4343-8b03-bf5a3e2dd3a2",
+      "part-of-speech": "noun",
+      "english": "Thursday",
+      "tamil": "வியாழக்கிழமை",
+      "cefr": "A1",
+      "ipa": "[ʋijaːɻɐkːiɻɐmɐj]",
+      "morphology": "வியாழன் (Jupiter) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "thursday"
+    },
+    {
+      "id": "3bb08eac-f3a9-4ebd-9d67-50626cbe7c6d",
+      "part-of-speech": "noun",
+      "english": "Friday",
+      "tamil": "வெள்ளிக்கிழமை",
+      "cefr": "A1",
+      "ipa": "[ʋeɭːikːiɻɐmɐj]",
+      "morphology": "வெள்ளி (Venus) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "friday"
+    },
+    {
+      "id": "31ac9c2f-6ac4-4fe3-92db-9f4a8fdee75a",
+      "part-of-speech": "noun",
+      "english": "Saturday",
+      "tamil": "சனிக்கிழமை",
+      "cefr": "A1",
+      "ipa": "[sɐnikːiɻɐmɐj]",
+      "morphology": "சனி (Saturn) + கிழமை (weekday)",
+      "register": [
+        "All"
+      ],
+      "image": "saturday"
+    },
+    {
+      "id": "03258cda-3621-4be4-a200-0fbb13c4e963",
+      "part-of-speech": "noun",
+      "english": "January",
+      "tamil": "ஜனவரி",
+      "cefr": "A1",
+      "ipa": "[d͡ʑɐnɐʋɐɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "month-01"
+    },
+    {
+      "id": "a5240d37-d3f3-4c50-87b6-6a6ef9b77a2b",
+      "part-of-speech": "noun",
+      "english": "February",
+      "tamil": "பிப்ரவரி",
+      "cefr": "A1",
+      "ipa": "[pipɾɐʋɐɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "month-02"
+    },
+    {
+      "id": "f79800e5-d56f-4075-9254-63b5c972c5ac",
+      "part-of-speech": "noun",
+      "english": "March",
+      "tamil": "மார்ச்",
+      "cefr": "A1",
+      "ipa": "[maːɾt͡ɕ]",
+      "register": [
+        "All"
+      ],
+      "image": "month-03"
+    },
+    {
+      "id": "cc99b3bd-0884-4d1b-b85c-f616a2b4e3e8",
+      "part-of-speech": "noun",
+      "english": "April",
+      "tamil": "ஏப்ரல்",
+      "cefr": "A1",
+      "ipa": "[eːpɾɐl]",
+      "register": [
+        "All"
+      ],
+      "image": "month-04"
+    },
+    {
+      "id": "e709025d-1cf4-4f2c-b738-9dae23d67b83",
+      "part-of-speech": "noun",
+      "english": "May",
+      "tamil": "மே",
+      "cefr": "A1",
+      "ipa": "[meː]",
+      "register": [
+        "All"
+      ],
+      "image": "month-05"
+    },
+    {
+      "id": "c9bab29f-a7eb-474a-a36b-ffa37ddec918",
+      "part-of-speech": "noun",
+      "english": "June",
+      "tamil": "ஜூன்",
+      "cefr": "A1",
+      "ipa": "[d͡ʑuːn]",
+      "register": [
+        "All"
+      ],
+      "image": "month-06"
+    },
+    {
+      "id": "9e71e261-aa40-47a5-b789-c45423659fe1",
+      "part-of-speech": "noun",
+      "english": "July",
+      "tamil": "ஜூலை",
+      "cefr": "A1",
+      "ipa": "[d͡ʑuːlɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "month-07"
+    },
+    {
+      "id": "1972510e-0db4-4ce2-ba47-35b968f3d861",
+      "part-of-speech": "noun",
+      "english": "August",
+      "tamil": "ஆகஸ்ட்",
+      "cefr": "A1",
+      "ipa": "[aːɡɐsʈ]",
+      "register": [
+        "All"
+      ],
+      "image": "month-08"
+    },
+    {
+      "id": "3bf190e9-9543-4db6-8ad9-405da250e5ba",
+      "part-of-speech": "noun",
+      "english": "September",
+      "tamil": "செப்டம்பர்",
+      "cefr": "A1",
+      "ipa": "[sepʈɐmbɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "month-09"
+    },
+    {
+      "id": "41e85ca5-6fcf-44b2-90cf-5d1e4f141bf4",
+      "part-of-speech": "noun",
+      "english": "October",
+      "tamil": "அக்டோபர்",
+      "cefr": "A1",
+      "ipa": "[ɐkʈoːbɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "month-10"
+    },
+    {
+      "id": "418656a6-5099-4b1c-ad8c-c25287bf3ceb",
+      "part-of-speech": "noun",
+      "english": "November",
+      "tamil": "நவம்பர்",
+      "cefr": "A1",
+      "ipa": "[n̪ɐʋɐmbɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "month-11"
+    },
+    {
+      "id": "9318aaa2-d77a-49cd-b597-ca9350288668",
+      "part-of-speech": "noun",
+      "english": "December",
+      "tamil": "டிசம்பர்",
+      "cefr": "A1",
+      "ipa": "[ʈisɐmbɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "month-12"
+    },
+    {
+      "id": "b474bb42-b878-4342-b87b-4f9ed7b0dc0d",
+      "part-of-speech": "noun",
+      "english": "birthday",
+      "tamil": "பிறந்தநாள்",
+      "plural": "பிறந்தநாட்கள்",
+      "cefr": "A1",
+      "ipa": "[pirɐn̪d̪ɐn̪aːɭ]",
+      "morphology": "பிறந்த (born) + நாள் (day)",
+      "register": [
+        "All"
+      ],
+      "image": "birthday"
+    },
+    {
+      "id": "ffacf560-3dbd-4d3b-acb6-551649d60761",
+      "part-of-speech": "noun",
+      "english": "vacation; holiday",
+      "tamil": "விடுமுறை",
+      "plural": "விடுமுறைகள்",
+      "cefr": "A1",
+      "ipa": "[ʋiɖumurɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "vacation"
+    },
+    {
+      "id": "496086a6-7691-4d50-948a-127645bf0e97",
+      "part-of-speech": "noun",
+      "english": "party; feast",
+      "tamil": "விருந்து",
+      "plural": "விருந்துகள்",
+      "cefr": "A1",
+      "ipa": "[ʋiɾun̪d̪ɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "party"
+    },
+    {
+      "id": "3fc904da-8313-4110-8140-0ea1c299e3f1",
+      "part-of-speech": "noun",
+      "english": "house; home",
+      "tamil": "வீடு",
+      "plural": "வீடுகள்",
+      "cefr": "A1",
+      "ipa": "[ʋiːɖɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "house"
+    },
+    {
+      "id": "c63ca09b-affc-45b7-9c44-6e4289b0d13e",
+      "part-of-speech": "noun",
+      "english": "room",
+      "tamil": "அறை",
+      "plural": "அறைகள்",
+      "cefr": "A1",
+      "ipa": "[ɐrɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "bedroom"
+    },
+    {
+      "id": "2c53b0aa-304f-4c10-83f8-169ff47d2653",
+      "part-of-speech": "noun",
+      "english": "bedroom",
+      "tamil": "படுக்கையறை",
+      "plural": "படுக்கையறைகள்",
+      "cefr": "A1",
+      "ipa": "[pɐɖukːɐjːɐrɐj]",
+      "morphology": "படுக்கை (bed) + அறை (room)",
+      "register": [
+        "All"
+      ],
+      "image": "bedroom"
+    },
+    {
+      "id": "7798e982-0555-44a2-bb5f-fa1f7b0001be",
+      "part-of-speech": "noun",
+      "english": "kitchen",
+      "tamil": "சமையலறை",
+      "plural": "சமையலறைகள்",
+      "cefr": "A1",
+      "ipa": "[sɐmɐjːɐlɐrɐj]",
+      "morphology": "சமையல் (cooking) + அறை (room)",
+      "register": [
+        "All"
+      ],
+      "image": "kitchen"
+    },
+    {
+      "id": "679922d7-5624-4fd9-b0dc-0db9ab654608",
+      "part-of-speech": "noun",
+      "english": "bathroom",
+      "tamil": "குளியலறை",
+      "plural": "குளியலறைகள்",
+      "cefr": "A1",
+      "ipa": "[kuɭijɐlɐrɐj]",
+      "morphology": "குளியல் (bathing) + அறை (room)",
+      "register": [
+        "All"
+      ],
+      "image": "bathroom"
+    },
+    {
+      "id": "ff71e08a-ee81-4dc3-a75d-9a1c6e4f04db",
+      "part-of-speech": "noun",
+      "english": "toilet",
+      "tamil": "கழிப்பறை",
+      "plural": "கழிப்பறைகள்",
+      "cefr": "A1",
+      "ipa": "[kɐɻipːɐrɐj]",
+      "morphology": "கழிப்பு (relieving) + அறை (room)",
+      "register": [
+        "All"
+      ],
+      "image": "toilet"
+    },
+    {
+      "id": "0e2ef161-0f18-41e1-a8a7-dabf5676317c",
+      "part-of-speech": "noun",
+      "english": "garden",
+      "tamil": "தோட்டம்",
+      "plural": "தோட்டங்கள்",
+      "cefr": "A1",
+      "ipa": "[t̪oːʈːɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "garden"
+    },
+    {
+      "id": "232fb6fc-ad6d-493d-a582-f3de74820996",
+      "part-of-speech": "noun",
+      "english": "door",
+      "tamil": "கதவு",
+      "plural": "கதவுகள்",
+      "cefr": "A1",
+      "ipa": "[kɐd̪ɐʋɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "door"
+    },
+    {
+      "id": "52501e3f-2721-47e3-9a53-2072aef05a85",
+      "part-of-speech": "noun",
+      "english": "window",
+      "tamil": "ஜன்னல்",
+      "plural": "ஜன்னல்கள்",
+      "cefr": "A1",
+      "ipa": "[d͡ʑɐnːɐl]",
+      "register": [
+        "All"
+      ],
+      "image": "window"
+    },
+    {
+      "id": "88c3a9c8-198b-46aa-ac2f-c16549797cd1",
+      "part-of-speech": "noun",
+      "english": "table; desk",
+      "tamil": "மேசை",
+      "plural": "மேசைகள்",
+      "cefr": "A1",
+      "ipa": "[meːsɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "table"
+    },
+    {
+      "id": "4fbb35bd-1e8b-4a46-8317-513521f4c7ed",
+      "part-of-speech": "noun",
+      "english": "chair",
+      "tamil": "நாற்காலி",
+      "plural": "நாற்காலிகள்",
+      "cefr": "A1",
+      "ipa": "[n̪aːrkaːli]",
+      "morphology": "நால் (four) + கால் (leg) + -இ (thing)",
+      "register": [
+        "All"
+      ],
+      "image": "chair"
+    },
+    {
+      "id": "cdfee095-5523-4511-b499-6043604ce928",
+      "part-of-speech": "noun",
+      "english": "bed",
+      "tamil": "கட்டில்",
+      "plural": "கட்டில்கள்",
+      "cefr": "A1",
+      "ipa": "[kɐʈːil]",
+      "register": [
+        "All"
+      ],
+      "image": "bed"
+    },
+    {
+      "id": "fada765d-7623-4b42-8a96-e0219c30b336",
+      "part-of-speech": "noun",
+      "english": "key",
+      "tamil": "சாவி",
+      "plural": "சாவிகள்",
+      "cefr": "A1",
+      "ipa": "[saːʋi]",
+      "register": [
+        "All"
+      ],
+      "image": "key"
+    },
+    {
+      "id": "20f0a35d-736b-4293-858c-df47a6290373",
+      "part-of-speech": "noun",
+      "english": "television",
+      "tamil": "தொலைக்காட்சி",
+      "plural": "தொலைக்காட்சிகள்",
+      "cefr": "A1",
+      "ipa": "[t̪olɐjkːaːʈt͡ɕi]",
+      "notes": "in speech usually டிவி",
+      "morphology": "தொலை (far) + காட்சி (sight)",
+      "register": [
+        "All"
+      ],
+      "image": "television"
+    },
+    {
+      "id": "4a313aa0-2ac4-421e-b5d0-6f5a2106dbcd",
+      "part-of-speech": "noun",
+      "english": "telephone",
+      "tamil": "தொலைபேசி",
+      "plural": "தொலைபேசிகள்",
+      "cefr": "A1",
+      "ipa": "[t̪olɐjpeːsi]",
+      "morphology": "தொலை (far) + பேசி (speaker)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "959bb29f-cbdc-4ae3-9a8e-c11486acc83e",
+      "part-of-speech": "noun",
+      "english": "cell phone",
+      "tamil": "கைபேசி",
+      "plural": "கைபேசிகள்",
+      "cefr": "A1",
+      "ipa": "[kɐjpeːsi]",
+      "notes": "in speech usually செல்போன் or மொபைல்",
+      "morphology": "கை (hand) + பேசி (speaker)",
+      "register": [
+        "All"
+      ],
+      "image": "phone"
+    },
+    {
+      "id": "dc828d87-bd5b-4045-ad36-354aa6096b8d",
+      "part-of-speech": "noun",
+      "english": "computer",
+      "tamil": "கணினி",
+      "plural": "கணினிகள்",
+      "cefr": "A1",
+      "ipa": "[kɐɳini]",
+      "register": [
+        "All"
+      ],
+      "image": "computer"
+    },
+    {
+      "id": "f6e562d3-93e1-43e8-8fc2-135fb7eff01a",
+      "part-of-speech": "noun",
+      "english": "food; meal",
+      "tamil": "சாப்பாடு",
+      "plural": "சாப்பாடுகள்",
+      "cefr": "A1",
+      "ipa": "[saːpːaːɖɯ]",
+      "notes": "formal: உணவு",
+      "register": [
+        "All"
+      ],
+      "image": "meal"
+    },
+    {
+      "id": "a0dfad16-c6ce-4afb-9846-be7e4390ce4b",
+      "part-of-speech": "noun",
+      "english": "water",
+      "tamil": "தண்ணீர்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐɳːiːɾ]",
+      "morphology": "தண் (cool) + நீர் (water)",
+      "register": [
+        "All"
+      ],
+      "image": "water"
+    },
+    {
+      "id": "526ab9f1-3e5e-40c2-abef-87764e7a3d4e",
+      "part-of-speech": "noun",
+      "english": "bread",
+      "tamil": "ரொட்டி",
+      "plural": "ரொட்டிகள்",
+      "cefr": "A1",
+      "ipa": "[ɾoʈːi]",
+      "register": [
+        "All"
+      ],
+      "image": "bread"
+    },
+    {
+      "id": "6e338232-b30a-4ed6-8d10-de8af0bf25d7",
+      "part-of-speech": "noun",
+      "english": "coffee",
+      "tamil": "காபி",
+      "cefr": "A1",
+      "ipa": "[kaːbi]",
+      "register": [
+        "All"
+      ],
+      "image": "coffee"
+    },
+    {
+      "id": "4618b455-3ae1-4743-88b5-5ef0ca143c7b",
+      "part-of-speech": "noun",
+      "english": "tea",
+      "tamil": "டீ",
+      "cefr": "A1",
+      "ipa": "[ʈiː]",
+      "notes": "formal: தேநீர்",
+      "register": [
+        "All"
+      ],
+      "image": "tea"
+    },
+    {
+      "id": "332092bf-ba78-44fe-af7d-7e89d4d73cc7",
+      "part-of-speech": "noun",
+      "english": "milk",
+      "tamil": "பால்",
+      "cefr": "A1",
+      "ipa": "[paːl]",
+      "register": [
+        "All"
+      ],
+      "image": "milk"
+    },
+    {
+      "id": "1d7620b6-fefc-4b4c-a1d7-288e2fa8cbdf",
+      "part-of-speech": "noun",
+      "english": "juice",
+      "tamil": "பழச்சாறு",
+      "plural": "பழச்சாறுகள்",
+      "cefr": "A1",
+      "ipa": "[pɐɻɐt͡ɕːaːrɯ]",
+      "morphology": "பழ (fruit) + சாறு (juice)",
+      "register": [
+        "All"
+      ],
+      "image": "juice"
+    },
+    {
+      "id": "8dffeb0d-7334-4af5-b0ee-edbcbbbf0301",
+      "part-of-speech": "noun",
+      "english": "meat",
+      "tamil": "இறைச்சி",
+      "cefr": "A1",
+      "ipa": "[irɐjt͡ɕːi]",
+      "notes": "in speech usually கறி",
+      "register": [
+        "All"
+      ],
+      "image": "meat"
+    },
+    {
+      "id": "2bb5b7b1-c522-47c5-854e-6487c06fda0d",
+      "part-of-speech": "noun",
+      "english": "chicken",
+      "tamil": "கோழி",
+      "plural": "கோழிகள்",
+      "cefr": "A1",
+      "ipa": "[koːɻi]",
+      "register": [
+        "All"
+      ],
+      "image": "chicken"
+    },
+    {
+      "id": "0a8fee7f-28a7-472d-8919-d872fca6631b",
+      "part-of-speech": "noun",
+      "english": "fish",
+      "tamil": "மீன்",
+      "plural": "மீன்கள்",
+      "cefr": "A1",
+      "ipa": "[miːn]",
+      "register": [
+        "All"
+      ],
+      "image": "fish"
+    },
+    {
+      "id": "855795aa-7ea5-4485-9055-efe707315e3a",
+      "part-of-speech": "noun",
+      "english": "egg",
+      "tamil": "முட்டை",
+      "plural": "முட்டைகள்",
+      "cefr": "A1",
+      "ipa": "[muʈːɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "egg"
+    },
+    {
+      "id": "82af6e82-51ce-42a7-803c-19f7ad6f36a3",
+      "part-of-speech": "noun",
+      "english": "vegetable",
+      "tamil": "காய்கறி",
+      "plural": "காய்கறிகள்",
+      "cefr": "A1",
+      "ipa": "[kaːjkɐri]",
+      "morphology": "காய் (unripe fruit) + கறி (curry)",
+      "register": [
+        "All"
+      ],
+      "image": "vegetable"
+    },
+    {
+      "id": "b88b9521-2e44-4031-8d00-cdc122950cdb",
+      "part-of-speech": "noun",
+      "english": "fruit",
+      "tamil": "பழம்",
+      "plural": "பழங்கள்",
+      "cefr": "A1",
+      "ipa": "[pɐɻɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "fruit"
+    },
+    {
+      "id": "2eb3021e-9107-4e53-af67-2bb3ded1a5ad",
+      "part-of-speech": "noun",
+      "english": "apple",
+      "tamil": "ஆப்பிள்",
+      "plural": "ஆப்பிள்கள்",
+      "cefr": "A1",
+      "ipa": "[aːpːiɭ]",
+      "register": [
+        "All"
+      ],
+      "image": "apple"
+    },
+    {
+      "id": "aa12734c-a969-4e62-ac0f-ecefe2e91d69",
+      "part-of-speech": "noun",
+      "english": "banana",
+      "tamil": "வாழைப்பழம்",
+      "plural": "வாழைப்பழங்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋaːɻɐjpːɐɻɐm]",
+      "morphology": "வாழை (banana plant) + பழம் (fruit)",
+      "register": [
+        "All"
+      ],
+      "image": "banana"
+    },
+    {
+      "id": "d6ec1abf-d781-4a9a-b1a3-3e4364aea767",
+      "part-of-speech": "noun",
+      "english": "orange",
+      "tamil": "ஆரஞ்சு",
+      "plural": "ஆரஞ்சுகள்",
+      "cefr": "A1",
+      "ipa": "[aːɾɐɲd͡ʑɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "49a8f219-0de9-490d-ad15-f3c0bc9f2e3b",
+      "part-of-speech": "noun",
+      "english": "potato",
+      "tamil": "உருளைக்கிழங்கு",
+      "plural": "உருளைக்கிழங்குகள்",
+      "cefr": "A1",
+      "ipa": "[uɾuɭɐjkːiɻɐŋɡɯ]",
+      "morphology": "உருளை (round) + கிழங்கு (tuber)",
+      "register": [
+        "All"
+      ],
+      "image": "potato"
+    },
+    {
+      "id": "7500aa59-89ca-473e-8084-ca7cdd2d3cde",
+      "part-of-speech": "noun",
+      "english": "rice (uncooked)",
+      "tamil": "அரிசி",
+      "cefr": "A1",
+      "ipa": "[ɐɾisi]",
+      "register": [
+        "All"
+      ],
+      "image": "rice"
+    },
+    {
+      "id": "a4efb7f4-b255-4d47-8ea7-91951ae6fc7f",
+      "part-of-speech": "noun",
+      "english": "rice (cooked)",
+      "tamil": "சோறு",
+      "cefr": "A1",
+      "ipa": "[soːrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "rice"
+    },
+    {
+      "id": "2c7198c0-3e29-4c71-8919-9f98d33f74ef",
+      "part-of-speech": "noun",
+      "english": "sugar",
+      "tamil": "சர்க்கரை",
+      "cefr": "A1",
+      "ipa": "[sɐɾkːɐɾɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "sugar"
+    },
+    {
+      "id": "414c161b-c0ea-4ead-9a33-063d1d3586f5",
+      "part-of-speech": "noun",
+      "english": "butter",
+      "tamil": "வெண்ணெய்",
+      "cefr": "A1",
+      "ipa": "[ʋeɳːej]",
+      "morphology": "வெண் (white) + நெய் (ghee)",
+      "register": [
+        "All"
+      ],
+      "image": "butter"
+    },
+    {
+      "id": "711cf9f4-368a-40d7-ae21-5b4bc60321b0",
+      "part-of-speech": "noun",
+      "english": "idli (steamed rice cake)",
+      "tamil": "இட்லி",
+      "plural": "இட்லிகள்",
+      "cefr": "A1",
+      "ipa": "[iʈli]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a9bc7c2f-cc52-440d-8b6a-ca02e9a59b54",
+      "part-of-speech": "noun",
+      "english": "dosa (rice pancake)",
+      "tamil": "தோசை",
+      "plural": "தோசைகள்",
+      "cefr": "A1",
+      "ipa": "[t̪oːsɐj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ec555b81-9259-4479-824a-0ddf14162682",
+      "part-of-speech": "noun",
+      "english": "breakfast",
+      "tamil": "காலை உணவு",
+      "cefr": "A1",
+      "ipa": "[kaːlɐj uɳɐʋɯ]",
+      "morphology": "காலை (morning) + உணவு (food)",
+      "register": [
+        "All"
+      ],
+      "image": "breakfast"
+    },
+    {
+      "id": "25e14894-8101-4fcf-b6f8-6bd3264ef505",
+      "part-of-speech": "noun",
+      "english": "lunch",
+      "tamil": "மதிய உணவு",
+      "cefr": "A1",
+      "ipa": "[mɐd̪ijɐ uɳɐʋɯ]",
+      "morphology": "மதிய (midday) + உணவு (food)",
+      "register": [
+        "All"
+      ],
+      "image": "lunch"
+    },
+    {
+      "id": "d113a0c7-cd22-46f6-a2a0-1199b277934a",
+      "part-of-speech": "noun",
+      "english": "dinner",
+      "tamil": "இரவு உணவு",
+      "cefr": "A1",
+      "ipa": "[iɾɐʋɯ uɳɐʋɯ]",
+      "morphology": "இரவு (night) + உணவு (food)",
+      "register": [
+        "All"
+      ],
+      "image": "dinner"
+    },
+    {
+      "id": "653c6e1c-5e5e-44bd-a3d0-98f34ae68bf0",
+      "part-of-speech": "noun",
+      "english": "restaurant",
+      "tamil": "உணவகம்",
+      "plural": "உணவகங்கள்",
+      "cefr": "A1",
+      "ipa": "[uɳɐʋɐɡɐm]",
+      "notes": "in speech usually ஹோட்டல்",
+      "morphology": "உணவு (food) + அகம் (place)",
+      "register": [
+        "All"
+      ],
+      "image": "restaurant"
+    },
+    {
+      "id": "1c27d3a4-6618-4552-bfd4-699a2da9e138",
+      "part-of-speech": "noun",
+      "english": "glass; tumbler",
+      "tamil": "டம்ளர்",
+      "plural": "டம்ளர்கள்",
+      "cefr": "A1",
+      "ipa": "[ʈɐmɭɐɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "glass"
+    },
+    {
+      "id": "65ba81ab-6ba6-4a6c-b2fd-fc16f0791ae8",
+      "part-of-speech": "noun",
+      "english": "cup",
+      "tamil": "கோப்பை",
+      "plural": "கோப்பைகள்",
+      "cefr": "A1",
+      "ipa": "[koːpːɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "cup"
+    },
+    {
+      "id": "5aa3843e-3f02-417f-a0c4-8e04e558c06c",
+      "part-of-speech": "noun",
+      "english": "bottle",
+      "tamil": "பாட்டில்",
+      "plural": "பாட்டில்கள்",
+      "cefr": "A1",
+      "ipa": "[paːʈːil]",
+      "register": [
+        "All"
+      ],
+      "image": "bottle"
+    },
+    {
+      "id": "392c4c6c-fff3-4674-b33c-be0fad781643",
+      "part-of-speech": "noun",
+      "english": "town; hometown",
+      "tamil": "ஊர்",
+      "plural": "ஊர்கள்",
+      "cefr": "A1",
+      "ipa": "[uːɾ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "61f670f9-4d08-4a5b-a11a-8519d29bb8fd",
+      "part-of-speech": "noun",
+      "english": "city",
+      "tamil": "நகரம்",
+      "plural": "நகரங்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪ɐɡɐɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "city"
+    },
+    {
+      "id": "7138bdfa-22e9-4e55-960c-8e488d34fd80",
+      "part-of-speech": "noun",
+      "english": "country",
+      "tamil": "நாடு",
+      "plural": "நாடுகள்",
+      "cefr": "A1",
+      "ipa": "[n̪aːɖɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "country"
+    },
+    {
+      "id": "ce5ab64f-5888-4938-8a42-e276ca9eb5d4",
+      "part-of-speech": "noun",
+      "english": "street",
+      "tamil": "தெரு",
+      "plural": "தெருக்கள்",
+      "cefr": "A1",
+      "ipa": "[t̪eɾɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "street"
+    },
+    {
+      "id": "99dda422-7949-4f94-9a23-aa89b9e5123d",
+      "part-of-speech": "noun",
+      "english": "road",
+      "tamil": "சாலை",
+      "plural": "சாலைகள்",
+      "cefr": "A1",
+      "ipa": "[saːlɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "street"
+    },
+    {
+      "id": "a9bc0209-b1e9-44b9-8c0a-4bf94443709c",
+      "part-of-speech": "noun",
+      "english": "store",
+      "tamil": "கடை",
+      "plural": "கடைகள்",
+      "cefr": "A1",
+      "ipa": "[kɐɖɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "store"
+    },
+    {
+      "id": "60919b1c-8651-4cac-b269-912ad010432b",
+      "part-of-speech": "noun",
+      "english": "school",
+      "tamil": "பள்ளி",
+      "plural": "பள்ளிகள்",
+      "cefr": "A1",
+      "ipa": "[pɐɭːi]",
+      "register": [
+        "All"
+      ],
+      "image": "school"
+    },
+    {
+      "id": "b1ac7c01-be34-4e46-a9e7-d68a998f594e",
+      "part-of-speech": "noun",
+      "english": "hospital",
+      "tamil": "மருத்துவமனை",
+      "plural": "மருத்துவமனைகள்",
+      "cefr": "A1",
+      "ipa": "[mɐɾut̪ːuʋɐmɐnɐj]",
+      "morphology": "மருத்துவ (medical) + மனை (house)",
+      "register": [
+        "All"
+      ],
+      "image": "hospital"
+    },
+    {
+      "id": "716811e2-8503-45cf-9793-91cb934b24b2",
+      "part-of-speech": "noun",
+      "english": "bank",
+      "tamil": "வங்கி",
+      "plural": "வங்கிகள்",
+      "cefr": "A1",
+      "ipa": "[ʋɐŋɡi]",
+      "register": [
+        "All"
+      ],
+      "image": "bank"
+    },
+    {
+      "id": "f5ae301d-2ec4-40f6-8c35-8492db0293cc",
+      "part-of-speech": "noun",
+      "english": "park",
+      "tamil": "பூங்கா",
+      "plural": "பூங்காக்கள்",
+      "cefr": "A1",
+      "ipa": "[puːŋɡaː]",
+      "register": [
+        "All"
+      ],
+      "image": "park"
+    },
+    {
+      "id": "79ea7d7a-4da4-4fd4-bec3-ef3b16ec7fc6",
+      "part-of-speech": "noun",
+      "english": "movie theater",
+      "tamil": "திரையரங்கு",
+      "plural": "திரையரங்குகள்",
+      "cefr": "A1",
+      "ipa": "[t̪iɾɐjːɐɾɐŋɡɯ]",
+      "morphology": "திரை (screen) + அரங்கு (hall)",
+      "register": [
+        "All"
+      ],
+      "image": "movie"
+    },
+    {
+      "id": "855281fa-b8bb-4838-8779-fbd158b58e23",
+      "part-of-speech": "noun",
+      "english": "hotel; restaurant",
+      "tamil": "ஹோட்டல்",
+      "plural": "ஹோட்டல்கள்",
+      "cefr": "A1",
+      "ipa": "[hoːʈːɐl]",
+      "register": [
+        "All"
+      ],
+      "image": "hotel"
+    },
+    {
+      "id": "00691325-9644-4c6e-b433-ca51170ea5f3",
+      "part-of-speech": "noun",
+      "english": "train station",
+      "tamil": "ரயில் நிலையம்",
+      "plural": "ரயில் நிலையங்கள்",
+      "cefr": "A1",
+      "ipa": "[ɾɐjil n̪ilɐjːɐm]",
+      "morphology": "ரயில் (train) + நிலையம் (station)",
+      "register": [
+        "All"
+      ],
+      "image": "station"
+    },
+    {
+      "id": "93f51f71-b08f-4363-bddc-50789d9cab5e",
+      "part-of-speech": "noun",
+      "english": "airport",
+      "tamil": "விமான நிலையம்",
+      "plural": "விமான நிலையங்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋimaːnɐ n̪ilɐjːɐm]",
+      "morphology": "விமான (airplane) + நிலையம் (station)",
+      "register": [
+        "All"
+      ],
+      "image": "airport"
+    },
+    {
+      "id": "34bb6252-d95b-4f87-9d73-98759de50fb8",
+      "part-of-speech": "noun",
+      "english": "bus",
+      "tamil": "பேருந்து",
+      "plural": "பேருந்துகள்",
+      "cefr": "A1",
+      "ipa": "[peːɾun̪d̪ɯ]",
+      "notes": "in speech usually பஸ்",
+      "morphology": "பேர் (big) + உந்து (vehicle)",
+      "register": [
+        "All"
+      ],
+      "image": "bus"
+    },
+    {
+      "id": "b9e84840-4e91-4f86-b96b-3f2cf29bcc9a",
+      "part-of-speech": "noun",
+      "english": "train",
+      "tamil": "ரயில்",
+      "plural": "ரயில்கள்",
+      "cefr": "A1",
+      "ipa": "[ɾɐjil]",
+      "register": [
+        "All"
+      ],
+      "image": "train"
+    },
+    {
+      "id": "886f51f3-a084-4966-a8bd-3c0003a0ef55",
+      "part-of-speech": "noun",
+      "english": "car",
+      "tamil": "கார்",
+      "plural": "கார்கள்",
+      "cefr": "A1",
+      "ipa": "[kaːɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "car"
+    },
+    {
+      "id": "f52bd393-15c1-4eb6-88dd-09eca76ed9cb",
+      "part-of-speech": "noun",
+      "english": "bicycle",
+      "tamil": "சைக்கிள்",
+      "plural": "சைக்கிள்கள்",
+      "cefr": "A1",
+      "ipa": "[sɐjkːiɭ]",
+      "notes": "formal: மிதிவண்டி",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "267269ec-fd28-492e-be15-6aec7322a822",
+      "part-of-speech": "noun",
+      "english": "airplane",
+      "tamil": "விமானம்",
+      "plural": "விமானங்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋimaːnɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "airplane"
+    },
+    {
+      "id": "25b07470-779c-4c8d-9516-61498a1ffadb",
+      "part-of-speech": "noun",
+      "english": "ticket",
+      "tamil": "டிக்கெட்",
+      "plural": "டிக்கெட்டுகள்",
+      "cefr": "A1",
+      "ipa": "[ʈikːeʈ]",
+      "notes": "formal: பயணச்சீட்டு",
+      "register": [
+        "All"
+      ],
+      "image": "ticket"
+    },
+    {
+      "id": "85a43af4-2beb-4dc8-928c-e8df18d4fc9a",
+      "part-of-speech": "noun",
+      "english": "sea",
+      "tamil": "கடல்",
+      "plural": "கடல்கள்",
+      "cefr": "A1",
+      "ipa": "[kɐɖɐl]",
+      "register": [
+        "All"
+      ],
+      "image": "sea"
+    },
+    {
+      "id": "bcf0ad46-63fe-446a-808b-c0732010599f",
+      "part-of-speech": "noun",
+      "english": "beach",
+      "tamil": "கடற்கரை",
+      "plural": "கடற்கரைகள்",
+      "cefr": "A1",
+      "ipa": "[kɐɖɐrkɐɾɐj]",
+      "morphology": "கடல் (sea) + கரை (shore)",
+      "register": [
+        "All"
+      ],
+      "image": "beach"
+    },
+    {
+      "id": "fb38e54f-b72a-4cd4-beca-582e23f7bfc7",
+      "part-of-speech": "noun",
+      "english": "tree",
+      "tamil": "மரம்",
+      "plural": "மரங்கள்",
+      "cefr": "A1",
+      "ipa": "[mɐɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "tree"
+    },
+    {
+      "id": "b3c292ee-fc23-4a5a-99e2-81268fefe9e6",
+      "part-of-speech": "noun",
+      "english": "flower",
+      "tamil": "பூ",
+      "plural": "பூக்கள்",
+      "cefr": "A1",
+      "ipa": "[puː]",
+      "register": [
+        "All"
+      ],
+      "image": "flower"
+    },
+    {
+      "id": "a29fc3ff-9fa0-4780-9e19-38e295a3a954",
+      "part-of-speech": "noun",
+      "english": "animal",
+      "tamil": "மிருகம்",
+      "plural": "மிருகங்கள்",
+      "cefr": "A1",
+      "ipa": "[miɾuɡɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "animal"
+    },
+    {
+      "id": "a80eef8b-fd11-41ea-a617-33ae999cb02d",
+      "part-of-speech": "noun",
+      "english": "dog",
+      "tamil": "நாய்",
+      "plural": "நாய்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪aːj]",
+      "register": [
+        "All"
+      ],
+      "image": "dog"
+    },
+    {
+      "id": "6740d170-02a4-4595-9a40-58ee00468042",
+      "part-of-speech": "noun",
+      "english": "cat",
+      "tamil": "பூனை",
+      "plural": "பூனைகள்",
+      "cefr": "A1",
+      "ipa": "[puːnɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "cat"
+    },
+    {
+      "id": "230a8aa2-3a39-4333-8781-a4d59e3c2be2",
+      "part-of-speech": "noun",
+      "english": "bird",
+      "tamil": "பறவை",
+      "plural": "பறவைகள்",
+      "cefr": "A1",
+      "ipa": "[pɐrɐʋɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "bird"
+    },
+    {
+      "id": "150e866c-3e64-4079-9148-b9a5036a4e5a",
+      "part-of-speech": "noun",
+      "english": "weather",
+      "tamil": "வானிலை",
+      "cefr": "A1",
+      "ipa": "[ʋaːnilɐj]",
+      "morphology": "வான் (sky) + நிலை (state)",
+      "register": [
+        "All"
+      ],
+      "image": "weather"
+    },
+    {
+      "id": "795ac54a-b3aa-42df-9c7a-5be061b2012d",
+      "part-of-speech": "noun",
+      "english": "sun",
+      "tamil": "சூரியன்",
+      "cefr": "A1",
+      "ipa": "[suːɾijɐn]",
+      "register": [
+        "All"
+      ],
+      "image": "day"
+    },
+    {
+      "id": "d3a1d3ca-5aea-478b-8351-a0f88c38d4bd",
+      "part-of-speech": "noun",
+      "english": "rain",
+      "tamil": "மழை",
+      "plural": "மழைகள்",
+      "cefr": "A1",
+      "ipa": "[mɐɻɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "rain"
+    },
+    {
+      "id": "79acea9d-a54f-4485-b47e-0b3b6b682843",
+      "part-of-speech": "noun",
+      "english": "head",
+      "tamil": "தலை",
+      "plural": "தலைகள்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐlɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "head"
+    },
+    {
+      "id": "0e0ff592-758a-479c-9d56-a321a0f316a7",
+      "part-of-speech": "noun",
+      "english": "hair",
+      "tamil": "முடி",
+      "plural": "முடிகள்",
+      "cefr": "A1",
+      "ipa": "[muɖi]",
+      "register": [
+        "All"
+      ],
+      "image": "hair"
+    },
+    {
+      "id": "1977ee89-15e8-4038-9b34-5823875044bf",
+      "part-of-speech": "noun",
+      "english": "eye",
+      "tamil": "கண்",
+      "plural": "கண்கள்",
+      "cefr": "A1",
+      "ipa": "[kɐɳ]",
+      "register": [
+        "All"
+      ],
+      "image": "eye"
+    },
+    {
+      "id": "d9ecaae7-59e9-4d26-8918-26b68acd97e0",
+      "part-of-speech": "noun",
+      "english": "ear",
+      "tamil": "காது",
+      "plural": "காதுகள்",
+      "cefr": "A1",
+      "ipa": "[kaːd̪ɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "ear"
+    },
+    {
+      "id": "9c830ad2-e072-4462-aa8c-05b701bd0075",
+      "part-of-speech": "noun",
+      "english": "nose",
+      "tamil": "மூக்கு",
+      "plural": "மூக்குகள்",
+      "cefr": "A1",
+      "ipa": "[muːkːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "nose"
+    },
+    {
+      "id": "32c7cd32-de47-45fa-97e1-5605d9a285e7",
+      "part-of-speech": "noun",
+      "english": "mouth",
+      "tamil": "வாய்",
+      "plural": "வாய்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋaːj]",
+      "register": [
+        "All"
+      ],
+      "image": "mouth"
+    },
+    {
+      "id": "7ecec7c0-4bd6-4a8d-98b0-bbb34c416741",
+      "part-of-speech": "noun",
+      "english": "hand; arm",
+      "tamil": "கை",
+      "plural": "கைகள்",
+      "cefr": "A1",
+      "ipa": "[kɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "hand"
+    },
+    {
+      "id": "fd19bba7-d8ce-4927-a13a-efb77e621dd0",
+      "part-of-speech": "noun",
+      "english": "leg; foot",
+      "tamil": "கால்",
+      "plural": "கால்கள்",
+      "cefr": "A1",
+      "ipa": "[kaːl]",
+      "register": [
+        "All"
+      ],
+      "image": "foot"
+    },
+    {
+      "id": "bb2bd4df-2b55-4d22-9c73-1e68c91aef01",
+      "part-of-speech": "noun",
+      "english": "clothes; dress",
+      "tamil": "உடை",
+      "plural": "உடைகள்",
+      "cefr": "A1",
+      "ipa": "[uɖɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "clothes"
+    },
+    {
+      "id": "c5a2fa1a-ba7b-494d-a62d-f809b6553b10",
+      "part-of-speech": "noun",
+      "english": "shirt",
+      "tamil": "சட்டை",
+      "plural": "சட்டைகள்",
+      "cefr": "A1",
+      "ipa": "[sɐʈːɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "shirt"
+    },
+    {
+      "id": "2673a04a-80ad-4380-a14f-77d6551d357e",
+      "part-of-speech": "noun",
+      "english": "pants",
+      "tamil": "கால்சட்டை",
+      "plural": "கால்சட்டைகள்",
+      "cefr": "A1",
+      "ipa": "[kaːlsɐʈːɐj]",
+      "morphology": "கால் (leg) + சட்டை (shirt, garment)",
+      "register": [
+        "All"
+      ],
+      "image": "pants"
+    },
+    {
+      "id": "0a55c4ba-7397-458d-8416-20ddec87f949",
+      "part-of-speech": "noun",
+      "english": "sari",
+      "tamil": "புடவை",
+      "plural": "புடவைகள்",
+      "cefr": "A1",
+      "ipa": "[puɖɐʋɐj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "025121a9-3381-408a-9261-9d77f7bb33cc",
+      "part-of-speech": "noun",
+      "english": "sandal",
+      "tamil": "செருப்பு",
+      "plural": "செருப்புகள்",
+      "cefr": "A1",
+      "ipa": "[seɾupːɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a00b1367-3e33-4513-9f3a-e13dc0d61c13",
+      "part-of-speech": "noun",
+      "english": "shoe",
+      "tamil": "காலணி",
+      "plural": "காலணிகள்",
+      "cefr": "A1",
+      "ipa": "[kaːlɐɳi]",
+      "morphology": "கால் (foot) + அணி (wear)",
+      "register": [
+        "All"
+      ],
+      "image": "shoe"
+    },
+    {
+      "id": "870c5592-1bbf-4694-8bfa-af2ea720748a",
+      "part-of-speech": "noun",
+      "english": "bag",
+      "tamil": "பை",
+      "plural": "பைகள்",
+      "cefr": "A1",
+      "ipa": "[pɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "bag"
+    },
+    {
+      "id": "d218582e-de1d-407f-8ba1-571429557173",
+      "part-of-speech": "noun",
+      "english": "work; job",
+      "tamil": "வேலை",
+      "plural": "வேலைகள்",
+      "cefr": "A1",
+      "ipa": "[ʋeːlɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "work"
+    },
+    {
+      "id": "8b90084e-c2c3-41c6-b9ad-8e2118206435",
+      "part-of-speech": "noun",
+      "english": "money",
+      "tamil": "பணம்",
+      "cefr": "A1",
+      "ipa": "[pɐɳɐm]",
+      "notes": "in speech also காசு",
+      "register": [
+        "All"
+      ],
+      "image": "money"
+    },
+    {
+      "id": "92cce27c-1960-450a-989e-1072e0f9ab61",
+      "part-of-speech": "noun",
+      "english": "rupee",
+      "tamil": "ரூபாய்",
+      "plural": "ரூபாய்கள்",
+      "cefr": "A1",
+      "ipa": "[ɾuːbaːj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f92c2d6a-5388-4967-99f0-efc79a673e15",
+      "part-of-speech": "noun",
+      "english": "price",
+      "tamil": "விலை",
+      "plural": "விலைகள்",
+      "cefr": "A1",
+      "ipa": "[ʋilɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "price"
+    },
+    {
+      "id": "d9dd3375-98ec-45a3-92cd-e631bfa3a915",
+      "part-of-speech": "noun",
+      "english": "book",
+      "tamil": "புத்தகம்",
+      "plural": "புத்தகங்கள்",
+      "cefr": "A1",
+      "ipa": "[put̪ːɐɡɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "book"
+    },
+    {
+      "id": "f63cbe6a-7679-46eb-8b01-be664021f042",
+      "part-of-speech": "noun",
+      "english": "newspaper",
+      "tamil": "செய்தித்தாள்",
+      "plural": "செய்தித்தாள்கள்",
+      "cefr": "A1",
+      "ipa": "[sejd̪it̪ːaːɭ]",
+      "morphology": "செய்தி (news) + தாள் (sheet)",
+      "register": [
+        "All"
+      ],
+      "image": "newspaper"
+    },
+    {
+      "id": "6e517acf-efee-4993-a183-1b2024d4fdd6",
+      "part-of-speech": "noun",
+      "english": "letter",
+      "tamil": "கடிதம்",
+      "plural": "கடிதங்கள்",
+      "cefr": "A1",
+      "ipa": "[kɐɖid̪ɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "message"
+    },
+    {
+      "id": "02873cd3-2119-41d7-b2ed-55bf59c8d184",
+      "part-of-speech": "noun",
+      "english": "pen",
+      "tamil": "பேனா",
+      "plural": "பேனாக்கள்",
+      "cefr": "A1",
+      "ipa": "[peːnaː]",
+      "register": [
+        "All"
+      ],
+      "image": "pen"
+    },
+    {
+      "id": "6f10faa1-6571-4bb6-af12-cdab7158509d",
+      "part-of-speech": "noun",
+      "english": "paper",
+      "tamil": "காகிதம்",
+      "plural": "காகிதங்கள்",
+      "cefr": "A1",
+      "ipa": "[kaːɡid̪ɐm]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "aa8764c2-c60d-4ede-8b59-31cbdc80e7ff",
+      "part-of-speech": "noun",
+      "english": "picture; movie",
+      "tamil": "படம்",
+      "plural": "படங்கள்",
+      "cefr": "A1",
+      "ipa": "[pɐɖɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "photo"
+    },
+    {
+      "id": "c83b02eb-4aaa-45ab-b5d2-de0d5f6a5603",
+      "part-of-speech": "noun",
+      "english": "photo",
+      "tamil": "புகைப்படம்",
+      "plural": "புகைப்படங்கள்",
+      "cefr": "A1",
+      "ipa": "[puɡɐjpːɐɖɐm]",
+      "morphology": "புகை (smoke) + படம் (picture)",
+      "register": [
+        "All"
+      ],
+      "image": "photo"
+    },
+    {
+      "id": "bfad1a76-6293-4ba7-877c-0ac71cc97e70",
+      "part-of-speech": "noun",
+      "english": "music",
+      "tamil": "இசை",
+      "cefr": "A1",
+      "ipa": "[isɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "music"
+    },
+    {
+      "id": "692e4b65-7a5b-48f8-a8fb-0281df3c712c",
+      "part-of-speech": "noun",
+      "english": "game; sport",
+      "tamil": "விளையாட்டு",
+      "plural": "விளையாட்டுகள்",
+      "cefr": "A1",
+      "ipa": "[ʋiɭɐjːaːʈːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "sport"
+    },
+    {
+      "id": "26e1c8f1-7209-4214-a5ac-0efdb94b4803",
+      "part-of-speech": "noun",
+      "english": "language",
+      "tamil": "மொழி",
+      "plural": "மொழிகள்",
+      "cefr": "A1",
+      "ipa": "[moɻi]",
+      "register": [
+        "All"
+      ],
+      "image": "language"
+    },
+    {
+      "id": "44645691-381f-4c5c-9e18-bcd746ef7782",
+      "part-of-speech": "noun",
+      "english": "word",
+      "tamil": "சொல்",
+      "plural": "சொற்கள்",
+      "cefr": "A1",
+      "ipa": "[sol]",
+      "notes": "in speech usually வார்த்தை",
+      "register": [
+        "All"
+      ],
+      "image": "word"
+    },
+    {
+      "id": "14d2a3d7-0d31-4433-bdb0-48503665a9ce",
+      "part-of-speech": "noun",
+      "english": "question",
+      "tamil": "கேள்வி",
+      "plural": "கேள்விகள்",
+      "cefr": "A1",
+      "ipa": "[keːɭʋi]",
+      "register": [
+        "All"
+      ],
+      "image": "question"
+    },
+    {
+      "id": "0b2d6258-b43d-4529-aacc-27ebb001b91a",
+      "part-of-speech": "noun",
+      "english": "answer",
+      "tamil": "பதில்",
+      "plural": "பதில்கள்",
+      "cefr": "A1",
+      "ipa": "[pɐd̪il]",
+      "register": [
+        "All"
+      ],
+      "image": "answer"
+    },
+    {
+      "id": "28977c00-3344-4af0-9206-06a1572414f3",
+      "part-of-speech": "noun",
+      "english": "color",
+      "tamil": "நிறம்",
+      "plural": "நிறங்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪irɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "color"
+    },
+    {
+      "id": "6ac22bb7-5d38-4af0-8280-c8bcf3fe5251",
+      "part-of-speech": "noun",
+      "english": "thing; meaning",
+      "tamil": "பொருள்",
+      "plural": "பொருட்கள்",
+      "cefr": "A1",
+      "ipa": "[poɾuɭ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "356ccc2d-7a33-4f60-93eb-65cb0cfc0c14",
+      "part-of-speech": "noun",
+      "english": "number",
+      "tamil": "எண்",
+      "plural": "எண்கள்",
+      "cefr": "A1",
+      "ipa": "[eɳ]",
+      "register": [
+        "All"
+      ],
+      "image": "number"
+    },
+    {
+      "id": "9b175157-76da-441d-aa8c-fdf0cf3c01be",
+      "part-of-speech": "noun",
+      "english": "address",
+      "tamil": "முகவரி",
+      "plural": "முகவரிகள்",
+      "cefr": "A1",
+      "ipa": "[muɡɐʋɐɾi]",
+      "morphology": "முக (front) + வரி (line)",
+      "register": [
+        "All"
+      ],
+      "image": "address"
+    },
+    {
+      "id": "93f54aac-c88f-4b4d-be0c-c45ad025a027",
+      "part-of-speech": "noun",
+      "english": "mistake",
+      "tamil": "தவறு",
+      "plural": "தவறுகள்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐʋɐrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "mistake"
+    },
+    {
+      "id": "700ef258-8d91-4a4a-81b1-c3816fbe3293",
+      "part-of-speech": "noun",
+      "english": "Tamil (language)",
+      "tamil": "தமிழ்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐmiɻ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7d1a6d4e-6500-4eb3-9101-f6d03034c87b",
+      "part-of-speech": "noun",
+      "english": "English (language)",
+      "tamil": "ஆங்கிலம்",
+      "cefr": "A1",
+      "ipa": "[aːŋɡilɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "english"
+    },
+    {
+      "id": "d0300707-6b50-4d8f-b7c4-52b01c3bca24",
+      "part-of-speech": "noun",
+      "english": "India",
+      "tamil": "இந்தியா",
+      "cefr": "A1",
+      "ipa": "[in̪d̪ijaː]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "18a580f2-3a65-437a-bf8a-23d60bdbc825",
+      "part-of-speech": "noun",
+      "english": "Tamil Nadu",
+      "tamil": "தமிழ்நாடு",
+      "cefr": "A1",
+      "ipa": "[t̪ɐmiɻn̪aːɖɯ]",
+      "morphology": "தமிழ் (Tamil) + நாடு (country, land)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "db2485e9-7c11-4ad0-b498-e2d474ef7927",
+      "part-of-speech": "noun",
+      "english": "Chennai",
+      "tamil": "சென்னை",
+      "cefr": "A1",
+      "ipa": "[senːɐj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "992c965d-2de8-418e-b3ce-57ed4d118258",
+      "part-of-speech": "noun",
+      "english": "Sri Lanka",
+      "tamil": "இலங்கை",
+      "cefr": "A1",
+      "ipa": "[ilɐŋɡɐj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a04fd985-ca85-41a6-8a1c-bbf8232e49eb",
+      "part-of-speech": "noun",
+      "english": "zero",
+      "tamil": "பூஜ்யம்",
+      "cefr": "A1",
+      "ipa": "[puːd͡ʑjɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "zero"
+    },
+    {
+      "id": "701272b0-e2fc-4eb2-864b-0e236b4906c2",
+      "part-of-speech": "noun",
+      "english": "one",
+      "tamil": "ஒன்று",
+      "cefr": "A1",
+      "ipa": "[ondrɯ]",
+      "grammar": "before a noun: ஒரு (a, one)",
+      "register": [
+        "All"
+      ],
+      "image": "one"
+    },
+    {
+      "id": "dd4d9ca0-dae9-4863-a7aa-ecdd1844b42b",
+      "part-of-speech": "noun",
+      "english": "two",
+      "tamil": "இரண்டு",
+      "cefr": "A1",
+      "ipa": "[iɾɐɳɖɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "two"
+    },
+    {
+      "id": "1542a573-775f-44af-907a-5eca7795a976",
+      "part-of-speech": "noun",
+      "english": "three",
+      "tamil": "மூன்று",
+      "cefr": "A1",
+      "ipa": "[muːndrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "three"
+    },
+    {
+      "id": "009fd558-dc5c-4bf5-9455-7b0ab77b7e02",
+      "part-of-speech": "noun",
+      "english": "four",
+      "tamil": "நான்கு",
+      "cefr": "A1",
+      "ipa": "[n̪aːŋɡɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "four"
+    },
+    {
+      "id": "a8b7d800-cd47-48d0-a0ce-81f2e532bb46",
+      "part-of-speech": "noun",
+      "english": "five",
+      "tamil": "ஐந்து",
+      "cefr": "A1",
+      "ipa": "[ɐjn̪d̪ɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "five"
+    },
+    {
+      "id": "c4e72d9d-752c-4642-9e09-da2d66bbd002",
+      "part-of-speech": "noun",
+      "english": "six",
+      "tamil": "ஆறு",
+      "cefr": "A1",
+      "ipa": "[aːrɯ]",
+      "notes": "also \"river\"",
+      "register": [
+        "All"
+      ],
+      "image": "six"
+    },
+    {
+      "id": "83635b86-61cb-48e0-8fe9-179780c755ab",
+      "part-of-speech": "noun",
+      "english": "seven",
+      "tamil": "ஏழு",
+      "cefr": "A1",
+      "ipa": "[eːɻɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "seven"
+    },
+    {
+      "id": "9055d5d4-d08f-4413-9b6d-cad6c52bb77a",
+      "part-of-speech": "noun",
+      "english": "eight",
+      "tamil": "எட்டு",
+      "cefr": "A1",
+      "ipa": "[eʈːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "eight"
+    },
+    {
+      "id": "17bfb873-6068-4d3a-bf74-09cb4adf5628",
+      "part-of-speech": "noun",
+      "english": "nine",
+      "tamil": "ஒன்பது",
+      "cefr": "A1",
+      "ipa": "[onbɐd̪ɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "nine"
+    },
+    {
+      "id": "3edcd57f-ee19-49b5-a938-424844516eba",
+      "part-of-speech": "noun",
+      "english": "ten",
+      "tamil": "பத்து",
+      "cefr": "A1",
+      "ipa": "[pɐt̪ːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "ten"
+    },
+    {
+      "id": "359a5f82-7fb2-4fb4-87ec-6cb8da55b00e",
+      "part-of-speech": "noun",
+      "english": "eleven",
+      "tamil": "பதினொன்று",
+      "cefr": "A1",
+      "ipa": "[pɐd̪inondrɯ]",
+      "morphology": "பதின் (ten) + ஒன்று (one)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2209a973-daa6-4a36-aa17-77fe69709591",
+      "part-of-speech": "noun",
+      "english": "twelve",
+      "tamil": "பன்னிரண்டு",
+      "cefr": "A1",
+      "ipa": "[pɐnːiɾɐɳɖɯ]",
+      "morphology": "பன் (ten) + இரண்டு (two)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "57bb7bb9-a00b-471e-8e9b-573e9fae4926",
+      "part-of-speech": "noun",
+      "english": "twenty",
+      "tamil": "இருபது",
+      "cefr": "A1",
+      "ipa": "[iɾubɐd̪ɯ]",
+      "morphology": "இரு (two) + பது (ten)",
+      "register": [
+        "All"
+      ],
+      "image": "twenty"
+    },
+    {
+      "id": "5d467d9b-d343-4700-bd9f-3df0741f403b",
+      "part-of-speech": "noun",
+      "english": "thirty",
+      "tamil": "முப்பது",
+      "cefr": "A1",
+      "ipa": "[mupːɐd̪ɯ]",
+      "morphology": "மு (three) + பது (ten)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "89eb38cd-a5a0-49a3-8e00-9121e4d7bba1",
+      "part-of-speech": "noun",
+      "english": "forty",
+      "tamil": "நாற்பது",
+      "cefr": "A1",
+      "ipa": "[n̪aːrpɐd̪ɯ]",
+      "morphology": "நால் (four) + பது (ten)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "619e9aa1-b865-43a3-b4fa-b13055d172d7",
+      "part-of-speech": "noun",
+      "english": "fifty",
+      "tamil": "ஐம்பது",
+      "cefr": "A1",
+      "ipa": "[ɐjmbɐd̪ɯ]",
+      "morphology": "ஐ (five) + பது (ten)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6c783dd1-04cb-49a4-829d-7d465bf7b1d6",
+      "part-of-speech": "noun",
+      "english": "hundred",
+      "tamil": "நூறு",
+      "cefr": "A1",
+      "ipa": "[n̪uːrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "hundred"
+    },
+    {
+      "id": "df3a80ed-c0e1-47d4-a248-36283ab4dc3e",
+      "part-of-speech": "noun",
+      "english": "thousand",
+      "tamil": "ஆயிரம்",
+      "cefr": "A1",
+      "ipa": "[aːjiɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "thousand"
+    },
+    {
+      "id": "37e2855d-96ab-49c3-a1e2-1d52a770ba7b",
+      "part-of-speech": "verb",
+      "english": "to be; to stay",
+      "tamil": "இரு",
+      "cefr": "A1",
+      "ipa": "[iɾɯ]",
+      "grammar": "present: இருக்கிறேன் (I am); with dative it means \"have\": எனக்கு ஒரு தம்பி இருக்கிறான் (I have a younger brother)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7220f3b9-9e81-4a0f-91bf-f1b6ebcf5766",
+      "part-of-speech": "verb",
+      "english": "to do; to make",
+      "tamil": "செய்",
+      "cefr": "A1",
+      "ipa": "[sej]",
+      "grammar": "past: செய்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "make"
+    },
+    {
+      "id": "a13322b0-139f-439d-8f08-0d05969f281a",
+      "part-of-speech": "verb",
+      "english": "to go",
+      "tamil": "போ",
+      "cefr": "A1",
+      "ipa": "[poː]",
+      "grammar": "past: போனேன்",
+      "register": [
+        "All"
+      ],
+      "image": "go"
+    },
+    {
+      "id": "2d02b481-6d28-4f9c-a238-3a4a05fee818",
+      "part-of-speech": "verb",
+      "english": "to walk; to happen",
+      "tamil": "நட",
+      "cefr": "A1",
+      "ipa": "[n̪ɐɖɐ]",
+      "grammar": "past: நடந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "walk"
+    },
+    {
+      "id": "26b461ba-e5c9-45fa-aa78-e2c174ce849d",
+      "part-of-speech": "verb",
+      "english": "to come",
+      "tamil": "வா",
+      "cefr": "A1",
+      "ipa": "[ʋaː]",
+      "grammar": "past: வந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "come"
+    },
+    {
+      "id": "2e86ebde-4ba6-45df-bfd1-a993f7b7e20b",
+      "part-of-speech": "verb",
+      "english": "to take",
+      "tamil": "எடு",
+      "cefr": "A1",
+      "ipa": "[eɖɯ]",
+      "grammar": "past: எடுத்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "take"
+    },
+    {
+      "id": "36fc792c-cb78-4f20-ae6e-f12e67105e89",
+      "part-of-speech": "verb",
+      "english": "to give",
+      "tamil": "கொடு",
+      "cefr": "A1",
+      "ipa": "[koɖɯ]",
+      "grammar": "past: கொடுத்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "give"
+    },
+    {
+      "id": "6e483e79-4df0-4172-8813-d44b2437736c",
+      "part-of-speech": "verb",
+      "english": "to see; to look",
+      "tamil": "பார்",
+      "cefr": "A1",
+      "ipa": "[paːɾ]",
+      "grammar": "past: பார்த்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "see"
+    },
+    {
+      "id": "016133cd-55ab-4476-a341-b1887b64e9f9",
+      "part-of-speech": "verb",
+      "english": "to hear; to ask",
+      "tamil": "கேள்",
+      "cefr": "A1",
+      "ipa": "[keːɭ]",
+      "grammar": "past: கேட்டேன்",
+      "register": [
+        "All"
+      ],
+      "image": "hear"
+    },
+    {
+      "id": "c480d519-f146-41c4-8550-410c5fcf512c",
+      "part-of-speech": "verb",
+      "english": "to know",
+      "tamil": "தெரியும்",
+      "cefr": "A1",
+      "ipa": "[t̪eɾijum]",
+      "grammar": "with dative: எனக்குத் தெரியும் (I know); negative: தெரியாது",
+      "register": [
+        "All"
+      ],
+      "image": "know"
+    },
+    {
+      "id": "b9183b50-089a-4b8d-b186-0464d76f088c",
+      "part-of-speech": "verb",
+      "english": "to want; to need",
+      "tamil": "வேண்டும்",
+      "cefr": "A1",
+      "ipa": "[ʋeːɳɖum]",
+      "grammar": "with dative: எனக்கு டீ வேண்டும் (I want tea); negative: வேண்டாம்",
+      "register": [
+        "All"
+      ],
+      "image": "want"
+    },
+    {
+      "id": "39cb07e0-7e06-4797-af36-e59addaba99b",
+      "part-of-speech": "verb",
+      "english": "can; to be able",
+      "tamil": "முடியும்",
+      "cefr": "A1",
+      "ipa": "[muɖijum]",
+      "grammar": "with dative: என்னால் முடியும் (I can); negative: முடியாது",
+      "register": [
+        "All"
+      ],
+      "image": "can"
+    },
+    {
+      "id": "21cdf186-25e7-4560-91ea-34d7e48a65e0",
+      "part-of-speech": "verb",
+      "english": "to like",
+      "tamil": "பிடிக்கும்",
+      "cefr": "A1",
+      "ipa": "[piɖikːum]",
+      "grammar": "with dative: எனக்கு காபி பிடிக்கும் (I like coffee); negative: பிடிக்காது",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b85dc447-f7cf-490a-b7af-90258670b928",
+      "part-of-speech": "verb",
+      "english": "to eat",
+      "tamil": "சாப்பிடு",
+      "cefr": "A1",
+      "ipa": "[saːpːiɖɯ]",
+      "grammar": "past: சாப்பிட்டேன்",
+      "register": [
+        "All"
+      ],
+      "image": "eat"
+    },
+    {
+      "id": "f1367184-f064-46f7-b9f3-f8c62aba3be0",
+      "part-of-speech": "verb",
+      "english": "to drink",
+      "tamil": "குடி",
+      "cefr": "A1",
+      "ipa": "[kuɖi]",
+      "grammar": "past: குடித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "drink"
+    },
+    {
+      "id": "8b6ffc51-edaf-4d6e-81e4-f34aaf840b67",
+      "part-of-speech": "verb",
+      "english": "to speak; to talk",
+      "tamil": "பேசு",
+      "cefr": "A1",
+      "ipa": "[peːsɯ]",
+      "grammar": "past: பேசினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "speak"
+    },
+    {
+      "id": "e230780f-2b4c-4dcd-9ed2-7860605f50a3",
+      "part-of-speech": "verb",
+      "english": "to say; to tell",
+      "tamil": "சொல்",
+      "cefr": "A1",
+      "ipa": "[sol]",
+      "grammar": "past: சொன்னேன்",
+      "register": [
+        "All"
+      ],
+      "image": "say"
+    },
+    {
+      "id": "05b087e4-f019-4e3b-b79b-713fe71a9413",
+      "part-of-speech": "verb",
+      "english": "to read; to study",
+      "tamil": "படி",
+      "cefr": "A1",
+      "ipa": "[pɐɖi]",
+      "grammar": "past: படித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "read"
+    },
+    {
+      "id": "c03a43e2-ca25-49bc-81e2-6209d5367427",
+      "part-of-speech": "verb",
+      "english": "to write",
+      "tamil": "எழுது",
+      "cefr": "A1",
+      "ipa": "[eɻud̪ɯ]",
+      "grammar": "past: எழுதினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "write"
+    },
+    {
+      "id": "c53930d8-daa4-4c85-8161-5dc1c7eafd31",
+      "part-of-speech": "verb",
+      "english": "to learn",
+      "tamil": "கற்றுக்கொள்",
+      "cefr": "A1",
+      "ipa": "[kɐtːrukːoɭ]",
+      "grammar": "past: கற்றுக்கொண்டேன்",
+      "morphology": "கற்று (having learned) + கொள் (take for oneself)",
+      "register": [
+        "All"
+      ],
+      "image": "learn"
+    },
+    {
+      "id": "94eafbab-b64b-4c08-9b5a-41b4b2b3fd1a",
+      "part-of-speech": "verb",
+      "english": "to understand",
+      "tamil": "புரியும்",
+      "cefr": "A1",
+      "ipa": "[puɾijum]",
+      "grammar": "with dative: எனக்குப் புரியும் (I understand); negative: புரியாது",
+      "register": [
+        "All"
+      ],
+      "image": "understand"
+    },
+    {
+      "id": "68e386a8-d16d-449e-98e3-06264a23e164",
+      "part-of-speech": "verb",
+      "english": "to think",
+      "tamil": "நினை",
+      "cefr": "A1",
+      "ipa": "[n̪inɐj]",
+      "grammar": "past: நினைத்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "think"
+    },
+    {
+      "id": "00a37a94-be53-4d87-b25e-6e765977a1e1",
+      "part-of-speech": "verb",
+      "english": "to look for",
+      "tamil": "தேடு",
+      "cefr": "A1",
+      "ipa": "[t̪eːɖɯ]",
+      "grammar": "past: தேடினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "search"
+    },
+    {
+      "id": "8671b11f-1ed0-4e75-872e-5e722164aa8a",
+      "part-of-speech": "verb",
+      "english": "to find",
+      "tamil": "கண்டுபிடி",
+      "cefr": "A1",
+      "ipa": "[kɐɳɖupiɖi]",
+      "grammar": "past: கண்டுபிடித்தேன்",
+      "morphology": "கண்டு (having seen) + பிடி (catch)",
+      "register": [
+        "All"
+      ],
+      "image": "find"
+    },
+    {
+      "id": "661a2e3b-7776-4880-9411-1ca3bbfa9399",
+      "part-of-speech": "verb",
+      "english": "to work",
+      "tamil": "வேலை செய்",
+      "cefr": "A1",
+      "ipa": "[ʋeːlɐj sej]",
+      "morphology": "வேலை (work) + செய் (do)",
+      "register": [
+        "All"
+      ],
+      "image": "work"
+    },
+    {
+      "id": "5b615a03-3beb-46af-8d5a-0feb0b6a6787",
+      "part-of-speech": "verb",
+      "english": "to live (reside)",
+      "tamil": "வசி",
+      "cefr": "A1",
+      "ipa": "[ʋɐsi]",
+      "grammar": "past: வசித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "home"
+    },
+    {
+      "id": "058e6914-23cd-4a64-bbe4-5745728b2133",
+      "part-of-speech": "verb",
+      "english": "to sleep",
+      "tamil": "தூங்கு",
+      "cefr": "A1",
+      "ipa": "[t̪uːŋɡɯ]",
+      "grammar": "past: தூங்கினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "sleep"
+    },
+    {
+      "id": "c8407bcf-72be-4629-ae3d-1f727b63d5cf",
+      "part-of-speech": "verb",
+      "english": "to get up; to wake up",
+      "tamil": "எழுந்திரு",
+      "cefr": "A1",
+      "ipa": "[eɻun̪d̪iɾɯ]",
+      "grammar": "past: எழுந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "get-up"
+    },
+    {
+      "id": "1b1fd1ec-5f26-4fad-b783-5497ec19d9ed",
+      "part-of-speech": "verb",
+      "english": "to sit",
+      "tamil": "உட்கார்",
+      "cefr": "A1",
+      "ipa": "[uʈkaːɾ]",
+      "grammar": "past: உட்கார்ந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "sit"
+    },
+    {
+      "id": "b72c0146-29a4-4333-bed8-95d2db93adca",
+      "part-of-speech": "verb",
+      "english": "to stand; to stop",
+      "tamil": "நில்",
+      "cefr": "A1",
+      "ipa": "[n̪il]",
+      "grammar": "past: நின்றேன்",
+      "register": [
+        "All"
+      ],
+      "image": "stand"
+    },
+    {
+      "id": "a18639f2-8fd6-4cf5-a25f-b7a2b1c464df",
+      "part-of-speech": "verb",
+      "english": "to lie down",
+      "tamil": "படு",
+      "cefr": "A1",
+      "ipa": "[pɐɖɯ]",
+      "grammar": "past: படுத்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e146f7b6-0a56-4489-87ba-6305241ceb61",
+      "part-of-speech": "verb",
+      "english": "to run",
+      "tamil": "ஓடு",
+      "cefr": "A1",
+      "ipa": "[oːɖɯ]",
+      "grammar": "past: ஓடினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "quickly"
+    },
+    {
+      "id": "28dfe572-1d7d-4ce5-afd1-305504a0fa6b",
+      "part-of-speech": "verb",
+      "english": "to swim",
+      "tamil": "நீந்து",
+      "cefr": "A1",
+      "ipa": "[n̪iːn̪d̪ɯ]",
+      "grammar": "past: நீந்தினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "swim"
+    },
+    {
+      "id": "8a1ed98f-6c26-412e-bb54-7f49108f7c2d",
+      "part-of-speech": "verb",
+      "english": "to drive",
+      "tamil": "ஓட்டு",
+      "cefr": "A1",
+      "ipa": "[oːʈːɯ]",
+      "grammar": "past: ஓட்டினேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b0f4d7d5-552e-47b7-92d6-d5814d42f661",
+      "part-of-speech": "verb",
+      "english": "to travel",
+      "tamil": "பயணம் செய்",
+      "cefr": "A1",
+      "ipa": "[pɐjɐɳɐm sej]",
+      "morphology": "பயணம் (journey) + செய் (do)",
+      "register": [
+        "All"
+      ],
+      "image": "trip"
+    },
+    {
+      "id": "35230567-a5aa-453b-a62e-774ddcd88de6",
+      "part-of-speech": "verb",
+      "english": "to buy; to receive",
+      "tamil": "வாங்கு",
+      "cefr": "A1",
+      "ipa": "[ʋaːŋɡɯ]",
+      "grammar": "past: வாங்கினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "buy"
+    },
+    {
+      "id": "2b9b088f-3bc5-4142-9522-12a806ae3971",
+      "part-of-speech": "verb",
+      "english": "to pay",
+      "tamil": "செலுத்து",
+      "cefr": "A1",
+      "ipa": "[selut̪ːɯ]",
+      "grammar": "past: செலுத்தினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "pay"
+    },
+    {
+      "id": "a68b67da-cf6a-42f0-b394-6aefda555a82",
+      "part-of-speech": "verb",
+      "english": "to open",
+      "tamil": "திற",
+      "cefr": "A1",
+      "ipa": "[t̪irɐ]",
+      "grammar": "past: திறந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "open"
+    },
+    {
+      "id": "7bbd2a62-ca17-4957-acca-939162bb2c0d",
+      "part-of-speech": "verb",
+      "english": "to close",
+      "tamil": "மூடு",
+      "cefr": "A1",
+      "ipa": "[muːɖɯ]",
+      "grammar": "past: மூடினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "closed"
+    },
+    {
+      "id": "5b1f6e0d-b0b8-4d68-a87a-6b0721563d34",
+      "part-of-speech": "verb",
+      "english": "to wait",
+      "tamil": "காத்திரு",
+      "cefr": "A1",
+      "ipa": "[kaːt̪ːiɾɯ]",
+      "grammar": "past: காத்திருந்தேன்",
+      "morphology": "காத்து (keeping watch) + இரு (be)",
+      "register": [
+        "All"
+      ],
+      "image": "wait"
+    },
+    {
+      "id": "681c6d0e-af5c-4ee7-8100-89f46f074a7d",
+      "part-of-speech": "verb",
+      "english": "to begin",
+      "tamil": "தொடங்கு",
+      "cefr": "A1",
+      "ipa": "[t̪oɖɐŋɡɯ]",
+      "grammar": "past: தொடங்கினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "begin"
+    },
+    {
+      "id": "4f840e3a-96b4-4e9f-927a-b12b5d61c254",
+      "part-of-speech": "verb",
+      "english": "to finish; to end",
+      "tamil": "முடி",
+      "cefr": "A1",
+      "ipa": "[muɖi]",
+      "grammar": "past: முடித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "finish"
+    },
+    {
+      "id": "7c5262ab-a770-44e2-838f-935cd0b0353f",
+      "part-of-speech": "verb",
+      "english": "to stop (something)",
+      "tamil": "நிறுத்து",
+      "cefr": "A1",
+      "ipa": "[n̪irut̪ːɯ]",
+      "grammar": "past: நிறுத்தினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "stop"
+    },
+    {
+      "id": "0fc67379-7b22-40b5-b70f-61622f463015",
+      "part-of-speech": "verb",
+      "english": "to play",
+      "tamil": "விளையாடு",
+      "cefr": "A1",
+      "ipa": "[ʋiɭɐjːaːɖɯ]",
+      "grammar": "past: விளையாடினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "game"
+    },
+    {
+      "id": "6af0ead3-f05c-4741-b47c-cdeb315fba10",
+      "part-of-speech": "verb",
+      "english": "to wash",
+      "tamil": "கழுவு",
+      "cefr": "A1",
+      "ipa": "[kɐɻuʋɯ]",
+      "grammar": "past: கழுவினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "wash"
+    },
+    {
+      "id": "3e988d48-276b-449f-8c53-e235b0ba09df",
+      "part-of-speech": "verb",
+      "english": "to help",
+      "tamil": "உதவு",
+      "cefr": "A1",
+      "ipa": "[ud̪ɐʋɯ]",
+      "grammar": "past: உதவினேன்; usually உதவி செய்",
+      "register": [
+        "All"
+      ],
+      "image": "help"
+    },
+    {
+      "id": "67dc7d1b-7286-45ca-8d54-26978dba4af5",
+      "part-of-speech": "verb",
+      "english": "to call",
+      "tamil": "கூப்பிடு",
+      "cefr": "A1",
+      "ipa": "[kuːpːiɖɯ]",
+      "grammar": "past: கூப்பிட்டேன்",
+      "register": [
+        "All"
+      ],
+      "image": "call"
+    },
+    {
+      "id": "f8ededd6-6154-42db-8218-9bf4f2f414e7",
+      "part-of-speech": "verb",
+      "english": "to sing",
+      "tamil": "பாடு",
+      "cefr": "A1",
+      "ipa": "[paːɖɯ]",
+      "grammar": "past: பாடினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "sing"
+    },
+    {
+      "id": "a004885f-e542-4b26-af7d-6ed93eedcf71",
+      "part-of-speech": "verb",
+      "english": "to dance",
+      "tamil": "ஆடு",
+      "cefr": "A1",
+      "ipa": "[aːɖɯ]",
+      "notes": "also \"goat\" (noun)",
+      "grammar": "past: ஆடினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "dance"
+    },
+    {
+      "id": "c75039df-8e8e-495b-a4f5-33c2a1ac93c7",
+      "part-of-speech": "adjective",
+      "english": "big",
+      "tamil": "பெரிய",
+      "cefr": "A1",
+      "ipa": "[peɾijɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "big"
+    },
+    {
+      "id": "1fb44c82-ca86-4a08-8b52-2c45965cee28",
+      "part-of-speech": "adjective",
+      "english": "small",
+      "tamil": "சின்ன",
+      "cefr": "A1",
+      "ipa": "[sinːɐ]",
+      "notes": "formal: சிறிய",
+      "register": [
+        "All"
+      ],
+      "image": "small"
+    },
+    {
+      "id": "055389ef-0deb-4119-8b61-8cd271933b18",
+      "part-of-speech": "adjective",
+      "english": "good",
+      "tamil": "நல்ல",
+      "cefr": "A1",
+      "ipa": "[n̪ɐlːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "good"
+    },
+    {
+      "id": "a4c97f87-57c1-4bde-92b3-61c9bf76fe41",
+      "part-of-speech": "adjective",
+      "english": "bad",
+      "tamil": "கெட்ட",
+      "cefr": "A1",
+      "ipa": "[keʈːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "bad"
+    },
+    {
+      "id": "8577956c-5c83-4eb6-bbe7-65f83eefa044",
+      "part-of-speech": "adjective",
+      "english": "beautiful",
+      "tamil": "அழகான",
+      "cefr": "A1",
+      "ipa": "[ɐɻɐɡaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "beautiful"
+    },
+    {
+      "id": "20311930-326c-4bdd-b22d-056c3e78525f",
+      "part-of-speech": "adjective",
+      "english": "new",
+      "tamil": "புதிய",
+      "cefr": "A1",
+      "ipa": "[pud̪ijɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "new"
+    },
+    {
+      "id": "c592a92d-3edb-4319-9a5f-1bab943ec320",
+      "part-of-speech": "adjective",
+      "english": "old (of things)",
+      "tamil": "பழைய",
+      "cefr": "A1",
+      "ipa": "[pɐɻɐjːɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ddd79e66-4b03-4595-b367-e1f550191581",
+      "part-of-speech": "adjective",
+      "english": "young; younger",
+      "tamil": "இளைய",
+      "cefr": "A1",
+      "ipa": "[iɭɐjːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "young"
+    },
+    {
+      "id": "74b6caa7-4f09-43b0-953c-8e1df564723d",
+      "part-of-speech": "adjective",
+      "english": "tall",
+      "tamil": "உயரமான",
+      "cefr": "A1",
+      "ipa": "[ujɐɾɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "high"
+    },
+    {
+      "id": "cfdd41a9-bef7-4379-af5c-b33737a19199",
+      "part-of-speech": "adjective",
+      "english": "short",
+      "tamil": "குட்டையான",
+      "cefr": "A1",
+      "ipa": "[kuʈːɐjːaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "short"
+    },
+    {
+      "id": "4e6223a7-8225-448e-83b3-79bf6374bb8d",
+      "part-of-speech": "adjective",
+      "english": "long",
+      "tamil": "நீளமான",
+      "cefr": "A1",
+      "ipa": "[n̪iːɭɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "long"
+    },
+    {
+      "id": "6ed2ed38-b1db-4579-8a3f-e7103f19a154",
+      "part-of-speech": "adjective",
+      "english": "hot",
+      "tamil": "சூடான",
+      "cefr": "A1",
+      "ipa": "[suːɖaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "hot"
+    },
+    {
+      "id": "48f497b3-a695-4557-b546-2a08df4a5d2f",
+      "part-of-speech": "adjective",
+      "english": "cold",
+      "tamil": "குளிர்ந்த",
+      "cefr": "A1",
+      "ipa": "[kuɭiɾn̪d̪ɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "cold"
+    },
+    {
+      "id": "b59752a7-60db-4f28-833b-962b62023c82",
+      "part-of-speech": "adjective",
+      "english": "fast",
+      "tamil": "வேகமான",
+      "cefr": "A1",
+      "ipa": "[ʋeːɡɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "quickly"
+    },
+    {
+      "id": "49af1739-d34b-4df6-bb93-ee9905f47dbe",
+      "part-of-speech": "adjective",
+      "english": "slow",
+      "tamil": "மெதுவான",
+      "cefr": "A1",
+      "ipa": "[med̪uʋaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "slow"
+    },
+    {
+      "id": "43cd19bc-bbec-47ec-a49e-ce5f77e89276",
+      "part-of-speech": "adjective",
+      "english": "easy",
+      "tamil": "எளிதான",
+      "cefr": "A1",
+      "ipa": "[eɭid̪aːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "easy"
+    },
+    {
+      "id": "eb90d524-c676-465e-9f05-865e8e9a3f81",
+      "part-of-speech": "adjective",
+      "english": "difficult",
+      "tamil": "கடினமான",
+      "cefr": "A1",
+      "ipa": "[kɐɖinɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "difficult"
+    },
+    {
+      "id": "b84b806f-1dab-4e66-85c0-17f029c2b071",
+      "part-of-speech": "adjective",
+      "english": "cheap",
+      "tamil": "மலிவான",
+      "cefr": "A1",
+      "ipa": "[mɐliʋaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "cheap"
+    },
+    {
+      "id": "9625f93a-b77b-4cb2-846e-ff809196485c",
+      "part-of-speech": "adjective",
+      "english": "expensive",
+      "tamil": "விலையுயர்ந்த",
+      "cefr": "A1",
+      "ipa": "[ʋilɐjːujɐɾn̪d̪ɐ]",
+      "morphology": "விலை (price) + உயர்ந்த (high)",
+      "register": [
+        "All"
+      ],
+      "image": "expensive"
+    },
+    {
+      "id": "364b100a-4cd1-4165-ae87-191b588b90ac",
+      "part-of-speech": "adjective",
+      "english": "happy",
+      "tamil": "மகிழ்ச்சியான",
+      "cefr": "A1",
+      "ipa": "[mɐɡiɻt͡ɕːijaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "happy"
+    },
+    {
+      "id": "4df35a65-c1fc-4e7d-8fe4-b1d2b2611b38",
+      "part-of-speech": "adjective",
+      "english": "sad",
+      "tamil": "சோகமான",
+      "cefr": "A1",
+      "ipa": "[soːɡɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "sad"
+    },
+    {
+      "id": "1ddaae6a-b370-489d-b967-e5fba8b8848a",
+      "part-of-speech": "adjective",
+      "english": "tired",
+      "tamil": "களைப்பான",
+      "cefr": "A1",
+      "ipa": "[kɐɭɐjpːaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "tired"
+    },
+    {
+      "id": "023e823c-6e9e-4dd9-bdc5-4bdedbb81812",
+      "part-of-speech": "adjective",
+      "english": "delicious",
+      "tamil": "சுவையான",
+      "cefr": "A1",
+      "ipa": "[suʋɐjːaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a081e116-e597-4c37-805b-29b0f3dfa664",
+      "part-of-speech": "adjective",
+      "english": "sweet",
+      "tamil": "இனிப்பான",
+      "cefr": "A1",
+      "ipa": "[inipːaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "21855408-09c3-4776-8896-2dcee6d6f4ee",
+      "part-of-speech": "adjective",
+      "english": "open",
+      "tamil": "திறந்த",
+      "cefr": "A1",
+      "ipa": "[t̪irɐn̪d̪ɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "open"
+    },
+    {
+      "id": "71a34e07-3b3c-48e4-8404-bb7f104eaece",
+      "part-of-speech": "adjective",
+      "english": "closed",
+      "tamil": "மூடிய",
+      "cefr": "A1",
+      "ipa": "[muːɖijɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "closed"
+    },
+    {
+      "id": "4caf41e4-7a57-4757-871f-b6f8fe3ee9ff",
+      "part-of-speech": "adjective",
+      "english": "clean",
+      "tamil": "சுத்தமான",
+      "cefr": "A1",
+      "ipa": "[sut̪ːɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "clean"
+    },
+    {
+      "id": "4bd2f4ad-b46e-4bde-8c9b-0372992a435b",
+      "part-of-speech": "adjective",
+      "english": "dirty",
+      "tamil": "அழுக்கான",
+      "cefr": "A1",
+      "ipa": "[ɐɻukːaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b1316866-d430-4ed2-89ca-9b5f07166eb6",
+      "part-of-speech": "adjective",
+      "english": "ready",
+      "tamil": "தயார்",
+      "cefr": "A1",
+      "ipa": "[t̪ɐjaːɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "ready"
+    },
+    {
+      "id": "d1f6b9a7-596f-420f-b4d4-cce0e3a0bd13",
+      "part-of-speech": "adjective",
+      "english": "other; different",
+      "tamil": "வேறு",
+      "cefr": "A1",
+      "ipa": "[ʋeːrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "other"
+    },
+    {
+      "id": "efc9a071-3303-409d-9a95-5ef895852234",
+      "part-of-speech": "adjective",
+      "english": "red",
+      "tamil": "சிவப்பு",
+      "cefr": "A1",
+      "ipa": "[siʋɐpːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "red"
+    },
+    {
+      "id": "733f76eb-c4dd-40cb-96d2-a4773d75e292",
+      "part-of-speech": "adjective",
+      "english": "blue",
+      "tamil": "நீலம்",
+      "cefr": "A1",
+      "ipa": "[n̪iːlɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "blue"
+    },
+    {
+      "id": "d7efd289-61ec-43fc-b6b2-3078edb89399",
+      "part-of-speech": "adjective",
+      "english": "green",
+      "tamil": "பச்சை",
+      "cefr": "A1",
+      "ipa": "[pɐt͡ɕːɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "green"
+    },
+    {
+      "id": "438bb5d7-8272-4151-b991-52af0fe90a7d",
+      "part-of-speech": "adjective",
+      "english": "yellow",
+      "tamil": "மஞ்சள்",
+      "cefr": "A1",
+      "ipa": "[mɐɲd͡ʑɐɭ]",
+      "notes": "also \"turmeric\"",
+      "register": [
+        "All"
+      ],
+      "image": "yellow"
+    },
+    {
+      "id": "fd09578b-3e54-4a87-8e09-6f14570c2f7b",
+      "part-of-speech": "adjective",
+      "english": "black",
+      "tamil": "கருப்பு",
+      "cefr": "A1",
+      "ipa": "[kɐɾupːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "black"
+    },
+    {
+      "id": "4d403275-970f-4a07-8d20-225fd05088ca",
+      "part-of-speech": "adjective",
+      "english": "white",
+      "tamil": "வெள்ளை",
+      "cefr": "A1",
+      "ipa": "[ʋeɭːɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "white"
+    },
+    {
+      "id": "57ea0cae-e74d-4fc6-ba3a-9562452d72f2",
+      "part-of-speech": "adjective",
+      "english": "brown",
+      "tamil": "பழுப்பு",
+      "cefr": "A1",
+      "ipa": "[pɐɻupːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "brown"
+    },
+    {
+      "id": "e71fcb5a-9754-4ed4-af59-4f7ae7bf039c",
+      "part-of-speech": "adjective",
+      "english": "gray",
+      "tamil": "சாம்பல்",
+      "cefr": "A1",
+      "ipa": "[saːmbɐl]",
+      "notes": "also \"ash\"",
+      "register": [
+        "All"
+      ],
+      "image": "gray"
+    },
+    {
+      "id": "81287850-ff45-406e-96ee-c00b570f3335",
+      "part-of-speech": "adverb",
+      "english": "now",
+      "tamil": "இப்போது",
+      "cefr": "A1",
+      "ipa": "[ipːoːd̪ɯ]",
+      "morphology": "இ (this) + போது (time)",
+      "register": [
+        "All"
+      ],
+      "image": "now"
+    },
+    {
+      "id": "77243ede-14bd-497c-a96c-0466f4dd45a8",
+      "part-of-speech": "adverb",
+      "english": "today",
+      "tamil": "இன்று",
+      "cefr": "A1",
+      "ipa": "[indrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "today"
+    },
+    {
+      "id": "9dc7668e-a661-4041-912f-5ecbb1b1b7a6",
+      "part-of-speech": "adverb",
+      "english": "tomorrow",
+      "tamil": "நாளை",
+      "cefr": "A1",
+      "ipa": "[n̪aːɭɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "tomorrow"
+    },
+    {
+      "id": "8646e132-2d13-40e5-8f20-93de87ce2156",
+      "part-of-speech": "adverb",
+      "english": "yesterday",
+      "tamil": "நேற்று",
+      "cefr": "A1",
+      "ipa": "[n̪eːtːrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "yesterday"
+    },
+    {
+      "id": "82dabd81-b231-495b-be7e-7598a0f257aa",
+      "part-of-speech": "adverb",
+      "english": "here",
+      "tamil": "இங்கே",
+      "cefr": "A1",
+      "ipa": "[iŋɡeː]",
+      "register": [
+        "All"
+      ],
+      "image": "here"
+    },
+    {
+      "id": "e809e9a9-3f32-4955-9e69-51f34ca13a8e",
+      "part-of-speech": "adverb",
+      "english": "there",
+      "tamil": "அங்கே",
+      "cefr": "A1",
+      "ipa": "[ɐŋɡeː]",
+      "register": [
+        "All"
+      ],
+      "image": "there"
+    },
+    {
+      "id": "4d25e2f8-ae99-4bea-9a4e-efe1d9e3998f",
+      "part-of-speech": "adverb",
+      "english": "no; not; there isn't",
+      "tamil": "இல்லை",
+      "cefr": "A1",
+      "ipa": "[ilːɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "no"
+    },
+    {
+      "id": "130bdba0-9364-4f42-bd71-280915b6cacf",
+      "part-of-speech": "interjection",
+      "english": "yes",
+      "tamil": "ஆமாம்",
+      "cefr": "A1",
+      "ipa": "[aːmaːm]",
+      "register": [
+        "All"
+      ],
+      "image": "yes"
+    },
+    {
+      "id": "49936b7f-b6f5-46a0-9d7c-d4a65bcb5558",
+      "part-of-speech": "adverb",
+      "english": "also; even",
+      "tamil": "கூட",
+      "cefr": "A1",
+      "ipa": "[kuːɖɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "also"
+    },
+    {
+      "id": "7b2fa84f-eda5-416c-a058-4daeffc63a7b",
+      "part-of-speech": "adverb",
+      "english": "very",
+      "tamil": "மிகவும்",
+      "cefr": "A1",
+      "ipa": "[miɡɐʋum]",
+      "notes": "in speech usually ரொம்ப",
+      "register": [
+        "All"
+      ],
+      "image": "very"
+    },
+    {
+      "id": "16f46151-edb1-4d25-b6a8-62fc9c67817a",
+      "part-of-speech": "adverb",
+      "english": "a little",
+      "tamil": "கொஞ்சம்",
+      "cefr": "A1",
+      "ipa": "[koɲd͡ʑɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "a-little"
+    },
+    {
+      "id": "69fed3a7-c403-4937-a810-4f54c97085bd",
+      "part-of-speech": "adverb",
+      "english": "a lot",
+      "tamil": "நிறைய",
+      "cefr": "A1",
+      "ipa": "[n̪irɐjːɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "51087572-698d-4593-a939-04ccef938525",
+      "part-of-speech": "adverb",
+      "english": "always",
+      "tamil": "எப்போதும்",
+      "cefr": "A1",
+      "ipa": "[epːoːd̪um]",
+      "morphology": "எப்போது (when) + -உம் (ever)",
+      "register": [
+        "All"
+      ],
+      "image": "always"
+    },
+    {
+      "id": "d95321d6-1089-4959-bde8-bfd15c0d5647",
+      "part-of-speech": "adverb",
+      "english": "never (with a negative verb)",
+      "tamil": "ஒருபோதும்",
+      "cefr": "A1",
+      "ipa": "[oɾupoːd̪um]",
+      "morphology": "ஒரு (one) + போது (time) + -உம் (even)",
+      "register": [
+        "All"
+      ],
+      "image": "never"
+    },
+    {
+      "id": "c6ab5c97-2d29-4ee5-87a8-c9f79d336208",
+      "part-of-speech": "adverb",
+      "english": "sometimes",
+      "tamil": "சில நேரம்",
+      "cefr": "A1",
+      "ipa": "[silɐ n̪eːɾɐm]",
+      "morphology": "சில (some) + நேரம் (time)",
+      "register": [
+        "All"
+      ],
+      "image": "sometimes"
+    },
+    {
+      "id": "3208af35-9cd4-40a9-b79f-7023268a8f73",
+      "part-of-speech": "adverb",
+      "english": "often",
+      "tamil": "அடிக்கடி",
+      "cefr": "A1",
+      "ipa": "[ɐɖikːɐɖi]",
+      "register": [
+        "All"
+      ],
+      "image": "often"
+    },
+    {
+      "id": "a070edd6-fc04-4ee0-8079-52c465dc5fa5",
+      "part-of-speech": "adverb",
+      "english": "already",
+      "tamil": "ஏற்கனவே",
+      "cefr": "A1",
+      "ipa": "[eːrkɐnɐʋeː]",
+      "register": [
+        "All"
+      ],
+      "image": "already"
+    },
+    {
+      "id": "0261128e-1376-4fce-8e8e-e056c9f74765",
+      "part-of-speech": "adverb",
+      "english": "still; yet; more",
+      "tamil": "இன்னும்",
+      "cefr": "A1",
+      "ipa": "[inːum]",
+      "register": [
+        "All"
+      ],
+      "image": "still-going"
+    },
+    {
+      "id": "c288b342-67b5-4bb4-b086-c15d3c0055cf",
+      "part-of-speech": "adverb",
+      "english": "again",
+      "tamil": "மீண்டும்",
+      "cefr": "A1",
+      "ipa": "[miːɳɖum]",
+      "register": [
+        "All"
+      ],
+      "image": "again"
+    },
+    {
+      "id": "e9bf69fb-9040-4acd-858f-1087e42f5804",
+      "part-of-speech": "adverb",
+      "english": "together",
+      "tamil": "ஒன்றாக",
+      "cefr": "A1",
+      "ipa": "[ondraːɡɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "together"
+    },
+    {
+      "id": "1d91f0ad-e8c7-4414-8bcf-ad1eb60c614c",
+      "part-of-speech": "adverb",
+      "english": "maybe",
+      "tamil": "ஒருவேளை",
+      "cefr": "A1",
+      "ipa": "[oɾuʋeːɭɐj]",
+      "morphology": "ஒரு (one) + வேளை (occasion)",
+      "register": [
+        "All"
+      ],
+      "image": "maybe"
+    },
+    {
+      "id": "eb3021c1-832f-47a3-9037-5c30372e14a0",
+      "part-of-speech": "adverb",
+      "english": "later; afterward",
+      "tamil": "பிறகு",
+      "cefr": "A1",
+      "ipa": "[pirɐɡɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "later"
+    },
+    {
+      "id": "6debcd7d-07b7-4600-a96a-bc51cf092c6a",
+      "part-of-speech": "adverb",
+      "english": "first",
+      "tamil": "முதலில்",
+      "cefr": "A1",
+      "ipa": "[mud̪ɐlil]",
+      "register": [
+        "All"
+      ],
+      "image": "first"
+    },
+    {
+      "id": "492720d9-277f-4fd7-9a77-eaa2dafa2c33",
+      "part-of-speech": "adverb",
+      "english": "then; after that",
+      "tamil": "அப்புறம்",
+      "cefr": "A1",
+      "ipa": "[ɐpːurɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "next-step"
+    },
+    {
+      "id": "9e00f582-c2d8-4e8b-a03a-4dccf4043cc7",
+      "part-of-speech": "adverb",
+      "english": "soon; quickly; early",
+      "tamil": "சீக்கிரம்",
+      "cefr": "A1",
+      "ipa": "[siːkːiɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "early"
+    },
+    {
+      "id": "3109a62f-669c-4f69-a287-4200e8b9f7f2",
+      "part-of-speech": "adverb",
+      "english": "late",
+      "tamil": "தாமதமாக",
+      "cefr": "A1",
+      "ipa": "[t̪aːmɐd̪ɐmaːɡɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "late"
+    },
+    {
+      "id": "ea716675-7ade-4b02-bf65-40b2c790cd5a",
+      "part-of-speech": "adverb",
+      "english": "well",
+      "tamil": "நன்றாக",
+      "cefr": "A1",
+      "ipa": "[n̪ɐndraːɡɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "good"
+    },
+    {
+      "id": "474d56be-51c3-441d-9156-b7751a9437e7",
+      "part-of-speech": "adverb",
+      "english": "only",
+      "tamil": "மட்டும்",
+      "cefr": "A1",
+      "ipa": "[mɐʈːum]",
+      "register": [
+        "All"
+      ],
+      "image": "only"
+    },
+    {
+      "id": "7f676533-4d67-4a0a-a0d5-6a5dac0191b3",
+      "part-of-speech": "adverb",
+      "english": "far",
+      "tamil": "தூரம்",
+      "cefr": "A1",
+      "ipa": "[t̪uːɾɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "far"
+    },
+    {
+      "id": "40f48919-b9f6-4b91-a772-8340984a1705",
+      "part-of-speech": "adverb",
+      "english": "near",
+      "tamil": "அருகில்",
+      "cefr": "A1",
+      "ipa": "[ɐɾuɡil]",
+      "register": [
+        "All"
+      ],
+      "image": "near"
+    },
+    {
+      "id": "4a49edf4-85fc-4c01-b850-17dbbaa064be",
+      "part-of-speech": "adverb",
+      "english": "left",
+      "tamil": "இடது",
+      "cefr": "A1",
+      "ipa": "[iɖɐd̪ɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "30ce7248-940c-4644-b5f6-4b9afe9fad1f",
+      "part-of-speech": "adverb",
+      "english": "right",
+      "tamil": "வலது",
+      "cefr": "A1",
+      "ipa": "[ʋɐlɐd̪ɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3cd4c2da-f6cf-486a-a3fe-e9574c6ecc37",
+      "part-of-speech": "adverb",
+      "english": "where",
+      "tamil": "எங்கே",
+      "cefr": "A1",
+      "ipa": "[eŋɡeː]",
+      "register": [
+        "All"
+      ],
+      "image": "where"
+    },
+    {
+      "id": "95a094b7-fcd5-46ca-b134-94079958568c",
+      "part-of-speech": "adverb",
+      "english": "when",
+      "tamil": "எப்போது",
+      "cefr": "A1",
+      "ipa": "[epːoːd̪ɯ]",
+      "morphology": "எ (which) + போது (time)",
+      "register": [
+        "All"
+      ],
+      "image": "when"
+    },
+    {
+      "id": "75cdf6cf-60b9-4f83-9a35-3572dda40ebd",
+      "part-of-speech": "adverb",
+      "english": "how",
+      "tamil": "எப்படி",
+      "cefr": "A1",
+      "ipa": "[epːɐɖi]",
+      "morphology": "எ (which) + படி (way)",
+      "register": [
+        "All"
+      ],
+      "image": "how"
+    },
+    {
+      "id": "507bd38a-b84d-4d97-8c92-5778603e03b5",
+      "part-of-speech": "adverb",
+      "english": "why",
+      "tamil": "ஏன்",
+      "cefr": "A1",
+      "ipa": "[eːn]",
+      "register": [
+        "All"
+      ],
+      "image": "why"
+    },
+    {
+      "id": "bfac2d31-dcee-400d-bcdd-b982f6071e58",
+      "part-of-speech": "adverb",
+      "english": "how much",
+      "tamil": "எவ்வளவு",
+      "cefr": "A1",
+      "ipa": "[eʋːɐɭɐʋɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "how-much"
+    },
+    {
+      "id": "f778f561-bfe8-4f9f-8ab7-af52d6bcdc28",
+      "part-of-speech": "pronoun",
+      "english": "what",
+      "tamil": "என்ன",
+      "cefr": "A1",
+      "ipa": "[enːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "what"
+    },
+    {
+      "id": "07ff5471-4ffa-4051-9327-86a5a66ce628",
+      "part-of-speech": "pronoun",
+      "english": "who",
+      "tamil": "யார்",
+      "cefr": "A1",
+      "ipa": "[jaːɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "who"
+    },
+    {
+      "id": "4dc06f43-a4fe-4b8f-98e2-4ce434284bc4",
+      "part-of-speech": "pronoun",
+      "english": "which (one)",
+      "tamil": "எது",
+      "cefr": "A1",
+      "ipa": "[ed̪ɯ]",
+      "morphology": "எ (which) + அது (it)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "33e35da1-159d-4d66-ac06-341dcb813057",
+      "part-of-speech": "pronoun",
+      "english": "I",
+      "tamil": "நான்",
+      "cefr": "A1",
+      "ipa": "[n̪aːn]",
+      "register": [
+        "All"
+      ],
+      "image": "i"
+    },
+    {
+      "id": "595ad784-fcc9-4261-8641-545c3e9411a1",
+      "part-of-speech": "pronoun",
+      "english": "you (informal)",
+      "tamil": "நீ",
+      "cefr": "A1",
+      "ipa": "[n̪iː]",
+      "grammar": "oblique: உன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "70658672-30c3-4999-8b36-fca8540778c3",
+      "part-of-speech": "pronoun",
+      "english": "you (polite; plural)",
+      "tamil": "நீங்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪iːŋɡɐɭ]",
+      "register": [
+        "All"
+      ],
+      "image": "you-all"
+    },
+    {
+      "id": "dee4e8ac-8d0d-4a97-ad4f-ccb1dca7f14d",
+      "part-of-speech": "pronoun",
+      "english": "he",
+      "tamil": "அவன்",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐn]",
+      "morphology": "அ (that) + -அன் (man)",
+      "register": [
+        "All"
+      ],
+      "image": "he-she"
+    },
+    {
+      "id": "9434423f-232d-4624-988f-10dc7656f032",
+      "part-of-speech": "pronoun",
+      "english": "she",
+      "tamil": "அவள்",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐɭ]",
+      "morphology": "அ (that) + -அள் (woman)",
+      "register": [
+        "All"
+      ],
+      "image": "he-she"
+    },
+    {
+      "id": "81975bcf-72e9-4755-8441-5bf3103a2540",
+      "part-of-speech": "pronoun",
+      "english": "he; she (polite)",
+      "tamil": "அவர்",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐɾ]",
+      "morphology": "அ (that) + -அர் (person)",
+      "register": [
+        "All"
+      ],
+      "image": "he-she"
+    },
+    {
+      "id": "dde52500-da5b-457b-aa83-3ad7aecf6064",
+      "part-of-speech": "pronoun",
+      "english": "it; that",
+      "tamil": "அது",
+      "cefr": "A1",
+      "ipa": "[ɐd̪ɯ]",
+      "morphology": "அ (that) + -து (thing)",
+      "register": [
+        "All"
+      ],
+      "image": "it"
+    },
+    {
+      "id": "e0d824d9-383b-49b9-b3f1-837fcbe15948",
+      "part-of-speech": "pronoun",
+      "english": "this",
+      "tamil": "இது",
+      "cefr": "A1",
+      "ipa": "[id̪ɯ]",
+      "morphology": "இ (this) + -து (thing)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "56cf37d4-8fb5-4e75-9861-30ba8622c292",
+      "part-of-speech": "pronoun",
+      "english": "we (including you)",
+      "tamil": "நாம்",
+      "cefr": "A1",
+      "ipa": "[n̪aːm]",
+      "register": [
+        "All"
+      ],
+      "image": "we"
+    },
+    {
+      "id": "fe855f87-0bf2-4e60-9129-ba76facf6c57",
+      "part-of-speech": "pronoun",
+      "english": "we (not including you)",
+      "tamil": "நாங்கள்",
+      "cefr": "A1",
+      "ipa": "[n̪aːŋɡɐɭ]",
+      "register": [
+        "All"
+      ],
+      "image": "we"
+    },
+    {
+      "id": "7e97660f-1526-40c7-bc59-66796997ae91",
+      "part-of-speech": "pronoun",
+      "english": "they",
+      "tamil": "அவர்கள்",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐɾɡɐɭ]",
+      "register": [
+        "All"
+      ],
+      "image": "they"
+    },
+    {
+      "id": "c83f064a-6489-4beb-816e-46b792016954",
+      "part-of-speech": "pronoun",
+      "english": "my",
+      "tamil": "என்",
+      "cefr": "A1",
+      "ipa": "[en]",
+      "grammar": "also என்னுடைய",
+      "register": [
+        "All"
+      ],
+      "image": "my"
+    },
+    {
+      "id": "afc30ab4-658e-456a-8a98-ff6e9188c7c7",
+      "part-of-speech": "pronoun",
+      "english": "your (informal)",
+      "tamil": "உன்",
+      "cefr": "A1",
+      "ipa": "[un]",
+      "grammar": "also உன்னுடைய",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8fe4fab0-d375-4ecd-b47f-c8850179e30d",
+      "part-of-speech": "pronoun",
+      "english": "your (polite; plural)",
+      "tamil": "உங்கள்",
+      "cefr": "A1",
+      "ipa": "[uŋɡɐɭ]",
+      "grammar": "also உங்களுடைய",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9e0b86c1-a518-40cf-839f-dbfc5dbcd681",
+      "part-of-speech": "pronoun",
+      "english": "his",
+      "tamil": "அவனுடைய",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐnuɖɐjːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "his-her"
+    },
+    {
+      "id": "65d96395-c3cf-4880-9b6a-ebd3ccbd8c73",
+      "part-of-speech": "pronoun",
+      "english": "her",
+      "tamil": "அவளுடைய",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐɭuɖɐjːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "his-her"
+    },
+    {
+      "id": "664cd9c9-2bae-4c76-ae10-f0c1effc9ca6",
+      "part-of-speech": "pronoun",
+      "english": "our (not including you)",
+      "tamil": "எங்கள்",
+      "cefr": "A1",
+      "ipa": "[eŋɡɐɭ]",
+      "register": [
+        "All"
+      ],
+      "image": "our"
+    },
+    {
+      "id": "4e9f89b3-ba44-4898-8d16-89a9262157bf",
+      "part-of-speech": "pronoun",
+      "english": "their",
+      "tamil": "அவர்களுடைய",
+      "cefr": "A1",
+      "ipa": "[ɐʋɐɾɡɐɭuɖɐjːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "their"
+    },
+    {
+      "id": "c4cf0668-980f-497b-a9f2-2edfb851fc0e",
+      "part-of-speech": "pronoun",
+      "english": "all; every",
+      "tamil": "எல்லா",
+      "cefr": "A1",
+      "ipa": "[elːaː]",
+      "grammar": "before a noun: எல்லா நாளும் (every day)",
+      "register": [
+        "All"
+      ],
+      "image": "all"
+    },
+    {
+      "id": "b8cf08f2-321a-4fa0-bd61-40d0be9650ba",
+      "part-of-speech": "pronoun",
+      "english": "each; every",
+      "tamil": "ஒவ்வொரு",
+      "cefr": "A1",
+      "ipa": "[oʋːoɾɯ]",
+      "morphology": "ஒவ் (one) + ஒரு (one)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c7f46582-63b9-4b8e-abc3-1effc3c0dab1",
+      "part-of-speech": "postposition",
+      "english": "with",
+      "tamil": "உடன்",
+      "cefr": "A1",
+      "ipa": "[uɖɐn]",
+      "grammar": "after the noun: அம்மாவுடன் (with Mom)",
+      "register": [
+        "All"
+      ],
+      "image": "with"
+    },
+    {
+      "id": "b23f0467-53e0-47d5-b8fd-f8ac348a1402",
+      "part-of-speech": "postposition",
+      "english": "without",
+      "tamil": "இல்லாமல்",
+      "cefr": "A1",
+      "ipa": "[ilːaːmɐl]",
+      "morphology": "இல்லா (not being) + -மல் (without)",
+      "register": [
+        "All"
+      ],
+      "image": "without"
+    },
+    {
+      "id": "50508898-eba6-44b3-bf70-97d4097a9b2a",
+      "part-of-speech": "postposition",
+      "english": "until; up to",
+      "tamil": "வரை",
+      "cefr": "A1",
+      "ipa": "[ʋɐɾɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "until"
+    },
+    {
+      "id": "e9f80062-ebb4-4003-9cfc-e88f5e839eab",
+      "part-of-speech": "postposition",
+      "english": "about",
+      "tamil": "பற்றி",
+      "cefr": "A1",
+      "ipa": "[pɐtːri]",
+      "grammar": "after the accusative: அதைப் பற்றி (about it)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4efe378a-4efc-450f-ad51-95421564731b",
+      "part-of-speech": "postposition",
+      "english": "on; above",
+      "tamil": "மேல்",
+      "cefr": "A1",
+      "ipa": "[meːl]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c9a72fea-84e4-44c8-9bcb-e69d1336c493",
+      "part-of-speech": "postposition",
+      "english": "under; below",
+      "tamil": "கீழ்",
+      "cefr": "A1",
+      "ipa": "[kiːɻ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d3e000e4-3148-4252-86fe-33ca3dd89294",
+      "part-of-speech": "conjunction",
+      "english": "and",
+      "tamil": "மற்றும்",
+      "cefr": "A1",
+      "ipa": "[mɐtːrum]",
+      "notes": "formal; in speech the suffix -உம் is used: நானும் நீயும் (you and I)",
+      "register": [
+        "All"
+      ],
+      "image": "and"
+    },
+    {
+      "id": "4aaf0918-b136-4812-b7e9-e68711c3a9b1",
+      "part-of-speech": "conjunction",
+      "english": "or",
+      "tamil": "அல்லது",
+      "cefr": "A1",
+      "ipa": "[ɐlːɐd̪ɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "or"
+    },
+    {
+      "id": "89ed8727-f917-46af-8bb2-52e0b1181a5a",
+      "part-of-speech": "conjunction",
+      "english": "but",
+      "tamil": "ஆனால்",
+      "cefr": "A1",
+      "ipa": "[aːnaːl]",
+      "register": [
+        "All"
+      ],
+      "image": "but"
+    },
+    {
+      "id": "0d12f836-3cfb-463a-9c7d-e4b3e85cc8ad",
+      "part-of-speech": "conjunction",
+      "english": "because",
+      "tamil": "ஏனென்றால்",
+      "cefr": "A1",
+      "ipa": "[eːnendraːl]",
+      "morphology": "ஏன் (why) + என்றால் (if you say)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "bca16734-b19f-4d09-b0d7-49af35b42dd1",
+      "part-of-speech": "conjunction",
+      "english": "that (quoting)",
+      "tamil": "என்று",
+      "cefr": "A1",
+      "ipa": "[endrɯ]",
+      "grammar": "after the quoted words: வருவேன் என்று சொன்னான் (he said that he would come)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "222a1c2e-f0d3-47c4-9358-122c8a9b44ae",
+      "part-of-speech": "interjection",
+      "english": "hello",
+      "tamil": "வணக்கம்",
+      "cefr": "A1",
+      "ipa": "[ʋɐɳɐkːɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "hello"
+    },
+    {
+      "id": "a10f49f7-c436-4682-ac3c-7b9c8bcb4c8c",
+      "part-of-speech": "interjection",
+      "english": "thank you",
+      "tamil": "நன்றி",
+      "cefr": "A1",
+      "ipa": "[n̪ɐndri]",
+      "register": [
+        "All"
+      ],
+      "image": "thanks"
+    },
+    {
+      "id": "bf752b9c-a810-4a26-ae23-f40555899514",
+      "part-of-speech": "interjection",
+      "english": "please",
+      "tamil": "தயவுசெய்து",
+      "cefr": "A1",
+      "ipa": "[t̪ɐjɐʋusejd̪ɯ]",
+      "morphology": "தயவு (kindness) + செய்து (doing)",
+      "register": [
+        "All"
+      ],
+      "image": "please"
+    },
+    {
+      "id": "a3a349b7-4679-43d4-aa93-a5cd029d372a",
+      "part-of-speech": "interjection",
+      "english": "sorry; excuse me",
+      "tamil": "மன்னிக்கவும்",
+      "cefr": "A1",
+      "ipa": "[mɐnːikːɐʋum]",
+      "register": [
+        "All"
+      ],
+      "image": "sorry"
+    },
+    {
+      "id": "69fc3a12-fb67-4b65-af84-d2cc28336071",
+      "part-of-speech": "interjection",
+      "english": "okay; right",
+      "tamil": "சரி",
+      "cefr": "A1",
+      "ipa": "[sɐɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "ok"
+    },
+    {
+      "id": "e1ab7334-500c-4711-bf1e-066755ee29c8",
+      "part-of-speech": "interjection",
+      "english": "goodbye",
+      "tamil": "போய் வருகிறேன்",
+      "cefr": "A1",
+      "ipa": "[poːj ʋɐɾuɡireːn]",
+      "notes": "literally \"I'll go and come back\"; in speech போயிட்டு வரேன்",
+      "register": [
+        "All"
+      ],
+      "image": "goodbye"
+    },
+    {
+      "id": "79a69942-7279-41ef-91f5-574ded3d3323",
+      "part-of-speech": "interjection",
+      "english": "how are you?",
+      "tamil": "நலமா?",
+      "cefr": "A1",
+      "ipa": "[n̪ɐlɐmaː]",
+      "notes": "in speech: எப்படி இருக்கீங்க?",
+      "register": [
+        "All"
+      ],
+      "image": "how-are-you"
+    },
+    {
+      "id": "6f8b3a80-192e-4a56-aaf2-a0cdd373f6a0",
+      "part-of-speech": "interjection",
+      "english": "welcome; please come",
+      "tamil": "வாருங்கள்",
+      "cefr": "A1",
+      "ipa": "[ʋaːɾuŋɡɐɭ]",
+      "notes": "in speech: வாங்க",
+      "register": [
+        "All"
+      ],
+      "image": "welcome"
+    },
+    {
+      "id": "da7a1ddd-8b8d-48d7-a353-00262a2a04f0",
+      "part-of-speech": "noun",
+      "english": "uncle (mother's brother)",
+      "tamil": "மாமா",
+      "plural": "மாமாக்கள்",
+      "cefr": "A2",
+      "ipa": "[maːmaː]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "37499b77-d8a0-4d80-a63a-d13a7a7890ea",
+      "part-of-speech": "noun",
+      "english": "aunt (father's sister)",
+      "tamil": "அத்தை",
+      "plural": "அத்தைகள்",
+      "cefr": "A2",
+      "ipa": "[ɐt̪ːɐj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ebbfb566-8a35-483a-978e-c139eda8334a",
+      "part-of-speech": "noun",
+      "english": "mother (formal)",
+      "tamil": "தாய்",
+      "plural": "தாய்மார்கள்",
+      "cefr": "A2",
+      "ipa": "[t̪aːj]",
+      "register": [
+        "All"
+      ],
+      "image": "mother"
+    },
+    {
+      "id": "90235d5a-8abf-4148-9497-4667b66e7c99",
+      "part-of-speech": "noun",
+      "english": "father (formal)",
+      "tamil": "தந்தை",
+      "plural": "தந்தையர்",
+      "cefr": "A2",
+      "ipa": "[t̪ɐn̪d̪ɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "father"
+    },
+    {
+      "id": "e58983c3-e01c-4415-aa9c-a07371bf1061",
+      "part-of-speech": "noun",
+      "english": "neighbor",
+      "tamil": "பக்கத்து வீட்டுக்காரர்",
+      "plural": "பக்கத்து வீட்டுக்காரர்கள்",
+      "cefr": "A2",
+      "ipa": "[pɐkːɐt̪ːɯ ʋiːʈːukːaːɾɐɾ]",
+      "morphology": "பக்கத்து (next-door) + வீட்டு (house's) + காரர் (person)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5928c64c-249e-4cab-8bca-49409b532e07",
+      "part-of-speech": "noun",
+      "english": "colleague",
+      "tamil": "சக ஊழியர்",
+      "plural": "சக ஊழியர்கள்",
+      "cefr": "A2",
+      "ipa": "[sɐɡɐ uːɻijɐɾ]",
+      "morphology": "சக (fellow) + ஊழியர் (worker)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5e4cc48a-c81e-408a-9039-5553a042744c",
+      "part-of-speech": "noun",
+      "english": "age",
+      "tamil": "வயது",
+      "plural": "வயதுகள்",
+      "cefr": "A2",
+      "ipa": "[ʋɐjɐd̪ɯ]",
+      "notes": "உங்கள் வயது என்ன? (how old are you?)",
+      "register": [
+        "All"
+      ],
+      "image": "age"
+    },
+    {
+      "id": "8213fa24-128e-4fb8-90d2-1f9aec18b75c",
+      "part-of-speech": "noun",
+      "english": "summer",
+      "tamil": "கோடைக்காலம்",
+      "cefr": "A2",
+      "ipa": "[koːɖɐjkːaːlɐm]",
+      "morphology": "கோடை (heat) + காலம் (season)",
+      "register": [
+        "All"
+      ],
+      "image": "summer"
+    },
+    {
+      "id": "5aaf2829-01ef-4e2c-aa72-a391716cda50",
+      "part-of-speech": "noun",
+      "english": "rainy season",
+      "tamil": "மழைக்காலம்",
+      "cefr": "A2",
+      "ipa": "[mɐɻɐjkːaːlɐm]",
+      "morphology": "மழை (rain) + காலம் (season)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "90d1db8a-1e93-4075-911e-362dd97151a0",
+      "part-of-speech": "noun",
+      "english": "winter",
+      "tamil": "குளிர்காலம்",
+      "cefr": "A2",
+      "ipa": "[kuɭiɾkaːlɐm]",
+      "morphology": "குளிர் (cold) + காலம் (season)",
+      "register": [
+        "All"
+      ],
+      "image": "winter"
+    },
+    {
+      "id": "87af4405-78f3-4b3e-abdd-94d425c9e681",
+      "part-of-speech": "noun",
+      "english": "gift; prize",
+      "tamil": "பரிசு",
+      "plural": "பரிசுகள்",
+      "cefr": "A2",
+      "ipa": "[pɐɾisɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a311022e-be72-4275-9658-b96f70a7a231",
+      "part-of-speech": "noun",
+      "english": "refrigerator",
+      "tamil": "குளிர்சாதனப் பெட்டி",
+      "plural": "குளிர்சாதனப் பெட்டிகள்",
+      "cefr": "A2",
+      "ipa": "[kuɭiɾsaːd̪ɐnɐp peʈːi]",
+      "notes": "in speech usually ஃபிரிட்ஜ்",
+      "morphology": "குளிர்சாதன (cooling device) + பெட்டி (box)",
+      "register": [
+        "All"
+      ],
+      "image": "refrigerator"
+    },
+    {
+      "id": "8206506d-9fdb-4341-bb24-4ba42553c046",
+      "part-of-speech": "noun",
+      "english": "salt",
+      "tamil": "உப்பு",
+      "cefr": "A2",
+      "ipa": "[upːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "salt"
+    },
+    {
+      "id": "c4c1e68b-8caa-4407-89fc-7880d61544f4",
+      "part-of-speech": "noun",
+      "english": "oil",
+      "tamil": "எண்ணெய்",
+      "cefr": "A2",
+      "ipa": "[eɳːej]",
+      "morphology": "எள் (sesame) + நெய் (ghee)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b778e3b5-8f35-471b-86ac-951ff0728bed",
+      "part-of-speech": "noun",
+      "english": "tomato",
+      "tamil": "தக்காளி",
+      "plural": "தக்காளிகள்",
+      "cefr": "A2",
+      "ipa": "[t̪ɐkːaːɭi]",
+      "register": [
+        "All"
+      ],
+      "image": "tomato"
+    },
+    {
+      "id": "dac94e50-9f96-4fe7-87f0-9fc79d9cb0b6",
+      "part-of-speech": "noun",
+      "english": "onion",
+      "tamil": "வெங்காயம்",
+      "plural": "வெங்காயங்கள்",
+      "cefr": "A2",
+      "ipa": "[ʋeŋɡaːjɐm]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "622daf69-c97f-4788-b2c5-c483308c6678",
+      "part-of-speech": "noun",
+      "english": "plate",
+      "tamil": "தட்டு",
+      "plural": "தட்டுகள்",
+      "cefr": "A2",
+      "ipa": "[t̪ɐʈːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "plate"
+    },
+    {
+      "id": "17f5409a-fcb5-4bc5-b7ee-64367cf870a3",
+      "part-of-speech": "noun",
+      "english": "knife",
+      "tamil": "கத்தி",
+      "plural": "கத்திகள்",
+      "cefr": "A2",
+      "ipa": "[kɐt̪ːi]",
+      "register": [
+        "All"
+      ],
+      "image": "knife"
+    },
+    {
+      "id": "52775a17-278c-4926-a3c4-f6fa35a9d067",
+      "part-of-speech": "noun",
+      "english": "spoon",
+      "tamil": "கரண்டி",
+      "plural": "கரண்டிகள்",
+      "cefr": "A2",
+      "ipa": "[kɐɾɐɳɖi]",
+      "register": [
+        "All"
+      ],
+      "image": "spoon"
+    },
+    {
+      "id": "8f34750c-d849-4b11-b358-78c2fdf631bd",
+      "part-of-speech": "noun",
+      "english": "bill; account; math",
+      "tamil": "கணக்கு",
+      "plural": "கணக்குகள்",
+      "cefr": "A2",
+      "ipa": "[kɐɳɐkːɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "71e7b0a1-7d34-443b-a755-fc48e33291ac",
+      "part-of-speech": "noun",
+      "english": "market",
+      "tamil": "சந்தை",
+      "plural": "சந்தைகள்",
+      "cefr": "A2",
+      "ipa": "[sɐn̪d̪ɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "market"
+    },
+    {
+      "id": "12432e05-60b9-4d2c-a3bd-65f4d6941831",
+      "part-of-speech": "noun",
+      "english": "office",
+      "tamil": "அலுவலகம்",
+      "plural": "அலுவலகங்கள்",
+      "cefr": "A2",
+      "ipa": "[ɐluʋɐlɐɡɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "office"
+    },
+    {
+      "id": "030738fa-46f6-47a7-853e-78b405399c64",
+      "part-of-speech": "noun",
+      "english": "pharmacy",
+      "tamil": "மருந்துக்கடை",
+      "plural": "மருந்துக்கடைகள்",
+      "cefr": "A2",
+      "ipa": "[mɐɾun̪d̪ukːɐɖɐj]",
+      "morphology": "மருந்து (medicine) + கடை (store)",
+      "register": [
+        "All"
+      ],
+      "image": "pharmacy"
+    },
+    {
+      "id": "39f79054-56cd-496c-a763-cb870fcd12a7",
+      "part-of-speech": "noun",
+      "english": "temple",
+      "tamil": "கோயில்",
+      "plural": "கோயில்கள்",
+      "cefr": "A2",
+      "ipa": "[koːjil]",
+      "morphology": "கோ (king) + இல் (house)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "971b9795-ce20-436a-a9a6-851158fe3576",
+      "part-of-speech": "noun",
+      "english": "church",
+      "tamil": "தேவாலயம்",
+      "plural": "தேவாலயங்கள்",
+      "cefr": "A2",
+      "ipa": "[t̪eːʋaːlɐjɐm]",
+      "morphology": "தேவ (God's) + ஆலயம் (temple)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "faf5956a-f0ec-4ca8-bb74-5c8531d94ed3",
+      "part-of-speech": "noun",
+      "english": "museum",
+      "tamil": "அருங்காட்சியகம்",
+      "plural": "அருங்காட்சியகங்கள்",
+      "cefr": "A2",
+      "ipa": "[ɐɾuŋɡaːʈt͡ɕijɐɡɐm]",
+      "morphology": "அரும் (rare) + காட்சி (display) + அகம் (place)",
+      "register": [
+        "All"
+      ],
+      "image": "museum"
+    },
+    {
+      "id": "a7325bc3-aa2a-4884-b6ab-473a589f73ab",
+      "part-of-speech": "noun",
+      "english": "library",
+      "tamil": "நூலகம்",
+      "plural": "நூலகங்கள்",
+      "cefr": "A2",
+      "ipa": "[n̪uːlɐɡɐm]",
+      "morphology": "நூல் (book) + அகம் (place)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "132cffb3-9b9e-438b-b68d-e68e3897d385",
+      "part-of-speech": "noun",
+      "english": "ship",
+      "tamil": "கப்பல்",
+      "plural": "கப்பல்கள்",
+      "cefr": "A2",
+      "ipa": "[kɐpːɐl]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0386ce8f-e875-487f-bc03-1336ddf164db",
+      "part-of-speech": "noun",
+      "english": "boat",
+      "tamil": "படகு",
+      "plural": "படகுகள்",
+      "cefr": "A2",
+      "ipa": "[pɐɖɐɡɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "08fa17b6-292a-476f-96cf-b68eeedcb600",
+      "part-of-speech": "noun",
+      "english": "trip; journey",
+      "tamil": "பயணம்",
+      "plural": "பயணங்கள்",
+      "cefr": "A2",
+      "ipa": "[pɐjɐɳɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "trip"
+    },
+    {
+      "id": "a7b21850-28dc-44ab-85c6-0a9630c6cc07",
+      "part-of-speech": "noun",
+      "english": "map",
+      "tamil": "வரைபடம்",
+      "plural": "வரைபடங்கள்",
+      "cefr": "A2",
+      "ipa": "[ʋɐɾɐjpɐɖɐm]",
+      "morphology": "வரை (draw) + படம் (picture)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "780cca45-c5f6-4e0f-a75c-e6a0b31e5c31",
+      "part-of-speech": "noun",
+      "english": "island",
+      "tamil": "தீவு",
+      "plural": "தீவுகள்",
+      "cefr": "A2",
+      "ipa": "[t̪iːʋɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0d4dd96c-6ef6-4d63-bce2-5a0b2f554083",
+      "part-of-speech": "noun",
+      "english": "village",
+      "tamil": "கிராமம்",
+      "plural": "கிராமங்கள்",
+      "cefr": "A2",
+      "ipa": "[kiɾaːmɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "village"
+    },
+    {
+      "id": "e7a5fb83-3a96-4720-aacc-35fd7a04c27b",
+      "part-of-speech": "noun",
+      "english": "mountain",
+      "tamil": "மலை",
+      "plural": "மலைகள்",
+      "cefr": "A2",
+      "ipa": "[mɐlɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "mountain"
+    },
+    {
+      "id": "2cf36ffc-9a9b-45f2-92eb-c57f4e6b474f",
+      "part-of-speech": "noun",
+      "english": "lake",
+      "tamil": "ஏரி",
+      "plural": "ஏரிகள்",
+      "cefr": "A2",
+      "ipa": "[eːɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "lake"
+    },
+    {
+      "id": "fbee7748-3955-48eb-b93a-77a9830923de",
+      "part-of-speech": "noun",
+      "english": "forest",
+      "tamil": "காடு",
+      "plural": "காடுகள்",
+      "cefr": "A2",
+      "ipa": "[kaːɖɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c55b4929-6c1a-4f24-b803-a269b11f6ac8",
+      "part-of-speech": "noun",
+      "english": "horse",
+      "tamil": "குதிரை",
+      "plural": "குதிரைகள்",
+      "cefr": "A2",
+      "ipa": "[kud̪iɾɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "horse"
+    },
+    {
+      "id": "95af7c81-0dfc-48bb-90b8-f0acd9838aad",
+      "part-of-speech": "noun",
+      "english": "cow",
+      "tamil": "பசு",
+      "plural": "பசுக்கள்",
+      "cefr": "A2",
+      "ipa": "[pɐsɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b7bc8e24-68d6-4b99-89d8-694d3da9cc1f",
+      "part-of-speech": "noun",
+      "english": "wind; air",
+      "tamil": "காற்று",
+      "cefr": "A2",
+      "ipa": "[kaːtːrɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "wind"
+    },
+    {
+      "id": "5d23cf7a-9546-490a-b890-5f77f233b890",
+      "part-of-speech": "noun",
+      "english": "sky",
+      "tamil": "வானம்",
+      "cefr": "A2",
+      "ipa": "[ʋaːnɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "sky"
+    },
+    {
+      "id": "476b16ce-5985-460d-9dee-e914a22c83ad",
+      "part-of-speech": "noun",
+      "english": "world",
+      "tamil": "உலகம்",
+      "cefr": "A2",
+      "ipa": "[ulɐɡɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "world"
+    },
+    {
+      "id": "55d9c3f2-0ef0-4488-b837-7d63fcd85c33",
+      "part-of-speech": "noun",
+      "english": "body",
+      "tamil": "உடம்பு",
+      "plural": "உடம்புகள்",
+      "cefr": "A2",
+      "ipa": "[uɖɐmbɯ]",
+      "notes": "உடம்பு சரியில்லை: I'm not well",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4b788518-fbf5-4062-ba38-b9086a4855b1",
+      "part-of-speech": "noun",
+      "english": "tooth",
+      "tamil": "பல்",
+      "plural": "பற்கள்",
+      "cefr": "A2",
+      "ipa": "[pɐl]",
+      "register": [
+        "All"
+      ],
+      "image": "tooth"
+    },
+    {
+      "id": "350acbe9-c457-4fb2-9e45-363b39ebe0fd",
+      "part-of-speech": "noun",
+      "english": "stomach",
+      "tamil": "வயிறு",
+      "plural": "வயிறுகள்",
+      "cefr": "A2",
+      "ipa": "[ʋɐjirɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "stomach"
+    },
+    {
+      "id": "858c0dac-321a-41ee-9d04-d2d07b7575b3",
+      "part-of-speech": "noun",
+      "english": "back (of the body)",
+      "tamil": "முதுகு",
+      "plural": "முதுகுகள்",
+      "cefr": "A2",
+      "ipa": "[mud̪uɡɯ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "af253194-3ca0-470f-bb45-41563d32e432",
+      "part-of-speech": "noun",
+      "english": "heart",
+      "tamil": "இதயம்",
+      "plural": "இதயங்கள்",
+      "cefr": "A2",
+      "ipa": "[id̪ɐjɐm]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4974e52b-720b-4359-bedf-9490302666f6",
+      "part-of-speech": "noun",
+      "english": "medicine",
+      "tamil": "மருந்து",
+      "plural": "மருந்துகள்",
+      "cefr": "A2",
+      "ipa": "[mɐɾun̪d̪ɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "medicine"
+    },
+    {
+      "id": "2bdd6546-0e8a-44d9-b74c-9833c0c8a16f",
+      "part-of-speech": "noun",
+      "english": "hat",
+      "tamil": "தொப்பி",
+      "plural": "தொப்பிகள்",
+      "cefr": "A2",
+      "ipa": "[t̪opːi]",
+      "register": [
+        "All"
+      ],
+      "image": "hat"
+    },
+    {
+      "id": "f4fd4e21-2e73-4df9-8f88-808c670836bf",
+      "part-of-speech": "noun",
+      "english": "song",
+      "tamil": "பாட்டு",
+      "plural": "பாட்டுகள்",
+      "cefr": "A2",
+      "ipa": "[paːʈːɯ]",
+      "register": [
+        "All"
+      ],
+      "image": "sing"
+    },
+    {
+      "id": "13a06786-208f-4b85-b90b-3b60e5057df4",
+      "part-of-speech": "noun",
+      "english": "toy; doll",
+      "tamil": "பொம்மை",
+      "plural": "பொம்மைகள்",
+      "cefr": "A2",
+      "ipa": "[pomːɐj]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8c076dcf-ebc7-4b80-bd99-b2c8e70e444e",
+      "part-of-speech": "noun",
+      "english": "sentence",
+      "tamil": "வாக்கியம்",
+      "plural": "வாக்கியங்கள்",
+      "cefr": "A2",
+      "ipa": "[ʋaːkːijɐm]",
+      "register": [
+        "All"
+      ],
+      "image": "sentence"
+    },
+    {
+      "id": "bdcf8024-61f5-40f6-92c1-29ff69175271",
+      "part-of-speech": "noun",
+      "english": "problem",
+      "tamil": "பிரச்சினை",
+      "plural": "பிரச்சினைகள்",
+      "cefr": "A2",
+      "ipa": "[piɾɐt͡ɕːinɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "problem"
+    },
+    {
+      "id": "325f5818-5c16-4c19-b043-2462f58ce421",
+      "part-of-speech": "noun",
+      "english": "idea",
+      "tamil": "யோசனை",
+      "plural": "யோசனைகள்",
+      "cefr": "A2",
+      "ipa": "[joːsɐnɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "idea"
+    },
+    {
+      "id": "73e2f44e-8b3d-4388-b366-1a60362175c2",
+      "part-of-speech": "noun",
+      "english": "festival",
+      "tamil": "திருவிழா",
+      "plural": "திருவிழாக்கள்",
+      "cefr": "A2",
+      "ipa": "[t̪iɾuʋiɻaː]",
+      "morphology": "திரு (holy) + விழா (festival)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d0e04fd2-1478-4fd3-ba4b-00deecbb9a84",
+      "part-of-speech": "noun",
+      "english": "Pongal (harvest festival)",
+      "tamil": "பொங்கல்",
+      "cefr": "A2",
+      "ipa": "[poŋɡɐl]",
+      "notes": "also the sweet rice dish cooked for it",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "28319e63-5c25-457c-9d16-af993c87bebd",
+      "part-of-speech": "noun",
+      "english": "Diwali",
+      "tamil": "தீபாவளி",
+      "cefr": "A2",
+      "ipa": "[t̪iːbaːʋɐɭi]",
+      "morphology": "தீப (lamp) + ஆவளி (row)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f7e18b80-f163-4dbd-b361-c55d7327da40",
+      "part-of-speech": "noun",
+      "english": "Christmas",
+      "tamil": "கிறிஸ்துமஸ்",
+      "cefr": "A2",
+      "ipa": "[kirist̪umɐs]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "056269ed-4299-4072-aa46-9edace6e6384",
+      "part-of-speech": "noun",
+      "english": "human being",
+      "tamil": "மனிதன்",
+      "plural": "மனிதர்கள்",
+      "cefr": "A2",
+      "ipa": "[mɐnid̪ɐn]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f07f6a43-2e5d-4d1b-92e5-0d85b0cf779e",
+      "part-of-speech": "verb",
+      "english": "to love (romantically)",
+      "tamil": "காதலி",
+      "cefr": "A2",
+      "ipa": "[kaːd̪ɐli]",
+      "notes": "as a noun: girlfriend",
+      "grammar": "past: காதலித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "love"
+    },
+    {
+      "id": "274a6aee-24e5-4594-b15b-f1356ac4e956",
+      "part-of-speech": "verb",
+      "english": "to believe; to trust",
+      "tamil": "நம்பு",
+      "cefr": "A2",
+      "ipa": "[n̪ɐmbɯ]",
+      "grammar": "past: நம்பினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "believe"
+    },
+    {
+      "id": "626d9a37-2629-4a2a-8df5-0eb1ccf21163",
+      "part-of-speech": "verb",
+      "english": "to live",
+      "tamil": "வாழ்",
+      "cefr": "A2",
+      "ipa": "[ʋaːɻ]",
+      "grammar": "past: வாழ்ந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "live"
+    },
+    {
+      "id": "2af2c3cb-781e-4592-b51c-52fe4cc3c5e3",
+      "part-of-speech": "verb",
+      "english": "to sell",
+      "tamil": "வில்",
+      "cefr": "A2",
+      "ipa": "[ʋil]",
+      "notes": "also \"bow\" (noun)",
+      "grammar": "present: விற்கிறேன்; past: விற்றேன்",
+      "register": [
+        "All"
+      ],
+      "image": "sell"
+    },
+    {
+      "id": "5f423b2d-f920-46c0-af9c-c9ddc09ca58f",
+      "part-of-speech": "verb",
+      "english": "to use",
+      "tamil": "பயன்படுத்து",
+      "cefr": "A2",
+      "ipa": "[pɐjɐnbɐɖut̪ːɯ]",
+      "grammar": "past: பயன்படுத்தினேன்",
+      "morphology": "பயன் (use) + படுத்து (make)",
+      "register": [
+        "All"
+      ],
+      "image": "use"
+    },
+    {
+      "id": "ded31c00-29af-4f57-97b3-c4427aeedeab",
+      "part-of-speech": "verb",
+      "english": "to put",
+      "tamil": "வை",
+      "cefr": "A2",
+      "ipa": "[ʋɐj]",
+      "grammar": "past: வைத்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "put"
+    },
+    {
+      "id": "277e9f10-42e2-446b-a58c-f20affb4ab12",
+      "part-of-speech": "verb",
+      "english": "to forget",
+      "tamil": "மற",
+      "cefr": "A2",
+      "ipa": "[mɐrɐ]",
+      "grammar": "past: மறந்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3441168e-c277-45ff-98a7-6aaf0a19c216",
+      "part-of-speech": "verb",
+      "english": "to try",
+      "tamil": "முயற்சி செய்",
+      "cefr": "A2",
+      "ipa": "[mujɐrt͡ɕi sej]",
+      "morphology": "முயற்சி (effort) + செய் (do)",
+      "register": [
+        "All"
+      ],
+      "image": "try"
+    },
+    {
+      "id": "d87d9caf-770b-455e-8679-2c92c39babd5",
+      "part-of-speech": "verb",
+      "english": "to change",
+      "tamil": "மாற்று",
+      "cefr": "A2",
+      "ipa": "[maːtːrɯ]",
+      "grammar": "past: மாற்றினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "change"
+    },
+    {
+      "id": "b954846e-8aa8-44d6-88f3-93ecaadd9c7c",
+      "part-of-speech": "verb",
+      "english": "to send",
+      "tamil": "அனுப்பு",
+      "cefr": "A2",
+      "ipa": "[ɐnupːɯ]",
+      "grammar": "past: அனுப்பினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "send"
+    },
+    {
+      "id": "b5ed04c8-36ae-471d-af74-296dba9eb80d",
+      "part-of-speech": "verb",
+      "english": "to lose",
+      "tamil": "தொலை",
+      "cefr": "A2",
+      "ipa": "[t̪olɐj]",
+      "grammar": "past: தொலைத்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "lose"
+    },
+    {
+      "id": "b9186ffc-a718-406e-9d2f-89fec870dbc0",
+      "part-of-speech": "verb",
+      "english": "to win",
+      "tamil": "வெல்",
+      "cefr": "A2",
+      "ipa": "[ʋel]",
+      "grammar": "past: வென்றேன்; in speech ஜெயி",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "89e6d4b2-4ada-4164-bc85-609d4b0b2b42",
+      "part-of-speech": "verb",
+      "english": "to get married",
+      "tamil": "திருமணம் செய்துகொள்",
+      "cefr": "A2",
+      "ipa": "[t̪iɾumɐɳɐm sejd̪uɡoɭ]",
+      "notes": "in speech: கல்யாணம் பண்ணிக்கோ",
+      "morphology": "திருமணம் (wedding) + செய்துகொள் (do for oneself)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d3d55135-a0bf-4aaa-a735-3fc476eaa0f3",
+      "part-of-speech": "verb",
+      "english": "to meet",
+      "tamil": "சந்தி",
+      "cefr": "A2",
+      "ipa": "[sɐn̪d̪i]",
+      "grammar": "past: சந்தித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "meet"
+    },
+    {
+      "id": "7832f357-b8ec-474f-b3da-0421234851e9",
+      "part-of-speech": "verb",
+      "english": "to explain",
+      "tamil": "விளக்கு",
+      "cefr": "A2",
+      "ipa": "[ʋiɭɐkːɯ]",
+      "notes": "also \"lamp\" (noun)",
+      "grammar": "past: விளக்கினேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "236da7e5-ffc8-4efa-a7a3-32848f9ac46a",
+      "part-of-speech": "verb",
+      "english": "to translate",
+      "tamil": "மொழிபெயர்",
+      "cefr": "A2",
+      "ipa": "[moɻipejɐɾ]",
+      "grammar": "past: மொழிபெயர்த்தேன்",
+      "morphology": "மொழி (language) + பெயர் (move)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "653a0209-cdf0-40e1-a96b-e62ba63470cf",
+      "part-of-speech": "verb",
+      "english": "to choose",
+      "tamil": "தேர்ந்தெடு",
+      "cefr": "A2",
+      "ipa": "[t̪eːɾn̪d̪eɖɯ]",
+      "grammar": "past: தேர்ந்தெடுத்தேன்",
+      "morphology": "தேர்ந்து (having selected) + எடு (take)",
+      "register": [
+        "All"
+      ],
+      "image": "choose"
+    },
+    {
+      "id": "6303f647-ab19-4c77-9fcd-c9dbb5b08960",
+      "part-of-speech": "verb",
+      "english": "to feel",
+      "tamil": "உணர்",
+      "cefr": "A2",
+      "ipa": "[uɳɐɾ]",
+      "grammar": "past: உணர்ந்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "396a152c-97c7-47e1-a16a-33445fc32de5",
+      "part-of-speech": "verb",
+      "english": "to laugh; to smile",
+      "tamil": "சிரி",
+      "cefr": "A2",
+      "ipa": "[siɾi]",
+      "grammar": "past: சிரித்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "laugh"
+    },
+    {
+      "id": "10f6b185-ce36-41e2-b8dd-69e509c40f09",
+      "part-of-speech": "verb",
+      "english": "to cry",
+      "tamil": "அழு",
+      "cefr": "A2",
+      "ipa": "[ɐɻɯ]",
+      "grammar": "past: அழுதேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b97cb2c3-65ac-487d-bb2d-06bdaa986682",
+      "part-of-speech": "verb",
+      "english": "to fall",
+      "tamil": "விழு",
+      "cefr": "A2",
+      "ipa": "[ʋiɻɯ]",
+      "grammar": "past: விழுந்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "24c97a4a-6324-431d-a628-da152a4d8034",
+      "part-of-speech": "verb",
+      "english": "to fly",
+      "tamil": "பற",
+      "cefr": "A2",
+      "ipa": "[pɐrɐ]",
+      "grammar": "past: பறந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "fly"
+    },
+    {
+      "id": "45110136-8b05-41b0-8b18-30d6e8992734",
+      "part-of-speech": "verb",
+      "english": "to show",
+      "tamil": "காட்டு",
+      "cefr": "A2",
+      "ipa": "[kaːʈːɯ]",
+      "grammar": "past: காட்டினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "show"
+    },
+    {
+      "id": "0f8bd798-280a-4737-864c-8f96de23d9b3",
+      "part-of-speech": "verb",
+      "english": "to die",
+      "tamil": "இற",
+      "cefr": "A2",
+      "ipa": "[irɐ]",
+      "grammar": "past: இறந்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "017eef65-5caf-40ba-bc9f-e4c0984cd3fa",
+      "part-of-speech": "verb",
+      "english": "to arrive; to join",
+      "tamil": "சேர்",
+      "cefr": "A2",
+      "ipa": "[seːɾ]",
+      "grammar": "past: சேர்ந்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "arrive"
+    },
+    {
+      "id": "aa9b58df-11e7-4fe9-b511-f2b249c402b6",
+      "part-of-speech": "verb",
+      "english": "to leave; to set out",
+      "tamil": "கிளம்பு",
+      "cefr": "A2",
+      "ipa": "[kiɭɐmbɯ]",
+      "grammar": "past: கிளம்பினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "leave"
+    },
+    {
+      "id": "d7650661-9d1a-469b-bbdb-b28d7c8998d8",
+      "part-of-speech": "verb",
+      "english": "to return; to turn",
+      "tamil": "திரும்பு",
+      "cefr": "A2",
+      "ipa": "[t̪iɾumbɯ]",
+      "grammar": "past: திரும்பினேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "31d674b2-7ce5-4288-9dc0-23f263b066e9",
+      "part-of-speech": "verb",
+      "english": "to cook",
+      "tamil": "சமை",
+      "cefr": "A2",
+      "ipa": "[sɐmɐj]",
+      "grammar": "past: சமைத்தேன்",
+      "register": [
+        "All"
+      ],
+      "image": "cook"
+    },
+    {
+      "id": "7eeb48f1-1d3d-4559-bafb-a5c012ac81cc",
+      "part-of-speech": "verb",
+      "english": "to wear",
+      "tamil": "அணி",
+      "cefr": "A2",
+      "ipa": "[ɐɳi]",
+      "grammar": "past: அணிந்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d506c3ba-0bd8-4963-9bcf-7867249cc564",
+      "part-of-speech": "verb",
+      "english": "to climb; to get on",
+      "tamil": "ஏறு",
+      "cefr": "A2",
+      "ipa": "[eːrɯ]",
+      "grammar": "past: ஏறினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "up"
+    },
+    {
+      "id": "fd6b02f8-1b4a-429f-bfe4-2ef652fbf855",
+      "part-of-speech": "verb",
+      "english": "to go down; to get off",
+      "tamil": "இறங்கு",
+      "cefr": "A2",
+      "ipa": "[irɐŋɡɯ]",
+      "grammar": "past: இறங்கினேன்",
+      "register": [
+        "All"
+      ],
+      "image": "down"
+    },
+    {
+      "id": "d75ca7b2-2c93-4b26-a98c-3b71c90647f7",
+      "part-of-speech": "verb",
+      "english": "to be afraid",
+      "tamil": "பயப்படு",
+      "cefr": "A2",
+      "ipa": "[pɐjɐpːɐɖɯ]",
+      "grammar": "past: பயப்பட்டேன்",
+      "morphology": "பயம் (fear) + படு (experience)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fbcb1550-916f-4b9c-bf06-035be79f3b9d",
+      "part-of-speech": "verb",
+      "english": "to teach",
+      "tamil": "கற்பி",
+      "cefr": "A2",
+      "ipa": "[kɐrpi]",
+      "grammar": "past: கற்பித்தேன்",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b4b7d21a-bc8b-41ab-bef5-5d964bc5e624",
+      "part-of-speech": "adjective",
+      "english": "ugly",
+      "tamil": "அசிங்கமான",
+      "cefr": "A2",
+      "ipa": "[ɐsiŋɡɐmaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b6445fb9-afbb-40e6-bd34-70156389c4fc",
+      "part-of-speech": "adjective",
+      "english": "angry",
+      "tamil": "கோபமான",
+      "cefr": "A2",
+      "ipa": "[koːbɐmaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "17d96036-dcd0-48d2-a941-f85d2cb78a85",
+      "part-of-speech": "adjective",
+      "english": "healthy",
+      "tamil": "ஆரோக்கியமான",
+      "cefr": "A2",
+      "ipa": "[aːɾoːkːijɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "healthy"
+    },
+    {
+      "id": "0ada1bde-70c4-4029-905f-d8fe90f8d4c6",
+      "part-of-speech": "adjective",
+      "english": "important",
+      "tamil": "முக்கியமான",
+      "cefr": "A2",
+      "ipa": "[mukːijɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "important"
+    },
+    {
+      "id": "4276b12b-f186-48f7-9fb8-8b567de21443",
+      "part-of-speech": "adjective",
+      "english": "interesting",
+      "tamil": "சுவாரசியமான",
+      "cefr": "A2",
+      "ipa": "[suʋaːɾɐsijɐmaːnɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "interesting"
+    },
+    {
+      "id": "1eeca5fc-45a5-4db9-967f-faa04c5a11ec",
+      "part-of-speech": "adjective",
+      "english": "strong",
+      "tamil": "பலமான",
+      "cefr": "A2",
+      "ipa": "[pɐlɐmaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "aa88b64c-a61e-440e-9f3f-3a432cae3028",
+      "part-of-speech": "adjective",
+      "english": "same; only one",
+      "tamil": "ஒரே",
+      "cefr": "A2",
+      "ipa": "[oɾeː]",
+      "register": [
+        "All"
+      ],
+      "image": "same"
+    },
+    {
+      "id": "a9242e7e-a74e-49d8-9b2a-3db68d6154af",
+      "part-of-speech": "adjective",
+      "english": "full",
+      "tamil": "நிறைந்த",
+      "cefr": "A2",
+      "ipa": "[n̪irɐjn̪d̪ɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "bd1afaa3-e005-4f3b-920a-cf196e0f2860",
+      "part-of-speech": "adjective",
+      "english": "empty",
+      "tamil": "காலியான",
+      "cefr": "A2",
+      "ipa": "[kaːlijaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dfd8b33e-1c59-4c56-b313-fe66feb9dcb0",
+      "part-of-speech": "adjective",
+      "english": "rich",
+      "tamil": "பணக்கார",
+      "cefr": "A2",
+      "ipa": "[pɐɳɐkːaːɾɐ]",
+      "morphology": "பண (money) + காரர் (person)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5b1ce284-09dd-4fdd-9631-fd94fe1fe0c5",
+      "part-of-speech": "adjective",
+      "english": "poor",
+      "tamil": "ஏழை",
+      "cefr": "A2",
+      "ipa": "[eːɻɐj]",
+      "register": [
+        "All"
+      ],
+      "image": "poor"
+    },
+    {
+      "id": "dcf805a5-6793-41da-ab73-7d923376de16",
+      "part-of-speech": "adjective",
+      "english": "heavy",
+      "tamil": "கனமான",
+      "cefr": "A2",
+      "ipa": "[kɐnɐmaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b29cd512-7b78-43a1-8d1b-6e0b51f622be",
+      "part-of-speech": "adjective",
+      "english": "light (not heavy)",
+      "tamil": "லேசான",
+      "cefr": "A2",
+      "ipa": "[leːsaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c46aecf0-c89c-401c-8cf6-6eeb49b2ef17",
+      "part-of-speech": "adjective",
+      "english": "thin",
+      "tamil": "மெல்லிய",
+      "cefr": "A2",
+      "ipa": "[melːijɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "96c23df7-1059-4ed6-b5d7-89566d51200e",
+      "part-of-speech": "adjective",
+      "english": "quiet; calm",
+      "tamil": "அமைதியான",
+      "cefr": "A2",
+      "ipa": "[ɐmɐjd̪ijaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a83cacf6-4a34-4ab5-8d80-90a8c743d11d",
+      "part-of-speech": "adjective",
+      "english": "famous",
+      "tamil": "பிரபலமான",
+      "cefr": "A2",
+      "ipa": "[piɾɐbɐlɐmaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0eb0e440-c37d-4a18-8fad-bfaa0efe54df",
+      "part-of-speech": "adjective",
+      "english": "funny",
+      "tamil": "வேடிக்கையான",
+      "cefr": "A2",
+      "ipa": "[ʋeːɖikːɐjːaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4b01f04a-0572-42fb-8ee9-a7030213bff8",
+      "part-of-speech": "adjective",
+      "english": "smart",
+      "tamil": "புத்திசாலியான",
+      "cefr": "A2",
+      "ipa": "[put̪ːisaːlijaːnɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b8dfdbcb-6896-49d4-838a-90434af08ebe",
+      "part-of-speech": "adjective",
+      "english": "pink",
+      "tamil": "இளஞ்சிவப்பு",
+      "cefr": "A2",
+      "ipa": "[iɭɐɲd͡ʑiʋɐpːɯ]",
+      "morphology": "இளம் (young, light) + சிவப்பு (red)",
+      "register": [
+        "All"
+      ],
+      "image": "pink"
+    },
+    {
+      "id": "b1d2ec04-7db4-4b00-8a01-105292788758",
+      "part-of-speech": "adjective",
+      "english": "purple",
+      "tamil": "ஊதா",
+      "cefr": "A2",
+      "ipa": "[uːd̪aː]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e032f736-97ca-4470-a5bc-adb03ffc3034",
+      "part-of-speech": "adverb",
+      "english": "less",
+      "tamil": "குறைவாக",
+      "cefr": "A2",
+      "ipa": "[kurɐjʋaːɡɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "less-degree"
+    },
+    {
+      "id": "40a00671-09c3-456a-be93-c704f670c0b2",
+      "part-of-speech": "adverb",
+      "english": "usually",
+      "tamil": "வழக்கமாக",
+      "cefr": "A2",
+      "ipa": "[ʋɐɻɐkːɐmaːɡɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6183d227-e67e-400e-8102-d51897dad1bc",
+      "part-of-speech": "adverb",
+      "english": "almost",
+      "tamil": "கிட்டத்தட்ட",
+      "cefr": "A2",
+      "ipa": "[kiʈːɐt̪ːɐʈːɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "almost"
+    },
+    {
+      "id": "e5279fe4-3480-4bb5-a245-239f1d774290",
+      "part-of-speech": "adverb",
+      "english": "right away",
+      "tamil": "உடனே",
+      "cefr": "A2",
+      "ipa": "[uɖɐneː]",
+      "register": [
+        "All"
+      ],
+      "image": "right-away"
+    },
+    {
+      "id": "4d39ab48-7bf6-4053-b1c3-899257c33324",
+      "part-of-speech": "adverb",
+      "english": "of course; certainly",
+      "tamil": "நிச்சயமாக",
+      "cefr": "A2",
+      "ipa": "[n̪it͡ɕːɐjɐmaːɡɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "of-course"
+    },
+    {
+      "id": "20532205-5f66-470f-81a2-1d64416b490d",
+      "part-of-speech": "adverb",
+      "english": "enough",
+      "tamil": "போதும்",
+      "cefr": "A2",
+      "ipa": "[poːd̪um]",
+      "register": [
+        "All"
+      ],
+      "image": "enough"
+    },
+    {
+      "id": "c70a5553-a10b-4464-9974-bb94286d4bcf",
+      "part-of-speech": "adverb",
+      "english": "exactly; correctly",
+      "tamil": "சரியாக",
+      "cefr": "A2",
+      "ipa": "[sɐɾijaːɡɐ]",
+      "register": [
+        "All"
+      ],
+      "image": "exactly"
+    },
+    {
+      "id": "d441bbcd-0171-4a4c-8445-b99ab1697316",
+      "part-of-speech": "adverb",
+      "english": "straight ahead",
+      "tamil": "நேராக",
+      "cefr": "A2",
+      "ipa": "[n̪eːɾaːɡɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fd4a73b1-50c4-4f22-8e8a-b8d9ad9af376",
+      "part-of-speech": "adverb",
+      "english": "up; upstairs",
+      "tamil": "மேலே",
+      "cefr": "A2",
+      "ipa": "[meːleː]",
+      "register": [
+        "All"
+      ],
+      "image": "up"
+    },
+    {
+      "id": "15d63bd0-31cf-48e6-a318-c73fa04cb0ae",
+      "part-of-speech": "adverb",
+      "english": "down; downstairs",
+      "tamil": "கீழே",
+      "cefr": "A2",
+      "ipa": "[kiːɻeː]",
+      "register": [
+        "All"
+      ],
+      "image": "down"
+    },
+    {
+      "id": "e393748a-289c-47be-b15f-8a47434e456b",
+      "part-of-speech": "adverb",
+      "english": "inside",
+      "tamil": "உள்ளே",
+      "cefr": "A2",
+      "ipa": "[uɭːeː]",
+      "register": [
+        "All"
+      ],
+      "image": "inside"
+    },
+    {
+      "id": "fddef5f8-82a1-46be-b609-7f2c2fa922a4",
+      "part-of-speech": "adverb",
+      "english": "outside",
+      "tamil": "வெளியே",
+      "cefr": "A2",
+      "ipa": "[ʋeɭijeː]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b08a0b9f-9600-42b8-9b22-b64660561973",
+      "part-of-speech": "adverb",
+      "english": "behind",
+      "tamil": "பின்னால்",
+      "cefr": "A2",
+      "ipa": "[pinːaːl]",
+      "register": [
+        "All"
+      ],
+      "image": "behind"
+    },
+    {
+      "id": "092efe14-9348-4ba6-b821-e37877df6d67",
+      "part-of-speech": "adverb",
+      "english": "in front",
+      "tamil": "முன்னால்",
+      "cefr": "A2",
+      "ipa": "[munːaːl]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1d287acd-0ff6-42de-97e5-d89ab9701e87",
+      "part-of-speech": "adverb",
+      "english": "next to; nearby",
+      "tamil": "பக்கத்தில்",
+      "cefr": "A2",
+      "ipa": "[pɐkːɐt̪ːil]",
+      "grammar": "after the noun: வீட்டுப் பக்கத்தில் (next to the house)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c5f71243-0e5e-49f4-8d3b-665f05570a60",
+      "part-of-speech": "pronoun",
+      "english": "something",
+      "tamil": "ஏதோ",
+      "cefr": "A2",
+      "ipa": "[eːd̪oː]",
+      "register": [
+        "All"
+      ],
+      "image": "something"
+    },
+    {
+      "id": "4c24902b-d842-4da1-aafe-e28e23799673",
+      "part-of-speech": "pronoun",
+      "english": "nothing",
+      "tamil": "ஒன்றுமில்லை",
+      "cefr": "A2",
+      "ipa": "[ondrumilːɐj]",
+      "morphology": "ஒன்றும் (even one thing) + இல்லை (not)",
+      "register": [
+        "All"
+      ],
+      "image": "nothing"
+    },
+    {
+      "id": "8c8af98b-29a0-48df-8092-115ea9d2498d",
+      "part-of-speech": "pronoun",
+      "english": "someone",
+      "tamil": "யாரோ",
+      "cefr": "A2",
+      "ipa": "[jaːɾoː]",
+      "register": [
+        "All"
+      ],
+      "image": "someone"
+    },
+    {
+      "id": "a9addf04-03e7-451d-b176-19a5d9cc6cff",
+      "part-of-speech": "pronoun",
+      "english": "anyone; no one (with a negative)",
+      "tamil": "யாரும்",
+      "cefr": "A2",
+      "ipa": "[jaːɾum]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "db0eb29c-eb88-49b8-9ee6-038f40484b73",
+      "part-of-speech": "postposition",
+      "english": "toward",
+      "tamil": "நோக்கி",
+      "cefr": "A2",
+      "ipa": "[n̪oːkːi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "709d5c0c-b51c-4710-be7c-57b9f2d1fbfd",
+      "part-of-speech": "postposition",
+      "english": "between",
+      "tamil": "இடையில்",
+      "cefr": "A2",
+      "ipa": "[iɖɐjːil]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "763ede66-18c5-4c1a-a7b1-6e391541dae8",
+      "part-of-speech": "interjection",
+      "english": "congratulations; best wishes",
+      "tamil": "வாழ்த்துகள்",
+      "cefr": "A2",
+      "ipa": "[ʋaːɻt̪ːuɡɐɭ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "269bd440-5e76-4cb9-b421-d98164237df0",
+      "part-of-speech": "interjection",
+      "english": "happy birthday",
+      "tamil": "பிறந்தநாள் வாழ்த்துகள்",
+      "cefr": "A2",
+      "ipa": "[pirɐn̪d̪ɐn̪aːɭ ʋaːɻt̪ːuɡɐɭ]",
+      "morphology": "பிறந்தநாள் (birthday) + வாழ்த்துகள் (wishes)",
+      "register": [
+        "All"
+      ]
+    }
+  ]
+}

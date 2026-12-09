@@ -1,0 +1,7126 @@
+{
+  "meta": {
+    "language": "Greek",
+    "languageCode": "el",
+    "nativeLanguage": "English",
+    "targetField": "greek",
+    "learnedThreshold": 10
+  },
+  "words": [
+    {
+      "id": "de488354-9f6c-4da4-a418-9d6ddcff3f56",
+      "part-of-speech": "noun",
+      "english": "man; husband",
+      "greek": "άντρας",
+      "gender": "masculine",
+      "plural": "άντρες",
+      "cefr": "A1",
+      "ipa": "[ˈandɾas]",
+      "register": [
+        "All"
+      ],
+      "image": "man"
+    },
+    {
+      "id": "e84a0a24-a9dd-40e9-8834-019e5333b7e0",
+      "part-of-speech": "noun",
+      "english": "woman; wife",
+      "greek": "γυναίκα",
+      "gender": "feminine",
+      "plural": "γυναίκες",
+      "cefr": "A1",
+      "ipa": "[ʝiˈneka]",
+      "register": [
+        "All"
+      ],
+      "image": "woman"
+    },
+    {
+      "id": "ca6b822c-a9f8-4b51-9e35-457686839cf8",
+      "part-of-speech": "noun",
+      "english": "child",
+      "greek": "παιδί",
+      "gender": "neuter",
+      "plural": "παιδιά",
+      "cefr": "A1",
+      "ipa": "[peˈði]",
+      "register": [
+        "All"
+      ],
+      "image": "child"
+    },
+    {
+      "id": "d9190cc9-87f2-4f11-860c-5136c506c226",
+      "part-of-speech": "noun",
+      "english": "boy",
+      "greek": "αγόρι",
+      "gender": "neuter",
+      "plural": "αγόρια",
+      "cefr": "A1",
+      "ipa": "[aˈɣoɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "boy"
+    },
+    {
+      "id": "6e0c8873-40b1-421a-919a-ff687ffa6f78",
+      "part-of-speech": "noun",
+      "english": "girl",
+      "greek": "κορίτσι",
+      "gender": "neuter",
+      "plural": "κορίτσια",
+      "cefr": "A1",
+      "ipa": "[koˈɾit͡si]",
+      "register": [
+        "All"
+      ],
+      "image": "girl"
+    },
+    {
+      "id": "e01c5481-c4b3-44be-87c8-a1dec79725d6",
+      "part-of-speech": "noun",
+      "english": "baby",
+      "greek": "μωρό",
+      "gender": "neuter",
+      "plural": "μωρά",
+      "cefr": "A1",
+      "ipa": "[moˈɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "baby"
+    },
+    {
+      "id": "e76d5e58-7342-49a1-9274-7413e6df1393",
+      "part-of-speech": "noun",
+      "english": "person",
+      "greek": "άνθρωπος",
+      "gender": "masculine",
+      "plural": "άνθρωποι",
+      "cefr": "A1",
+      "ipa": "[ˈanθɾopos]",
+      "register": [
+        "All"
+      ],
+      "image": "person"
+    },
+    {
+      "id": "83f8c0b5-f498-4055-9e01-ce870ff3c2e0",
+      "part-of-speech": "noun",
+      "english": "father",
+      "greek": "πατέρας",
+      "gender": "masculine",
+      "plural": "πατέρες",
+      "cefr": "A1",
+      "ipa": "[paˈteɾas]",
+      "register": [
+        "All"
+      ],
+      "image": "father"
+    },
+    {
+      "id": "1f083e88-e17f-4394-945e-b0e686590442",
+      "part-of-speech": "noun",
+      "english": "mother",
+      "greek": "μητέρα",
+      "gender": "feminine",
+      "plural": "μητέρες",
+      "cefr": "A1",
+      "ipa": "[miˈteɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "mother"
+    },
+    {
+      "id": "481c70af-4b57-44e7-8d5e-2bceaf3a5779",
+      "part-of-speech": "noun",
+      "english": "dad",
+      "greek": "μπαμπάς",
+      "gender": "masculine",
+      "plural": "μπαμπάδες",
+      "cefr": "A1",
+      "ipa": "[bamˈbas]",
+      "register": [
+        "All"
+      ],
+      "image": "father"
+    },
+    {
+      "id": "8fb337e9-b6cc-47aa-8f4f-8b8d05d2ef9f",
+      "part-of-speech": "noun",
+      "english": "mom",
+      "greek": "μαμά",
+      "gender": "feminine",
+      "plural": "μαμάδες",
+      "cefr": "A1",
+      "ipa": "[maˈma]",
+      "register": [
+        "All"
+      ],
+      "image": "mother"
+    },
+    {
+      "id": "19c39735-ec3d-4aaa-9aa1-7ef3cbd6276b",
+      "part-of-speech": "noun",
+      "english": "parents",
+      "greek": "γονείς",
+      "gender": "masculine",
+      "plural": "γονείς",
+      "cefr": "A1",
+      "ipa": "[ɣoˈnis]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "parents"
+    },
+    {
+      "id": "af8e8e30-55db-48e4-9cc8-082301e9e704",
+      "part-of-speech": "noun",
+      "english": "brother",
+      "greek": "αδερφός",
+      "gender": "masculine",
+      "plural": "αδερφοί",
+      "cefr": "A1",
+      "ipa": "[aðeɾˈfos]",
+      "register": [
+        "All"
+      ],
+      "image": "brother"
+    },
+    {
+      "id": "dc2204b6-13c2-4f47-9229-854126f6be2a",
+      "part-of-speech": "noun",
+      "english": "sister",
+      "greek": "αδερφή",
+      "gender": "feminine",
+      "plural": "αδερφές",
+      "cefr": "A1",
+      "ipa": "[aðeɾˈfi]",
+      "register": [
+        "All"
+      ],
+      "image": "sister"
+    },
+    {
+      "id": "8751a2f5-3c07-4df5-8011-87391eb90cfc",
+      "part-of-speech": "noun",
+      "english": "son",
+      "greek": "γιος",
+      "gender": "masculine",
+      "plural": "γιοι",
+      "cefr": "A1",
+      "ipa": "[ʝos]",
+      "register": [
+        "All"
+      ],
+      "image": "son"
+    },
+    {
+      "id": "2b0a7a25-2186-4ab8-9717-f01c93013092",
+      "part-of-speech": "noun",
+      "english": "daughter",
+      "greek": "κόρη",
+      "gender": "feminine",
+      "plural": "κόρες",
+      "cefr": "A1",
+      "ipa": "[ˈkoɾi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8e80b3da-c330-4f40-b499-f6da83035cc4",
+      "part-of-speech": "noun",
+      "english": "grandfather",
+      "greek": "παππούς",
+      "gender": "masculine",
+      "plural": "παππούδες",
+      "cefr": "A1",
+      "ipa": "[paˈpus]",
+      "register": [
+        "All"
+      ],
+      "image": "grandfather"
+    },
+    {
+      "id": "f33a9874-6e7f-4c55-af40-10cb1146c845",
+      "part-of-speech": "noun",
+      "english": "grandmother",
+      "greek": "γιαγιά",
+      "gender": "feminine",
+      "plural": "γιαγιάδες",
+      "cefr": "A1",
+      "ipa": "[ʝaˈʝa]",
+      "register": [
+        "All"
+      ],
+      "image": "grandmother"
+    },
+    {
+      "id": "ffaa489e-1d4b-406b-b248-3b7a8aa8d515",
+      "part-of-speech": "noun",
+      "english": "family",
+      "greek": "οικογένεια",
+      "gender": "feminine",
+      "plural": "οικογένειες",
+      "cefr": "A1",
+      "ipa": "[ikoˈʝeɲa]",
+      "register": [
+        "All"
+      ],
+      "image": "family"
+    },
+    {
+      "id": "67b0df17-34c3-4904-a475-fae24301ed18",
+      "part-of-speech": "noun",
+      "english": "friend",
+      "greek": "φίλος",
+      "gender": "masculine",
+      "plural": "φίλοι",
+      "cefr": "A1",
+      "ipa": "[ˈfilos]",
+      "register": [
+        "All"
+      ],
+      "image": "friend"
+    },
+    {
+      "id": "c1f54120-532e-4b32-8272-9270d5137565",
+      "part-of-speech": "noun",
+      "english": "friend (female)",
+      "greek": "φίλη",
+      "gender": "feminine",
+      "plural": "φίλες",
+      "cefr": "A1",
+      "ipa": "[ˈfili]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "933e942e-1097-4867-b11c-b62fc52ab97b",
+      "part-of-speech": "noun",
+      "english": "teacher",
+      "greek": "δάσκαλος",
+      "gender": "masculine",
+      "plural": "δάσκαλοι",
+      "cefr": "A1",
+      "ipa": "[ˈðaskalos]",
+      "grammar": "feminine: δασκάλα",
+      "register": [
+        "All"
+      ],
+      "image": "teacher"
+    },
+    {
+      "id": "86382fc3-ec99-404e-aa32-23a72b21db5e",
+      "part-of-speech": "noun",
+      "english": "student (university)",
+      "greek": "φοιτητής",
+      "gender": "masculine",
+      "plural": "φοιτητές",
+      "cefr": "A1",
+      "ipa": "[fitiˈtis]",
+      "grammar": "feminine: φοιτήτρια",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3c8ddc50-1d31-48e4-ace4-eadac71b4a91",
+      "part-of-speech": "noun",
+      "english": "pupil",
+      "greek": "μαθητής",
+      "gender": "masculine",
+      "plural": "μαθητές",
+      "cefr": "A1",
+      "ipa": "[maθiˈtis]",
+      "grammar": "feminine: μαθήτρια",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8f2321f3-d3a5-4691-b026-a8a5902beb0d",
+      "part-of-speech": "noun",
+      "english": "doctor",
+      "greek": "γιατρός",
+      "gender": "masculine",
+      "plural": "γιατροί",
+      "cefr": "A1",
+      "ipa": "[ʝaˈtɾos]",
+      "grammar": "also used with η for a woman doctor",
+      "register": [
+        "All"
+      ],
+      "image": "doctor"
+    },
+    {
+      "id": "cef5ac99-5dd0-4467-bdde-d7544255f2cb",
+      "part-of-speech": "noun",
+      "english": "name",
+      "greek": "όνομα",
+      "gender": "neuter",
+      "plural": "ονόματα",
+      "cefr": "A1",
+      "ipa": "[ˈonoma]",
+      "register": [
+        "All"
+      ],
+      "image": "name"
+    },
+    {
+      "id": "cc3f2359-0eb6-4682-9be2-053df7e11971",
+      "part-of-speech": "noun",
+      "english": "hour; time (of day)",
+      "greek": "ώρα",
+      "gender": "feminine",
+      "plural": "ώρες",
+      "cefr": "A1",
+      "ipa": "[ˈoɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "clock"
+    },
+    {
+      "id": "1a46a5e2-1c86-4152-a668-a008b398ae55",
+      "part-of-speech": "noun",
+      "english": "year; time",
+      "greek": "χρόνος",
+      "gender": "masculine",
+      "plural": "χρόνια",
+      "cefr": "A1",
+      "ipa": "[ˈxɾonos]",
+      "register": [
+        "All"
+      ],
+      "image": "year"
+    },
+    {
+      "id": "1967bf95-6553-43ac-901e-b51831a06fae",
+      "part-of-speech": "noun",
+      "english": "day",
+      "greek": "μέρα",
+      "gender": "feminine",
+      "plural": "μέρες",
+      "cefr": "A1",
+      "ipa": "[ˈmeɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "day"
+    },
+    {
+      "id": "4b2e7cb6-d149-4160-9ed1-89abf1f80458",
+      "part-of-speech": "noun",
+      "english": "week",
+      "greek": "εβδομάδα",
+      "gender": "feminine",
+      "plural": "εβδομάδες",
+      "cefr": "A1",
+      "ipa": "[evðoˈmaða]",
+      "register": [
+        "All"
+      ],
+      "image": "week"
+    },
+    {
+      "id": "ed106873-f5d3-4c30-b83a-b6da32d1072b",
+      "part-of-speech": "noun",
+      "english": "month",
+      "greek": "μήνας",
+      "gender": "masculine",
+      "plural": "μήνες",
+      "cefr": "A1",
+      "ipa": "[ˈminas]",
+      "register": [
+        "All"
+      ],
+      "image": "month"
+    },
+    {
+      "id": "31963d2e-f05b-4b41-b0b7-e8855065dea1",
+      "part-of-speech": "noun",
+      "english": "minute",
+      "greek": "λεπτό",
+      "gender": "neuter",
+      "plural": "λεπτά",
+      "cefr": "A1",
+      "ipa": "[leˈpto]",
+      "register": [
+        "All"
+      ],
+      "image": "moment"
+    },
+    {
+      "id": "e1a2c964-dc88-426b-a715-16c6d5cea5c7",
+      "part-of-speech": "noun",
+      "english": "morning",
+      "greek": "πρωί",
+      "gender": "neuter",
+      "plural": "πρωινά",
+      "cefr": "A1",
+      "ipa": "[pɾoˈi]",
+      "register": [
+        "All"
+      ],
+      "image": "good-morning"
+    },
+    {
+      "id": "bdd6fdf8-8726-49e8-b63b-a7e143eb6bd6",
+      "part-of-speech": "noun",
+      "english": "noon",
+      "greek": "μεσημέρι",
+      "gender": "neuter",
+      "plural": "μεσημέρια",
+      "cefr": "A1",
+      "ipa": "[mesiˈmeɾi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5a707c8b-346e-4616-9a4a-3ce69cb3044f",
+      "part-of-speech": "noun",
+      "english": "afternoon",
+      "greek": "απόγευμα",
+      "gender": "neuter",
+      "plural": "απογεύματα",
+      "cefr": "A1",
+      "ipa": "[aˈpoʝevma]",
+      "register": [
+        "All"
+      ],
+      "image": "afternoon"
+    },
+    {
+      "id": "e0ae255d-d8f1-4327-9cfc-3a6d0f8771ea",
+      "part-of-speech": "noun",
+      "english": "evening",
+      "greek": "βράδυ",
+      "gender": "neuter",
+      "plural": "βράδια",
+      "cefr": "A1",
+      "ipa": "[ˈvɾaði]",
+      "register": [
+        "All"
+      ],
+      "image": "good-evening"
+    },
+    {
+      "id": "c39ab9e5-4a8b-458f-83d9-406b9dbe135e",
+      "part-of-speech": "noun",
+      "english": "night",
+      "greek": "νύχτα",
+      "gender": "feminine",
+      "plural": "νύχτες",
+      "cefr": "A1",
+      "ipa": "[ˈnixta]",
+      "register": [
+        "All"
+      ],
+      "image": "good-night"
+    },
+    {
+      "id": "a798d939-540d-4bdf-bf39-346ce41c1534",
+      "part-of-speech": "noun",
+      "english": "weekend",
+      "greek": "Σαββατοκύριακο",
+      "gender": "neuter",
+      "plural": "Σαββατοκύριακα",
+      "cefr": "A1",
+      "ipa": "[savatoˈciɾʝako]",
+      "register": [
+        "All"
+      ],
+      "image": "weekend"
+    },
+    {
+      "id": "2e52f127-1107-451e-aace-60eb107ceeb2",
+      "part-of-speech": "noun",
+      "english": "Monday",
+      "greek": "Δευτέρα",
+      "gender": "feminine",
+      "plural": "Δευτέρες",
+      "cefr": "A1",
+      "ipa": "[ðeˈfteɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "monday"
+    },
+    {
+      "id": "abdd902a-a0eb-46bf-9519-9a9b0ab4daa4",
+      "part-of-speech": "noun",
+      "english": "Tuesday",
+      "greek": "Τρίτη",
+      "gender": "feminine",
+      "plural": "Τρίτες",
+      "cefr": "A1",
+      "ipa": "[ˈtɾiti]",
+      "register": [
+        "All"
+      ],
+      "image": "tuesday"
+    },
+    {
+      "id": "07b8cae7-9a79-4664-816c-58439e6cca97",
+      "part-of-speech": "noun",
+      "english": "Wednesday",
+      "greek": "Τετάρτη",
+      "gender": "feminine",
+      "plural": "Τετάρτες",
+      "cefr": "A1",
+      "ipa": "[teˈtaɾti]",
+      "register": [
+        "All"
+      ],
+      "image": "wednesday"
+    },
+    {
+      "id": "dcfc208f-dfda-407f-bd61-2bd832b5105d",
+      "part-of-speech": "noun",
+      "english": "Thursday",
+      "greek": "Πέμπτη",
+      "gender": "feminine",
+      "plural": "Πέμπτες",
+      "cefr": "A1",
+      "ipa": "[ˈpempti]",
+      "register": [
+        "All"
+      ],
+      "image": "thursday"
+    },
+    {
+      "id": "889e2479-3042-4c24-b2a8-9cc1d5857f57",
+      "part-of-speech": "noun",
+      "english": "Friday",
+      "greek": "Παρασκευή",
+      "gender": "feminine",
+      "plural": "Παρασκευές",
+      "cefr": "A1",
+      "ipa": "[paɾasceˈvi]",
+      "register": [
+        "All"
+      ],
+      "image": "friday"
+    },
+    {
+      "id": "7ac71675-d497-476d-b602-0b4b3ce3744f",
+      "part-of-speech": "noun",
+      "english": "Saturday",
+      "greek": "Σάββατο",
+      "gender": "neuter",
+      "plural": "Σάββατα",
+      "cefr": "A1",
+      "ipa": "[ˈsavato]",
+      "register": [
+        "All"
+      ],
+      "image": "saturday"
+    },
+    {
+      "id": "35678d18-11bb-4c99-8c9f-86bdc6b21235",
+      "part-of-speech": "noun",
+      "english": "Sunday",
+      "greek": "Κυριακή",
+      "gender": "feminine",
+      "plural": "Κυριακές",
+      "cefr": "A1",
+      "ipa": "[ciɾʝaˈci]",
+      "register": [
+        "All"
+      ],
+      "image": "sunday"
+    },
+    {
+      "id": "86884ede-35c4-4bbe-820b-21a941537d49",
+      "part-of-speech": "noun",
+      "english": "January",
+      "greek": "Ιανουάριος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[ianuˈaɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-01"
+    },
+    {
+      "id": "9d4fbdbf-da11-4b1f-9ca7-f67b3ff74d9f",
+      "part-of-speech": "noun",
+      "english": "February",
+      "greek": "Φεβρουάριος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[fevɾuˈaɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-02"
+    },
+    {
+      "id": "5a649e65-a794-4fd9-9618-6f38e36bac79",
+      "part-of-speech": "noun",
+      "english": "March",
+      "greek": "Μάρτιος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[ˈmaɾtios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-03"
+    },
+    {
+      "id": "4135e04e-fb3c-4471-80ec-7c896c5bb46f",
+      "part-of-speech": "noun",
+      "english": "April",
+      "greek": "Απρίλιος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[aˈpɾilios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-04"
+    },
+    {
+      "id": "d0cae76b-9c98-46d1-87f4-0591c66131f4",
+      "part-of-speech": "noun",
+      "english": "May",
+      "greek": "Μάιος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[ˈmaios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-05"
+    },
+    {
+      "id": "176de2df-be89-4487-9904-02b3db5dd7c3",
+      "part-of-speech": "noun",
+      "english": "June",
+      "greek": "Ιούνιος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[iˈunios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-06"
+    },
+    {
+      "id": "b3719e9d-b983-475b-b03e-922c3777a319",
+      "part-of-speech": "noun",
+      "english": "July",
+      "greek": "Ιούλιος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[iˈulios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-07"
+    },
+    {
+      "id": "212a6602-262e-4c61-8296-5c92230b9b71",
+      "part-of-speech": "noun",
+      "english": "August",
+      "greek": "Αύγουστος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[ˈavɣustos]",
+      "register": [
+        "All"
+      ],
+      "image": "month-08"
+    },
+    {
+      "id": "9b9f2051-7935-4ab9-9727-1c8521d32a5c",
+      "part-of-speech": "noun",
+      "english": "September",
+      "greek": "Σεπτέμβριος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[seˈptemvɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-09"
+    },
+    {
+      "id": "a4707e22-7323-4925-bec6-60ffb12ed5f9",
+      "part-of-speech": "noun",
+      "english": "October",
+      "greek": "Οκτώβριος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[oˈktovɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-10"
+    },
+    {
+      "id": "b3ffb64f-e678-4065-96ee-f423f456111c",
+      "part-of-speech": "noun",
+      "english": "November",
+      "greek": "Νοέμβριος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[noˈemvɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-11"
+    },
+    {
+      "id": "b1d63674-ede1-49b6-8034-ae84fe1fbe75",
+      "part-of-speech": "noun",
+      "english": "December",
+      "greek": "Δεκέμβριος",
+      "gender": "masculine",
+      "cefr": "A1",
+      "ipa": "[ðeˈcemvɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "month-12"
+    },
+    {
+      "id": "886f212d-c47b-4bbc-a9bd-32d9510c0b9d",
+      "part-of-speech": "noun",
+      "english": "birthday",
+      "greek": "γενέθλια",
+      "gender": "neuter",
+      "plural": "γενέθλια",
+      "cefr": "A1",
+      "ipa": "[ʝeˈneθlia]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "birthday"
+    },
+    {
+      "id": "2bbb04dc-f694-4ab3-abb8-af5ad33baf7a",
+      "part-of-speech": "noun",
+      "english": "vacation",
+      "greek": "διακοπές",
+      "gender": "feminine",
+      "plural": "διακοπές",
+      "cefr": "A1",
+      "ipa": "[ðʝakoˈpes]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "vacation"
+    },
+    {
+      "id": "82e926c5-3e48-4581-9791-e6df769fbf4b",
+      "part-of-speech": "noun",
+      "english": "party",
+      "greek": "πάρτι",
+      "gender": "neuter",
+      "plural": "πάρτι",
+      "cefr": "A1",
+      "ipa": "[ˈpaɾti]",
+      "register": [
+        "All"
+      ],
+      "image": "party"
+    },
+    {
+      "id": "0ff65b35-e22a-46ff-bf35-26b2c33f0014",
+      "part-of-speech": "noun",
+      "english": "house; home",
+      "greek": "σπίτι",
+      "gender": "neuter",
+      "plural": "σπίτια",
+      "cefr": "A1",
+      "ipa": "[ˈspiti]",
+      "register": [
+        "All"
+      ],
+      "image": "house"
+    },
+    {
+      "id": "0abc8550-5ecd-48c7-bf44-cfe6d3296e83",
+      "part-of-speech": "noun",
+      "english": "apartment",
+      "greek": "διαμέρισμα",
+      "gender": "neuter",
+      "plural": "διαμερίσματα",
+      "cefr": "A1",
+      "ipa": "[ðiaˈmeɾizma]",
+      "register": [
+        "All"
+      ],
+      "image": "apartment"
+    },
+    {
+      "id": "36c771fd-714e-4ce1-a674-8f0f205c5089",
+      "part-of-speech": "noun",
+      "english": "room",
+      "greek": "δωμάτιο",
+      "gender": "neuter",
+      "plural": "δωμάτια",
+      "cefr": "A1",
+      "ipa": "[ðoˈmatio]",
+      "register": [
+        "All"
+      ],
+      "image": "bedroom"
+    },
+    {
+      "id": "27f8319f-4151-49ad-8532-82bee03a79fa",
+      "part-of-speech": "noun",
+      "english": "bedroom",
+      "greek": "υπνοδωμάτιο",
+      "gender": "neuter",
+      "plural": "υπνοδωμάτια",
+      "cefr": "A1",
+      "ipa": "[ipnoðoˈmatio]",
+      "register": [
+        "All"
+      ],
+      "image": "bedroom"
+    },
+    {
+      "id": "5f7e8ec7-aa6b-4085-a0f5-ccfb2846ea61",
+      "part-of-speech": "noun",
+      "english": "living room",
+      "greek": "σαλόνι",
+      "gender": "neuter",
+      "plural": "σαλόνια",
+      "cefr": "A1",
+      "ipa": "[saˈloni]",
+      "register": [
+        "All"
+      ],
+      "image": "living-room"
+    },
+    {
+      "id": "b1199aa1-20de-4ab4-94f3-76767198803c",
+      "part-of-speech": "noun",
+      "english": "kitchen",
+      "greek": "κουζίνα",
+      "gender": "feminine",
+      "plural": "κουζίνες",
+      "cefr": "A1",
+      "ipa": "[kuˈzina]",
+      "register": [
+        "All"
+      ],
+      "image": "kitchen"
+    },
+    {
+      "id": "82353266-164e-4b6a-b5ad-699a4c3d9376",
+      "part-of-speech": "noun",
+      "english": "bathroom; bath",
+      "greek": "μπάνιο",
+      "gender": "neuter",
+      "plural": "μπάνια",
+      "cefr": "A1",
+      "ipa": "[ˈbaɲo]",
+      "register": [
+        "All"
+      ],
+      "image": "bathroom"
+    },
+    {
+      "id": "b5aa9b04-705f-4065-8dcc-300a0eace3a4",
+      "part-of-speech": "noun",
+      "english": "toilet",
+      "greek": "τουαλέτα",
+      "gender": "feminine",
+      "plural": "τουαλέτες",
+      "cefr": "A1",
+      "ipa": "[tuaˈleta]",
+      "register": [
+        "All"
+      ],
+      "image": "toilet"
+    },
+    {
+      "id": "fe545c73-5e10-4115-8d48-6f5ed727695f",
+      "part-of-speech": "noun",
+      "english": "garden",
+      "greek": "κήπος",
+      "gender": "masculine",
+      "plural": "κήποι",
+      "cefr": "A1",
+      "ipa": "[ˈcipos]",
+      "register": [
+        "All"
+      ],
+      "image": "garden"
+    },
+    {
+      "id": "ce4c85bc-2fe1-4b43-92a0-f6f13cac91e8",
+      "part-of-speech": "noun",
+      "english": "door",
+      "greek": "πόρτα",
+      "gender": "feminine",
+      "plural": "πόρτες",
+      "cefr": "A1",
+      "ipa": "[ˈpoɾta]",
+      "register": [
+        "All"
+      ],
+      "image": "door"
+    },
+    {
+      "id": "3bef3709-75e5-46f0-a656-6bd5293d2aec",
+      "part-of-speech": "noun",
+      "english": "window",
+      "greek": "παράθυρο",
+      "gender": "neuter",
+      "plural": "παράθυρα",
+      "cefr": "A1",
+      "ipa": "[paˈɾaθiɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "window"
+    },
+    {
+      "id": "d0c7e7c9-fafb-420b-b6d2-2526a2675132",
+      "part-of-speech": "noun",
+      "english": "table",
+      "greek": "τραπέζι",
+      "gender": "neuter",
+      "plural": "τραπέζια",
+      "cefr": "A1",
+      "ipa": "[tɾaˈpezi]",
+      "register": [
+        "All"
+      ],
+      "image": "table"
+    },
+    {
+      "id": "6ec1f159-3e85-4920-bc9d-fe0423c6ebbc",
+      "part-of-speech": "noun",
+      "english": "chair",
+      "greek": "καρέκλα",
+      "gender": "feminine",
+      "plural": "καρέκλες",
+      "cefr": "A1",
+      "ipa": "[kaˈɾekla]",
+      "register": [
+        "All"
+      ],
+      "image": "chair"
+    },
+    {
+      "id": "122cb1f5-0e67-454c-a2dc-78852bf418e9",
+      "part-of-speech": "noun",
+      "english": "bed",
+      "greek": "κρεβάτι",
+      "gender": "neuter",
+      "plural": "κρεβάτια",
+      "cefr": "A1",
+      "ipa": "[kɾeˈvati]",
+      "register": [
+        "All"
+      ],
+      "image": "bed"
+    },
+    {
+      "id": "2220b130-069f-4cb0-9276-16d32ad7dbb7",
+      "part-of-speech": "noun",
+      "english": "sofa",
+      "greek": "καναπές",
+      "gender": "masculine",
+      "plural": "καναπέδες",
+      "cefr": "A1",
+      "ipa": "[kanaˈpes]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "74b7c967-0435-445c-91a6-1c8feba1cc96",
+      "part-of-speech": "noun",
+      "english": "key",
+      "greek": "κλειδί",
+      "gender": "neuter",
+      "plural": "κλειδιά",
+      "cefr": "A1",
+      "ipa": "[kliˈði]",
+      "register": [
+        "All"
+      ],
+      "image": "key"
+    },
+    {
+      "id": "db5fd63c-0f09-4ccb-ad39-dd65cbe03ea5",
+      "part-of-speech": "noun",
+      "english": "television",
+      "greek": "τηλεόραση",
+      "gender": "feminine",
+      "plural": "τηλεοράσεις",
+      "cefr": "A1",
+      "ipa": "[tileˈoɾasi]",
+      "register": [
+        "All"
+      ],
+      "image": "television"
+    },
+    {
+      "id": "b959b0d7-8eb2-404a-a24c-cad47eb7d367",
+      "part-of-speech": "noun",
+      "english": "telephone",
+      "greek": "τηλέφωνο",
+      "gender": "neuter",
+      "plural": "τηλέφωνα",
+      "cefr": "A1",
+      "ipa": "[tiˈlefono]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dbda8e47-1a7b-49a4-82fe-872e170dc24e",
+      "part-of-speech": "noun",
+      "english": "cell phone",
+      "greek": "κινητό",
+      "gender": "neuter",
+      "plural": "κινητά",
+      "cefr": "A1",
+      "ipa": "[ciniˈto]",
+      "register": [
+        "All"
+      ],
+      "image": "phone"
+    },
+    {
+      "id": "9d853d29-b3b6-4203-a55f-fe396b4cb8d3",
+      "part-of-speech": "noun",
+      "english": "computer",
+      "greek": "υπολογιστής",
+      "gender": "masculine",
+      "plural": "υπολογιστές",
+      "cefr": "A1",
+      "ipa": "[ipoloʝiˈstis]",
+      "register": [
+        "All"
+      ],
+      "image": "computer"
+    },
+    {
+      "id": "4d2ff618-47f3-4b20-af26-028db6f7a2aa",
+      "part-of-speech": "noun",
+      "english": "food; meal",
+      "greek": "φαγητό",
+      "gender": "neuter",
+      "plural": "φαγητά",
+      "cefr": "A1",
+      "ipa": "[faʝiˈto]",
+      "register": [
+        "All"
+      ],
+      "image": "meal"
+    },
+    {
+      "id": "8352f691-f385-48c8-8090-942e52db5fe7",
+      "part-of-speech": "noun",
+      "english": "water",
+      "greek": "νερό",
+      "gender": "neuter",
+      "plural": "νερά",
+      "cefr": "A1",
+      "ipa": "[neˈɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "water"
+    },
+    {
+      "id": "b5e53eb4-de6b-4f82-bcfd-b6a91c519b63",
+      "part-of-speech": "noun",
+      "english": "bread",
+      "greek": "ψωμί",
+      "gender": "neuter",
+      "plural": "ψωμιά",
+      "cefr": "A1",
+      "ipa": "[psoˈmi]",
+      "register": [
+        "All"
+      ],
+      "image": "bread"
+    },
+    {
+      "id": "ab530bb2-ecc0-4eaa-9a64-8d1dfad885f0",
+      "part-of-speech": "noun",
+      "english": "coffee",
+      "greek": "καφές",
+      "gender": "masculine",
+      "plural": "καφέδες",
+      "cefr": "A1",
+      "ipa": "[kaˈfes]",
+      "register": [
+        "All"
+      ],
+      "image": "coffee"
+    },
+    {
+      "id": "bc031959-ab93-46f5-aeb3-b26d5da64126",
+      "part-of-speech": "noun",
+      "english": "tea",
+      "greek": "τσάι",
+      "gender": "neuter",
+      "plural": "τσάγια",
+      "cefr": "A1",
+      "ipa": "[ˈt͡sai]",
+      "register": [
+        "All"
+      ],
+      "image": "tea"
+    },
+    {
+      "id": "74827d9b-84c1-4c3c-9466-28143dc29eb4",
+      "part-of-speech": "noun",
+      "english": "milk",
+      "greek": "γάλα",
+      "gender": "neuter",
+      "plural": "γάλατα",
+      "cefr": "A1",
+      "ipa": "[ˈɣala]",
+      "register": [
+        "All"
+      ],
+      "image": "milk"
+    },
+    {
+      "id": "13d050dd-9d64-4042-b790-86b5571bccd5",
+      "part-of-speech": "noun",
+      "english": "juice",
+      "greek": "χυμός",
+      "gender": "masculine",
+      "plural": "χυμοί",
+      "cefr": "A1",
+      "ipa": "[çiˈmos]",
+      "register": [
+        "All"
+      ],
+      "image": "juice"
+    },
+    {
+      "id": "54c6d047-29e2-4645-9dbf-c2f10e92b37e",
+      "part-of-speech": "noun",
+      "english": "beer",
+      "greek": "μπίρα",
+      "gender": "feminine",
+      "plural": "μπίρες",
+      "cefr": "A1",
+      "ipa": "[ˈbiɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "beer"
+    },
+    {
+      "id": "b792238a-d96f-4e63-ab0f-f8605a0266e6",
+      "part-of-speech": "noun",
+      "english": "wine",
+      "greek": "κρασί",
+      "gender": "neuter",
+      "plural": "κρασιά",
+      "cefr": "A1",
+      "ipa": "[kɾaˈsi]",
+      "register": [
+        "All"
+      ],
+      "image": "wine"
+    },
+    {
+      "id": "03807f2e-38c4-4211-9878-3223cd1ac868",
+      "part-of-speech": "noun",
+      "english": "meat",
+      "greek": "κρέας",
+      "gender": "neuter",
+      "plural": "κρέατα",
+      "cefr": "A1",
+      "ipa": "[ˈkɾeas]",
+      "register": [
+        "All"
+      ],
+      "image": "meat"
+    },
+    {
+      "id": "94b5bddf-f363-4576-a8bc-8782c6623976",
+      "part-of-speech": "noun",
+      "english": "chicken",
+      "greek": "κοτόπουλο",
+      "gender": "neuter",
+      "plural": "κοτόπουλα",
+      "cefr": "A1",
+      "ipa": "[koˈtopulo]",
+      "register": [
+        "All"
+      ],
+      "image": "chicken"
+    },
+    {
+      "id": "63cf3942-2cbd-4219-86b5-0a4c212e53e8",
+      "part-of-speech": "noun",
+      "english": "fish",
+      "greek": "ψάρι",
+      "gender": "neuter",
+      "plural": "ψάρια",
+      "cefr": "A1",
+      "ipa": "[ˈpsaɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "fish"
+    },
+    {
+      "id": "49a9ab03-39d6-4578-94a4-d9d017205a7b",
+      "part-of-speech": "noun",
+      "english": "cheese",
+      "greek": "τυρί",
+      "gender": "neuter",
+      "plural": "τυριά",
+      "cefr": "A1",
+      "ipa": "[tiˈɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "cheese"
+    },
+    {
+      "id": "6281ab4a-456e-491b-bbce-b594bac3999c",
+      "part-of-speech": "noun",
+      "english": "egg",
+      "greek": "αυγό",
+      "gender": "neuter",
+      "plural": "αυγά",
+      "cefr": "A1",
+      "ipa": "[avˈɣo]",
+      "register": [
+        "All"
+      ],
+      "image": "egg"
+    },
+    {
+      "id": "e2f530d3-595a-4518-8561-9c79b5eb3de9",
+      "part-of-speech": "noun",
+      "english": "vegetable",
+      "greek": "λαχανικό",
+      "gender": "neuter",
+      "plural": "λαχανικά",
+      "cefr": "A1",
+      "ipa": "[laxaniˈko]",
+      "register": [
+        "All"
+      ],
+      "image": "vegetable"
+    },
+    {
+      "id": "13ac1878-131b-4f1d-ad67-0a4558e1c1b1",
+      "part-of-speech": "noun",
+      "english": "fruit",
+      "greek": "φρούτο",
+      "gender": "neuter",
+      "plural": "φρούτα",
+      "cefr": "A1",
+      "ipa": "[ˈfɾuto]",
+      "register": [
+        "All"
+      ],
+      "image": "fruit"
+    },
+    {
+      "id": "63653c99-f450-4bb1-8f3b-cd35afb6514b",
+      "part-of-speech": "noun",
+      "english": "apple",
+      "greek": "μήλο",
+      "gender": "neuter",
+      "plural": "μήλα",
+      "cefr": "A1",
+      "ipa": "[ˈmilo]",
+      "register": [
+        "All"
+      ],
+      "image": "apple"
+    },
+    {
+      "id": "2c8a815b-3758-4d1f-bf52-13515c978c10",
+      "part-of-speech": "noun",
+      "english": "banana",
+      "greek": "μπανάνα",
+      "gender": "feminine",
+      "plural": "μπανάνες",
+      "cefr": "A1",
+      "ipa": "[baˈnana]",
+      "register": [
+        "All"
+      ],
+      "image": "banana"
+    },
+    {
+      "id": "a6eb09dd-18f8-46bb-ba56-425154d8251e",
+      "part-of-speech": "noun",
+      "english": "orange",
+      "greek": "πορτοκάλι",
+      "gender": "neuter",
+      "plural": "πορτοκάλια",
+      "cefr": "A1",
+      "ipa": "[poɾtoˈkali]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "878a4edf-7735-4010-8716-9639b54fd665",
+      "part-of-speech": "noun",
+      "english": "potato",
+      "greek": "πατάτα",
+      "gender": "feminine",
+      "plural": "πατάτες",
+      "cefr": "A1",
+      "ipa": "[paˈtata]",
+      "register": [
+        "All"
+      ],
+      "image": "potato"
+    },
+    {
+      "id": "ffef5205-7cf3-43ad-a1c3-f53073fae0dc",
+      "part-of-speech": "noun",
+      "english": "rice",
+      "greek": "ρύζι",
+      "gender": "neuter",
+      "cefr": "A1",
+      "ipa": "[ˈɾizi]",
+      "register": [
+        "All"
+      ],
+      "image": "rice"
+    },
+    {
+      "id": "e0e80887-5865-4278-8728-510ffceb15cc",
+      "part-of-speech": "noun",
+      "english": "soup",
+      "greek": "σούπα",
+      "gender": "feminine",
+      "plural": "σούπες",
+      "cefr": "A1",
+      "ipa": "[ˈsupa]",
+      "register": [
+        "All"
+      ],
+      "image": "soup"
+    },
+    {
+      "id": "4699ef92-0c9b-4e52-8ad4-f7e219cc9f7a",
+      "part-of-speech": "noun",
+      "english": "sugar",
+      "greek": "ζάχαρη",
+      "gender": "feminine",
+      "cefr": "A1",
+      "ipa": "[ˈzaxaɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "sugar"
+    },
+    {
+      "id": "df2ae731-c684-4b3c-8bbf-e5c5c37fb6c1",
+      "part-of-speech": "noun",
+      "english": "butter",
+      "greek": "βούτυρο",
+      "gender": "neuter",
+      "cefr": "A1",
+      "ipa": "[ˈvutiɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "butter"
+    },
+    {
+      "id": "6c21de03-f0c8-4b8e-8c78-7c3b1f4ffd90",
+      "part-of-speech": "noun",
+      "english": "cake",
+      "greek": "κέικ",
+      "gender": "neuter",
+      "plural": "κέικ",
+      "cefr": "A1",
+      "ipa": "[ˈceik]",
+      "register": [
+        "All"
+      ],
+      "image": "cake"
+    },
+    {
+      "id": "df5360d3-31dd-48a3-b848-5e4a152fc76e",
+      "part-of-speech": "noun",
+      "english": "breakfast",
+      "greek": "πρωινό",
+      "gender": "neuter",
+      "plural": "πρωινά",
+      "cefr": "A1",
+      "ipa": "[pɾoiˈno]",
+      "register": [
+        "All"
+      ],
+      "image": "breakfast"
+    },
+    {
+      "id": "41e58feb-e8f2-4747-9349-3a1c156f37c0",
+      "part-of-speech": "noun",
+      "english": "lunch",
+      "greek": "μεσημεριανό",
+      "gender": "neuter",
+      "plural": "μεσημεριανά",
+      "cefr": "A1",
+      "ipa": "[mesimeɾʝaˈno]",
+      "register": [
+        "All"
+      ],
+      "image": "lunch"
+    },
+    {
+      "id": "2f383ea0-9d2d-497f-a354-2c056a3f03f9",
+      "part-of-speech": "noun",
+      "english": "dinner",
+      "greek": "βραδινό",
+      "gender": "neuter",
+      "plural": "βραδινά",
+      "cefr": "A1",
+      "ipa": "[vɾaðiˈno]",
+      "register": [
+        "All"
+      ],
+      "image": "dinner"
+    },
+    {
+      "id": "fb0ad302-a2b2-4a05-80d0-ae1d164368df",
+      "part-of-speech": "noun",
+      "english": "restaurant",
+      "greek": "εστιατόριο",
+      "gender": "neuter",
+      "plural": "εστιατόρια",
+      "cefr": "A1",
+      "ipa": "[estiaˈtoɾio]",
+      "register": [
+        "All"
+      ],
+      "image": "restaurant"
+    },
+    {
+      "id": "41b121ca-8207-4cd8-82de-310e526b8729",
+      "part-of-speech": "noun",
+      "english": "café",
+      "greek": "καφετέρια",
+      "gender": "feminine",
+      "plural": "καφετέριες",
+      "cefr": "A1",
+      "ipa": "[kafeˈteɾia]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7b0d4a14-2912-4a13-b081-0fca05669030",
+      "part-of-speech": "noun",
+      "english": "glass",
+      "greek": "ποτήρι",
+      "gender": "neuter",
+      "plural": "ποτήρια",
+      "cefr": "A1",
+      "ipa": "[poˈtiɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "glass"
+    },
+    {
+      "id": "f5d1d385-e2b3-4d0e-a484-ab1b96427adf",
+      "part-of-speech": "noun",
+      "english": "cup",
+      "greek": "φλιτζάνι",
+      "gender": "neuter",
+      "plural": "φλιτζάνια",
+      "cefr": "A1",
+      "ipa": "[fliˈd͡zani]",
+      "register": [
+        "All"
+      ],
+      "image": "cup"
+    },
+    {
+      "id": "5f8d68a5-fc9b-4e7a-8355-d315803bc4fe",
+      "part-of-speech": "noun",
+      "english": "bottle",
+      "greek": "μπουκάλι",
+      "gender": "neuter",
+      "plural": "μπουκάλια",
+      "cefr": "A1",
+      "ipa": "[buˈkali]",
+      "register": [
+        "All"
+      ],
+      "image": "bottle"
+    },
+    {
+      "id": "ffba34b0-7952-4e61-a17e-e400eed51a9b",
+      "part-of-speech": "noun",
+      "english": "city; town",
+      "greek": "πόλη",
+      "gender": "feminine",
+      "plural": "πόλεις",
+      "cefr": "A1",
+      "ipa": "[ˈpoli]",
+      "register": [
+        "All"
+      ],
+      "image": "city"
+    },
+    {
+      "id": "8e71750f-5d29-4891-9198-22789770b906",
+      "part-of-speech": "noun",
+      "english": "country",
+      "greek": "χώρα",
+      "gender": "feminine",
+      "plural": "χώρες",
+      "cefr": "A1",
+      "ipa": "[ˈxoɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "country"
+    },
+    {
+      "id": "3090b2ae-f40a-4e00-ade4-3160b3c285e5",
+      "part-of-speech": "noun",
+      "english": "street; road",
+      "greek": "δρόμος",
+      "gender": "masculine",
+      "plural": "δρόμοι",
+      "cefr": "A1",
+      "ipa": "[ˈðɾomos]",
+      "register": [
+        "All"
+      ],
+      "image": "street"
+    },
+    {
+      "id": "fe576c88-2753-48bc-9eca-d2adb9f6c8eb",
+      "part-of-speech": "noun",
+      "english": "store",
+      "greek": "μαγαζί",
+      "gender": "neuter",
+      "plural": "μαγαζιά",
+      "cefr": "A1",
+      "ipa": "[maɣaˈzi]",
+      "register": [
+        "All"
+      ],
+      "image": "store"
+    },
+    {
+      "id": "d16c5612-ad12-4edc-8ac4-42cb0efbe645",
+      "part-of-speech": "noun",
+      "english": "supermarket",
+      "greek": "σούπερ μάρκετ",
+      "gender": "neuter",
+      "plural": "σούπερ μάρκετ",
+      "cefr": "A1",
+      "ipa": "[ˈsupeɾ ˈmaɾket]",
+      "register": [
+        "All"
+      ],
+      "image": "supermarket"
+    },
+    {
+      "id": "0963c75d-e0dc-4f1e-80ea-404060146a3c",
+      "part-of-speech": "noun",
+      "english": "school",
+      "greek": "σχολείο",
+      "gender": "neuter",
+      "plural": "σχολεία",
+      "cefr": "A1",
+      "ipa": "[sxoˈlio]",
+      "register": [
+        "All"
+      ],
+      "image": "school"
+    },
+    {
+      "id": "516df36d-8bf9-4bb1-bd79-1162fbc1ffeb",
+      "part-of-speech": "noun",
+      "english": "hospital",
+      "greek": "νοσοκομείο",
+      "gender": "neuter",
+      "plural": "νοσοκομεία",
+      "cefr": "A1",
+      "ipa": "[nosokoˈmio]",
+      "register": [
+        "All"
+      ],
+      "image": "hospital"
+    },
+    {
+      "id": "32b15148-042f-428d-b698-0d046a577435",
+      "part-of-speech": "noun",
+      "english": "bank",
+      "greek": "τράπεζα",
+      "gender": "feminine",
+      "plural": "τράπεζες",
+      "cefr": "A1",
+      "ipa": "[ˈtɾapeza]",
+      "register": [
+        "All"
+      ],
+      "image": "bank"
+    },
+    {
+      "id": "b2dff38a-20b6-435c-86fb-ffc77ced8002",
+      "part-of-speech": "noun",
+      "english": "park",
+      "greek": "πάρκο",
+      "gender": "neuter",
+      "plural": "πάρκα",
+      "cefr": "A1",
+      "ipa": "[ˈpaɾko]",
+      "register": [
+        "All"
+      ],
+      "image": "park"
+    },
+    {
+      "id": "31e69dc5-5b79-4e0d-bbd0-87a63f58e95d",
+      "part-of-speech": "noun",
+      "english": "movie theater",
+      "greek": "σινεμά",
+      "gender": "neuter",
+      "plural": "σινεμά",
+      "cefr": "A1",
+      "ipa": "[sineˈma]",
+      "register": [
+        "All"
+      ],
+      "image": "movie"
+    },
+    {
+      "id": "7c2326a6-b9f1-48b2-81b0-7d96425f480d",
+      "part-of-speech": "noun",
+      "english": "hotel",
+      "greek": "ξενοδοχείο",
+      "gender": "neuter",
+      "plural": "ξενοδοχεία",
+      "cefr": "A1",
+      "ipa": "[ksenoðoˈçio]",
+      "register": [
+        "All"
+      ],
+      "image": "hotel"
+    },
+    {
+      "id": "070a4e1e-c385-4a76-b8cb-ba72b659341d",
+      "part-of-speech": "noun",
+      "english": "station",
+      "greek": "σταθμός",
+      "gender": "masculine",
+      "plural": "σταθμοί",
+      "cefr": "A1",
+      "ipa": "[staθˈmos]",
+      "register": [
+        "All"
+      ],
+      "image": "station"
+    },
+    {
+      "id": "98c3a03e-5b61-46ff-b4e4-878d50f5d147",
+      "part-of-speech": "noun",
+      "english": "airport",
+      "greek": "αεροδρόμιο",
+      "gender": "neuter",
+      "plural": "αεροδρόμια",
+      "cefr": "A1",
+      "ipa": "[aeɾoˈðɾomio]",
+      "register": [
+        "All"
+      ],
+      "image": "airport"
+    },
+    {
+      "id": "5808032b-6d82-4857-8d06-099f0a5bacea",
+      "part-of-speech": "noun",
+      "english": "bus",
+      "greek": "λεωφορείο",
+      "gender": "neuter",
+      "plural": "λεωφορεία",
+      "cefr": "A1",
+      "ipa": "[leofoˈɾio]",
+      "register": [
+        "All"
+      ],
+      "image": "bus"
+    },
+    {
+      "id": "9bbd0155-8ca0-4b36-8ab4-c5b68c8ac07b",
+      "part-of-speech": "noun",
+      "english": "train",
+      "greek": "τρένο",
+      "gender": "neuter",
+      "plural": "τρένα",
+      "cefr": "A1",
+      "ipa": "[ˈtɾeno]",
+      "register": [
+        "All"
+      ],
+      "image": "train"
+    },
+    {
+      "id": "00e971b1-5e4c-4e58-a9de-ee15476bbef7",
+      "part-of-speech": "noun",
+      "english": "car",
+      "greek": "αυτοκίνητο",
+      "gender": "neuter",
+      "plural": "αυτοκίνητα",
+      "cefr": "A1",
+      "ipa": "[aftoˈcinito]",
+      "register": [
+        "All"
+      ],
+      "image": "car"
+    },
+    {
+      "id": "5e7c419e-88b1-453a-adc1-f44f5b127e8e",
+      "part-of-speech": "noun",
+      "english": "bicycle",
+      "greek": "ποδήλατο",
+      "gender": "neuter",
+      "plural": "ποδήλατα",
+      "cefr": "A1",
+      "ipa": "[poˈðilato]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "be114771-858f-4378-a75c-be558cbf9631",
+      "part-of-speech": "noun",
+      "english": "airplane",
+      "greek": "αεροπλάνο",
+      "gender": "neuter",
+      "plural": "αεροπλάνα",
+      "cefr": "A1",
+      "ipa": "[aeɾoˈplano]",
+      "register": [
+        "All"
+      ],
+      "image": "airplane"
+    },
+    {
+      "id": "6734da80-692e-4c9d-88c9-6ae36fa74799",
+      "part-of-speech": "noun",
+      "english": "ticket",
+      "greek": "εισιτήριο",
+      "gender": "neuter",
+      "plural": "εισιτήρια",
+      "cefr": "A1",
+      "ipa": "[isiˈtiɾio]",
+      "register": [
+        "All"
+      ],
+      "image": "ticket"
+    },
+    {
+      "id": "6cbdc238-c2e3-4815-8449-65fc7b9ac268",
+      "part-of-speech": "noun",
+      "english": "sea",
+      "greek": "θάλασσα",
+      "gender": "feminine",
+      "plural": "θάλασσες",
+      "cefr": "A1",
+      "ipa": "[ˈθalasa]",
+      "register": [
+        "All"
+      ],
+      "image": "sea"
+    },
+    {
+      "id": "e9bb4836-d6dc-47fa-9931-28d9ebe95ef1",
+      "part-of-speech": "noun",
+      "english": "beach",
+      "greek": "παραλία",
+      "gender": "feminine",
+      "plural": "παραλίες",
+      "cefr": "A1",
+      "ipa": "[paɾaˈlia]",
+      "register": [
+        "All"
+      ],
+      "image": "beach"
+    },
+    {
+      "id": "d52422ec-6737-4371-9af5-c773c7e81af1",
+      "part-of-speech": "noun",
+      "english": "tree",
+      "greek": "δέντρο",
+      "gender": "neuter",
+      "plural": "δέντρα",
+      "cefr": "A1",
+      "ipa": "[ˈðendɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "tree"
+    },
+    {
+      "id": "c104d2da-6e78-4ab8-b6dc-7e40162176f2",
+      "part-of-speech": "noun",
+      "english": "flower",
+      "greek": "λουλούδι",
+      "gender": "neuter",
+      "plural": "λουλούδια",
+      "cefr": "A1",
+      "ipa": "[luˈluði]",
+      "register": [
+        "All"
+      ],
+      "image": "flower"
+    },
+    {
+      "id": "630558df-e948-4f0d-a6c1-7f870dc6f646",
+      "part-of-speech": "noun",
+      "english": "animal",
+      "greek": "ζώο",
+      "gender": "neuter",
+      "plural": "ζώα",
+      "cefr": "A1",
+      "ipa": "[ˈzoo]",
+      "register": [
+        "All"
+      ],
+      "image": "animal"
+    },
+    {
+      "id": "359899ee-1b32-46cf-ac72-1cf99c10c1d3",
+      "part-of-speech": "noun",
+      "english": "dog",
+      "greek": "σκύλος",
+      "gender": "masculine",
+      "plural": "σκύλοι",
+      "cefr": "A1",
+      "ipa": "[ˈscilos]",
+      "register": [
+        "All"
+      ],
+      "image": "dog"
+    },
+    {
+      "id": "747487df-8999-46e6-addd-f80770cdc00a",
+      "part-of-speech": "noun",
+      "english": "cat",
+      "greek": "γάτα",
+      "gender": "feminine",
+      "plural": "γάτες",
+      "cefr": "A1",
+      "ipa": "[ˈɣata]",
+      "register": [
+        "All"
+      ],
+      "image": "cat"
+    },
+    {
+      "id": "8669ecb7-fd98-4139-a552-a5fca3f6917a",
+      "part-of-speech": "noun",
+      "english": "bird",
+      "greek": "πουλί",
+      "gender": "neuter",
+      "plural": "πουλιά",
+      "cefr": "A1",
+      "ipa": "[puˈli]",
+      "register": [
+        "All"
+      ],
+      "image": "bird"
+    },
+    {
+      "id": "8df43441-4f64-4037-bda8-46bee4b38032",
+      "part-of-speech": "noun",
+      "english": "weather",
+      "greek": "καιρός",
+      "gender": "masculine",
+      "plural": "καιροί",
+      "cefr": "A1",
+      "ipa": "[ceˈɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "weather"
+    },
+    {
+      "id": "7b237341-de95-438e-ad26-5f00015ee8d1",
+      "part-of-speech": "noun",
+      "english": "sun",
+      "greek": "ήλιος",
+      "gender": "masculine",
+      "plural": "ήλιοι",
+      "cefr": "A1",
+      "ipa": "[ˈiʎos]",
+      "register": [
+        "All"
+      ],
+      "image": "day"
+    },
+    {
+      "id": "5e07c224-b94b-4779-bb9e-29b232ebb8a9",
+      "part-of-speech": "noun",
+      "english": "rain",
+      "greek": "βροχή",
+      "gender": "feminine",
+      "plural": "βροχές",
+      "cefr": "A1",
+      "ipa": "[vɾoˈçi]",
+      "register": [
+        "All"
+      ],
+      "image": "rain"
+    },
+    {
+      "id": "0c61ca83-cc5f-47e4-a7cb-e1dd8b06bfe4",
+      "part-of-speech": "noun",
+      "english": "snow",
+      "greek": "χιόνι",
+      "gender": "neuter",
+      "plural": "χιόνια",
+      "cefr": "A1",
+      "ipa": "[ˈçoni]",
+      "register": [
+        "All"
+      ],
+      "image": "snow"
+    },
+    {
+      "id": "a5915c31-4e0c-4240-9620-8e696296bf91",
+      "part-of-speech": "noun",
+      "english": "head",
+      "greek": "κεφάλι",
+      "gender": "neuter",
+      "plural": "κεφάλια",
+      "cefr": "A1",
+      "ipa": "[ceˈfali]",
+      "register": [
+        "All"
+      ],
+      "image": "head"
+    },
+    {
+      "id": "3813270d-23dd-46ca-beda-dd4ff4fffd61",
+      "part-of-speech": "noun",
+      "english": "hair",
+      "greek": "μαλλιά",
+      "gender": "neuter",
+      "plural": "μαλλιά",
+      "cefr": "A1",
+      "ipa": "[maˈʎa]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "hair"
+    },
+    {
+      "id": "ac25b3fe-2a03-40f6-9daf-2bad34d2ed38",
+      "part-of-speech": "noun",
+      "english": "eye",
+      "greek": "μάτι",
+      "gender": "neuter",
+      "plural": "μάτια",
+      "cefr": "A1",
+      "ipa": "[ˈmati]",
+      "register": [
+        "All"
+      ],
+      "image": "eye"
+    },
+    {
+      "id": "a07d50cf-cfef-4620-a501-46e808c32ed9",
+      "part-of-speech": "noun",
+      "english": "ear",
+      "greek": "αυτί",
+      "gender": "neuter",
+      "plural": "αυτιά",
+      "cefr": "A1",
+      "ipa": "[aˈfti]",
+      "register": [
+        "All"
+      ],
+      "image": "ear"
+    },
+    {
+      "id": "0dcfe69f-2966-45ef-8d15-f16d5ea57623",
+      "part-of-speech": "noun",
+      "english": "nose",
+      "greek": "μύτη",
+      "gender": "feminine",
+      "plural": "μύτες",
+      "cefr": "A1",
+      "ipa": "[ˈmiti]",
+      "register": [
+        "All"
+      ],
+      "image": "nose"
+    },
+    {
+      "id": "27e834e3-69e0-4860-b789-42c9b73f0bf2",
+      "part-of-speech": "noun",
+      "english": "mouth",
+      "greek": "στόμα",
+      "gender": "neuter",
+      "plural": "στόματα",
+      "cefr": "A1",
+      "ipa": "[ˈstoma]",
+      "register": [
+        "All"
+      ],
+      "image": "mouth"
+    },
+    {
+      "id": "d04d45dd-4a4b-4a2a-ad7c-09bd75d4bd98",
+      "part-of-speech": "noun",
+      "english": "hand; arm",
+      "greek": "χέρι",
+      "gender": "neuter",
+      "plural": "χέρια",
+      "cefr": "A1",
+      "ipa": "[ˈçeɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "hand"
+    },
+    {
+      "id": "c43c9ca7-c1ec-4a63-86f5-cae6d6556dad",
+      "part-of-speech": "noun",
+      "english": "foot; leg",
+      "greek": "πόδι",
+      "gender": "neuter",
+      "plural": "πόδια",
+      "cefr": "A1",
+      "ipa": "[ˈpoði]",
+      "register": [
+        "All"
+      ],
+      "image": "foot"
+    },
+    {
+      "id": "c9421791-ba3d-4df6-b1ae-e861262552d5",
+      "part-of-speech": "noun",
+      "english": "clothes",
+      "greek": "ρούχα",
+      "gender": "neuter",
+      "plural": "ρούχα",
+      "cefr": "A1",
+      "ipa": "[ˈɾuxa]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "clothes"
+    },
+    {
+      "id": "80642aea-bff5-426d-b557-f00588120305",
+      "part-of-speech": "noun",
+      "english": "pants",
+      "greek": "παντελόνι",
+      "gender": "neuter",
+      "plural": "παντελόνια",
+      "cefr": "A1",
+      "ipa": "[pandeˈloni]",
+      "register": [
+        "All"
+      ],
+      "image": "pants"
+    },
+    {
+      "id": "b9b8d61c-c3b6-463b-8fa2-0be15ebc6615",
+      "part-of-speech": "noun",
+      "english": "shirt",
+      "greek": "πουκάμισο",
+      "gender": "neuter",
+      "plural": "πουκάμισα",
+      "cefr": "A1",
+      "ipa": "[puˈkamiso]",
+      "register": [
+        "All"
+      ],
+      "image": "shirt"
+    },
+    {
+      "id": "bda3a0da-2ba6-4db8-99a4-fe4ca61550c8",
+      "part-of-speech": "noun",
+      "english": "jacket",
+      "greek": "μπουφάν",
+      "gender": "neuter",
+      "plural": "μπουφάν",
+      "cefr": "A1",
+      "ipa": "[buˈfan]",
+      "register": [
+        "All"
+      ],
+      "image": "jacket"
+    },
+    {
+      "id": "98325645-4305-4958-a620-e2eaf02a03ad",
+      "part-of-speech": "noun",
+      "english": "dress",
+      "greek": "φόρεμα",
+      "gender": "neuter",
+      "plural": "φορέματα",
+      "cefr": "A1",
+      "ipa": "[ˈfoɾema]",
+      "register": [
+        "All"
+      ],
+      "image": "dress"
+    },
+    {
+      "id": "49a0880a-aea4-48a2-9bb9-512f4f1c1224",
+      "part-of-speech": "noun",
+      "english": "shoe",
+      "greek": "παπούτσι",
+      "gender": "neuter",
+      "plural": "παπούτσια",
+      "cefr": "A1",
+      "ipa": "[paˈput͡si]",
+      "register": [
+        "All"
+      ],
+      "image": "shoe"
+    },
+    {
+      "id": "76ff74ad-f4b5-40de-ad70-4404acd561bc",
+      "part-of-speech": "noun",
+      "english": "bag",
+      "greek": "τσάντα",
+      "gender": "feminine",
+      "plural": "τσάντες",
+      "cefr": "A1",
+      "ipa": "[ˈt͡sanda]",
+      "register": [
+        "All"
+      ],
+      "image": "bag"
+    },
+    {
+      "id": "1673181b-28ca-4228-9d8b-16a917a90b9a",
+      "part-of-speech": "noun",
+      "english": "work; job",
+      "greek": "δουλειά",
+      "gender": "feminine",
+      "plural": "δουλειές",
+      "cefr": "A1",
+      "ipa": "[ðuˈʎa]",
+      "register": [
+        "All"
+      ],
+      "image": "work"
+    },
+    {
+      "id": "936c19e8-8eb0-443e-b196-7d521848d284",
+      "part-of-speech": "noun",
+      "english": "money",
+      "greek": "λεφτά",
+      "gender": "neuter",
+      "plural": "λεφτά",
+      "cefr": "A1",
+      "ipa": "[leˈfta]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "money"
+    },
+    {
+      "id": "cffb2dac-72d6-4c16-b409-4059e3110843",
+      "part-of-speech": "noun",
+      "english": "euro",
+      "greek": "ευρώ",
+      "gender": "neuter",
+      "plural": "ευρώ",
+      "cefr": "A1",
+      "ipa": "[eˈvɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "euro"
+    },
+    {
+      "id": "842a05c4-8eed-4bcb-89cb-81dee678ee08",
+      "part-of-speech": "noun",
+      "english": "price",
+      "greek": "τιμή",
+      "gender": "feminine",
+      "plural": "τιμές",
+      "cefr": "A1",
+      "ipa": "[tiˈmi]",
+      "register": [
+        "All"
+      ],
+      "image": "price"
+    },
+    {
+      "id": "f489e520-af8f-4e4f-819d-ee11bb02b78c",
+      "part-of-speech": "noun",
+      "english": "book",
+      "greek": "βιβλίο",
+      "gender": "neuter",
+      "plural": "βιβλία",
+      "cefr": "A1",
+      "ipa": "[viˈvlio]",
+      "register": [
+        "All"
+      ],
+      "image": "book"
+    },
+    {
+      "id": "d5c94c23-ed37-4f85-a542-bbbe9bd6c40b",
+      "part-of-speech": "noun",
+      "english": "newspaper",
+      "greek": "εφημερίδα",
+      "gender": "feminine",
+      "plural": "εφημερίδες",
+      "cefr": "A1",
+      "ipa": "[efimeˈɾiða]",
+      "register": [
+        "All"
+      ],
+      "image": "newspaper"
+    },
+    {
+      "id": "5068d03e-5371-4cea-bbb4-fdf0d152aab2",
+      "part-of-speech": "noun",
+      "english": "letter",
+      "greek": "γράμμα",
+      "gender": "neuter",
+      "plural": "γράμματα",
+      "cefr": "A1",
+      "ipa": "[ˈɣɾama]",
+      "register": [
+        "All"
+      ],
+      "image": "message"
+    },
+    {
+      "id": "59b33685-c784-43af-9e46-a2305b346fae",
+      "part-of-speech": "noun",
+      "english": "pen",
+      "greek": "στυλό",
+      "gender": "neuter",
+      "plural": "στυλό",
+      "cefr": "A1",
+      "ipa": "[stiˈlo]",
+      "register": [
+        "All"
+      ],
+      "image": "pen"
+    },
+    {
+      "id": "69f4ba49-dda6-4d00-97e6-7bad124289c7",
+      "part-of-speech": "noun",
+      "english": "paper",
+      "greek": "χαρτί",
+      "gender": "neuter",
+      "plural": "χαρτιά",
+      "cefr": "A1",
+      "ipa": "[xaɾˈti]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d682a7e5-b223-4d73-aeb3-2f4561374343",
+      "part-of-speech": "noun",
+      "english": "photo; picture",
+      "greek": "φωτογραφία",
+      "gender": "feminine",
+      "plural": "φωτογραφίες",
+      "cefr": "A1",
+      "ipa": "[fotoɣɾaˈfia]",
+      "register": [
+        "All"
+      ],
+      "image": "photo"
+    },
+    {
+      "id": "8f3d5a8f-3024-4c11-ab42-05a508944d9e",
+      "part-of-speech": "noun",
+      "english": "movie",
+      "greek": "ταινία",
+      "gender": "feminine",
+      "plural": "ταινίες",
+      "cefr": "A1",
+      "ipa": "[teˈnia]",
+      "register": [
+        "All"
+      ],
+      "image": "movie"
+    },
+    {
+      "id": "1d3a9205-e949-4395-99cb-91161a0ee44e",
+      "part-of-speech": "noun",
+      "english": "music",
+      "greek": "μουσική",
+      "gender": "feminine",
+      "cefr": "A1",
+      "ipa": "[musiˈci]",
+      "register": [
+        "All"
+      ],
+      "image": "music"
+    },
+    {
+      "id": "11781029-1fac-4963-b899-28702038bbad",
+      "part-of-speech": "noun",
+      "english": "sport",
+      "greek": "σπορ",
+      "gender": "neuter",
+      "plural": "σπορ",
+      "cefr": "A1",
+      "ipa": "[spoɾ]",
+      "register": [
+        "All"
+      ],
+      "image": "sport"
+    },
+    {
+      "id": "1864ce63-3af6-4f13-9075-a8e6d86e80de",
+      "part-of-speech": "noun",
+      "english": "language; tongue",
+      "greek": "γλώσσα",
+      "gender": "feminine",
+      "plural": "γλώσσες",
+      "cefr": "A1",
+      "ipa": "[ˈɣlosa]",
+      "register": [
+        "All"
+      ],
+      "image": "language"
+    },
+    {
+      "id": "41048487-6afc-418f-8393-f017a18e43ab",
+      "part-of-speech": "noun",
+      "english": "word",
+      "greek": "λέξη",
+      "gender": "feminine",
+      "plural": "λέξεις",
+      "cefr": "A1",
+      "ipa": "[ˈleksi]",
+      "register": [
+        "All"
+      ],
+      "image": "word"
+    },
+    {
+      "id": "1dacf0ea-7910-4083-bdf3-5dfe2179118b",
+      "part-of-speech": "noun",
+      "english": "question",
+      "greek": "ερώτηση",
+      "gender": "feminine",
+      "plural": "ερωτήσεις",
+      "cefr": "A1",
+      "ipa": "[eˈɾotisi]",
+      "register": [
+        "All"
+      ],
+      "image": "question"
+    },
+    {
+      "id": "84133c41-26cc-4c43-875a-207b54aa0f23",
+      "part-of-speech": "noun",
+      "english": "answer",
+      "greek": "απάντηση",
+      "gender": "feminine",
+      "plural": "απαντήσεις",
+      "cefr": "A1",
+      "ipa": "[aˈpandisi]",
+      "register": [
+        "All"
+      ],
+      "image": "answer"
+    },
+    {
+      "id": "4c9b46bf-21c0-4208-a927-43b947c9cde1",
+      "part-of-speech": "noun",
+      "english": "color",
+      "greek": "χρώμα",
+      "gender": "neuter",
+      "plural": "χρώματα",
+      "cefr": "A1",
+      "ipa": "[ˈxɾoma]",
+      "register": [
+        "All"
+      ],
+      "image": "color"
+    },
+    {
+      "id": "fb986bb4-48da-4ef0-9b64-240110be77d0",
+      "part-of-speech": "noun",
+      "english": "thing",
+      "greek": "πράγμα",
+      "gender": "neuter",
+      "plural": "πράγματα",
+      "cefr": "A1",
+      "ipa": "[ˈpɾaɣma]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a1a2aee3-3daf-4bad-af32-007c5a17e500",
+      "part-of-speech": "noun",
+      "english": "number",
+      "greek": "αριθμός",
+      "gender": "masculine",
+      "plural": "αριθμοί",
+      "cefr": "A1",
+      "ipa": "[aɾiθˈmos]",
+      "register": [
+        "All"
+      ],
+      "image": "number"
+    },
+    {
+      "id": "1d79f2cd-636e-4a6d-886d-870cb03b43f1",
+      "part-of-speech": "noun",
+      "english": "address",
+      "greek": "διεύθυνση",
+      "gender": "feminine",
+      "plural": "διευθύνσεις",
+      "cefr": "A1",
+      "ipa": "[ðiˈefθinsi]",
+      "register": [
+        "All"
+      ],
+      "image": "address"
+    },
+    {
+      "id": "63d30d4f-e9b0-4c8e-a458-d49c50f3d67f",
+      "part-of-speech": "noun",
+      "english": "mistake",
+      "greek": "λάθος",
+      "gender": "neuter",
+      "plural": "λάθη",
+      "cefr": "A1",
+      "ipa": "[ˈlaθos]",
+      "register": [
+        "All"
+      ],
+      "image": "mistake"
+    },
+    {
+      "id": "603a61bc-379f-4ead-b51f-3fb434ab7cdb",
+      "part-of-speech": "noun",
+      "english": "Greece",
+      "greek": "Ελλάδα",
+      "gender": "feminine",
+      "cefr": "A1",
+      "ipa": "[eˈlaða]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1e890aec-364e-48e7-8835-8f7221617c6a",
+      "part-of-speech": "noun",
+      "english": "Athens",
+      "greek": "Αθήνα",
+      "gender": "feminine",
+      "cefr": "A1",
+      "ipa": "[aˈθina]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "870430a6-222f-4058-bfb7-d0397f276d75",
+      "part-of-speech": "noun",
+      "english": "Greek (person)",
+      "greek": "Έλληνας",
+      "gender": "masculine",
+      "plural": "Έλληνες",
+      "cefr": "A1",
+      "ipa": "[ˈelinas]",
+      "grammar": "feminine: Ελληνίδα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "933187e2-dce5-4ec6-ba5b-c4f53b1922ab",
+      "part-of-speech": "noun",
+      "english": "Greek (language)",
+      "greek": "ελληνικά",
+      "gender": "neuter",
+      "plural": "ελληνικά",
+      "cefr": "A1",
+      "ipa": "[eliniˈka]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "91a0f64e-fb26-4f2c-b054-b8b81f1cb2c1",
+      "part-of-speech": "noun",
+      "english": "English (language)",
+      "greek": "αγγλικά",
+      "gender": "neuter",
+      "plural": "αγγλικά",
+      "cefr": "A1",
+      "ipa": "[aŋɡliˈka]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ],
+      "image": "english"
+    },
+    {
+      "id": "f5482fce-0843-4861-a0ee-29fcd4840c1e",
+      "part-of-speech": "noun",
+      "english": "zero",
+      "greek": "μηδέν",
+      "cefr": "A1",
+      "ipa": "[miˈðen]",
+      "register": [
+        "All"
+      ],
+      "image": "zero"
+    },
+    {
+      "id": "0d3ba234-bae5-4895-8839-c84934b2d3a3",
+      "part-of-speech": "noun",
+      "english": "one",
+      "greek": "ένα",
+      "cefr": "A1",
+      "ipa": "[ˈena]",
+      "grammar": "as an article: ένας (masculine), μία (feminine), ένα (neuter)",
+      "register": [
+        "All"
+      ],
+      "image": "one"
+    },
+    {
+      "id": "c0ead841-c465-4b40-a4e6-59a17773ec5b",
+      "part-of-speech": "noun",
+      "english": "two",
+      "greek": "δύο",
+      "cefr": "A1",
+      "ipa": "[ˈðio]",
+      "register": [
+        "All"
+      ],
+      "image": "two"
+    },
+    {
+      "id": "ef719acb-cd0e-4658-b5d5-86e8aa04c6b1",
+      "part-of-speech": "noun",
+      "english": "three",
+      "greek": "τρία",
+      "cefr": "A1",
+      "ipa": "[ˈtɾia]",
+      "grammar": "τρεις with masculine and feminine nouns",
+      "register": [
+        "All"
+      ],
+      "image": "three"
+    },
+    {
+      "id": "9df5f302-3aa1-48b4-a189-6adaf44f0b65",
+      "part-of-speech": "noun",
+      "english": "four",
+      "greek": "τέσσερα",
+      "cefr": "A1",
+      "ipa": "[ˈteseɾa]",
+      "grammar": "τέσσερις with masculine and feminine nouns",
+      "register": [
+        "All"
+      ],
+      "image": "four"
+    },
+    {
+      "id": "52c0e484-9461-40e6-bb87-7ea6df727e38",
+      "part-of-speech": "noun",
+      "english": "five",
+      "greek": "πέντε",
+      "cefr": "A1",
+      "ipa": "[ˈpende]",
+      "register": [
+        "All"
+      ],
+      "image": "five"
+    },
+    {
+      "id": "5205c9ff-f0c4-4a36-b04a-7035ea984af1",
+      "part-of-speech": "noun",
+      "english": "six",
+      "greek": "έξι",
+      "cefr": "A1",
+      "ipa": "[ˈeksi]",
+      "register": [
+        "All"
+      ],
+      "image": "six"
+    },
+    {
+      "id": "e8d9d380-1153-4454-89c5-8750e4bc3970",
+      "part-of-speech": "noun",
+      "english": "seven",
+      "greek": "επτά",
+      "cefr": "A1",
+      "ipa": "[eˈpta]",
+      "notes": "also spelled εφτά",
+      "register": [
+        "All"
+      ],
+      "image": "seven"
+    },
+    {
+      "id": "b5a32388-f340-4a77-850f-50d6f7c9714d",
+      "part-of-speech": "noun",
+      "english": "eight",
+      "greek": "οκτώ",
+      "cefr": "A1",
+      "ipa": "[oˈkto]",
+      "notes": "also spelled οχτώ",
+      "register": [
+        "All"
+      ],
+      "image": "eight"
+    },
+    {
+      "id": "fb30b148-e4a6-469c-acd1-456ef540ec58",
+      "part-of-speech": "noun",
+      "english": "nine",
+      "greek": "εννέα",
+      "cefr": "A1",
+      "ipa": "[eˈnea]",
+      "notes": "also spelled εννιά",
+      "register": [
+        "All"
+      ],
+      "image": "nine"
+    },
+    {
+      "id": "cc6af18c-16cc-4afb-9016-d041add2359c",
+      "part-of-speech": "noun",
+      "english": "ten",
+      "greek": "δέκα",
+      "cefr": "A1",
+      "ipa": "[ˈðeka]",
+      "register": [
+        "All"
+      ],
+      "image": "ten"
+    },
+    {
+      "id": "ce7e125e-d530-4b12-97ed-f7ef551f01eb",
+      "part-of-speech": "noun",
+      "english": "eleven",
+      "greek": "έντεκα",
+      "cefr": "A1",
+      "ipa": "[ˈendeka]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "af9aed3b-4161-4931-9e59-6cc1f058c1e1",
+      "part-of-speech": "noun",
+      "english": "twelve",
+      "greek": "δώδεκα",
+      "cefr": "A1",
+      "ipa": "[ˈðoðeka]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "93a064fe-c4f9-4693-a807-7439487daf78",
+      "part-of-speech": "noun",
+      "english": "twenty",
+      "greek": "είκοσι",
+      "cefr": "A1",
+      "ipa": "[ˈikosi]",
+      "register": [
+        "All"
+      ],
+      "image": "twenty"
+    },
+    {
+      "id": "0576ff0e-45f3-47ca-890b-8518f0afc78a",
+      "part-of-speech": "noun",
+      "english": "thirty",
+      "greek": "τριάντα",
+      "cefr": "A1",
+      "ipa": "[tɾiˈanda]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "aa2a6d5d-3406-4d4c-81b1-c951b7ef0306",
+      "part-of-speech": "noun",
+      "english": "forty",
+      "greek": "σαράντα",
+      "cefr": "A1",
+      "ipa": "[saˈɾanda]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "cdf399ab-3c96-4cf4-860c-8ee7e10377b9",
+      "part-of-speech": "noun",
+      "english": "fifty",
+      "greek": "πενήντα",
+      "cefr": "A1",
+      "ipa": "[peˈninda]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fceac423-9f30-4bc5-bf33-dc8306c54c60",
+      "part-of-speech": "noun",
+      "english": "hundred",
+      "greek": "εκατό",
+      "cefr": "A1",
+      "ipa": "[ekaˈto]",
+      "register": [
+        "All"
+      ],
+      "image": "hundred"
+    },
+    {
+      "id": "b44580ac-e5dc-412e-8617-27a155673726",
+      "part-of-speech": "noun",
+      "english": "thousand",
+      "greek": "χίλια",
+      "cefr": "A1",
+      "ipa": "[ˈçiʎa]",
+      "register": [
+        "All"
+      ],
+      "image": "thousand"
+    },
+    {
+      "id": "599bd3f9-9556-4611-ab74-585cafd83f28",
+      "part-of-speech": "article",
+      "english": "the (masculine)",
+      "greek": "ο",
+      "cefr": "A1",
+      "ipa": "[o]",
+      "grammar": "plural: οι",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8218e120-51e2-44f6-8025-2103b1332253",
+      "part-of-speech": "article",
+      "english": "the (feminine)",
+      "greek": "η",
+      "cefr": "A1",
+      "ipa": "[i]",
+      "grammar": "plural: οι",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "15491a67-4656-4221-a789-9f5c6b96eddc",
+      "part-of-speech": "article",
+      "english": "the (neuter)",
+      "greek": "το",
+      "cefr": "A1",
+      "ipa": "[to]",
+      "grammar": "plural: τα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "79e0eedc-2771-4e0e-a04e-3c96a34d34c6",
+      "part-of-speech": "verb",
+      "english": "to be",
+      "greek": "είμαι",
+      "cefr": "A1",
+      "ipa": "[ˈime]",
+      "grammar": "past: ήμουν",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a7e93269-f38c-4479-8097-85a00950d731",
+      "part-of-speech": "verb",
+      "english": "to have",
+      "greek": "έχω",
+      "cefr": "A1",
+      "ipa": "[ˈexo]",
+      "grammar": "past: είχα",
+      "register": [
+        "All"
+      ],
+      "image": "have"
+    },
+    {
+      "id": "1233ed67-218a-4879-a3b0-9d8294be2a28",
+      "part-of-speech": "verb",
+      "english": "to do; to make",
+      "greek": "κάνω",
+      "cefr": "A1",
+      "ipa": "[ˈkano]",
+      "grammar": "past: έκανα",
+      "register": [
+        "All"
+      ],
+      "image": "make"
+    },
+    {
+      "id": "96c54b73-2d50-4c14-8a48-ac54d98e1990",
+      "part-of-speech": "verb",
+      "english": "to go",
+      "greek": "πηγαίνω",
+      "cefr": "A1",
+      "ipa": "[piˈʝeno]",
+      "grammar": "also πάω; past: πήγα",
+      "register": [
+        "All"
+      ],
+      "image": "go"
+    },
+    {
+      "id": "9cc8d490-211f-42ff-95e3-b4f1a784508e",
+      "part-of-speech": "verb",
+      "english": "to walk",
+      "greek": "περπατάω",
+      "cefr": "A1",
+      "ipa": "[peɾpaˈtao]",
+      "register": [
+        "All"
+      ],
+      "image": "walk"
+    },
+    {
+      "id": "82d600b5-7151-45fc-846e-c32a4a37fac9",
+      "part-of-speech": "verb",
+      "english": "to come",
+      "greek": "έρχομαι",
+      "cefr": "A1",
+      "ipa": "[ˈeɾxome]",
+      "grammar": "past: ήρθα",
+      "register": [
+        "All"
+      ],
+      "image": "come"
+    },
+    {
+      "id": "5b4161ac-c232-4628-8f7c-cf3c8babb9f6",
+      "part-of-speech": "verb",
+      "english": "to take",
+      "greek": "παίρνω",
+      "cefr": "A1",
+      "ipa": "[ˈpeɾno]",
+      "grammar": "past: πήρα",
+      "register": [
+        "All"
+      ],
+      "image": "take"
+    },
+    {
+      "id": "06ec52ed-14b6-4764-8bc8-e3a73c78bef3",
+      "part-of-speech": "verb",
+      "english": "to give",
+      "greek": "δίνω",
+      "cefr": "A1",
+      "ipa": "[ˈðino]",
+      "grammar": "past: έδωσα",
+      "register": [
+        "All"
+      ],
+      "image": "give"
+    },
+    {
+      "id": "34f2ca21-8f64-45e1-a294-3c1e2f662a6f",
+      "part-of-speech": "verb",
+      "english": "to see",
+      "greek": "βλέπω",
+      "cefr": "A1",
+      "ipa": "[ˈvlepo]",
+      "grammar": "past: είδα",
+      "register": [
+        "All"
+      ],
+      "image": "see"
+    },
+    {
+      "id": "a87f8d35-4558-4670-a736-08b0534ecd81",
+      "part-of-speech": "verb",
+      "english": "to hear; to listen",
+      "greek": "ακούω",
+      "cefr": "A1",
+      "ipa": "[aˈkuo]",
+      "grammar": "past: άκουσα",
+      "register": [
+        "All"
+      ],
+      "image": "hear"
+    },
+    {
+      "id": "01e0549b-340a-4d05-b658-fff71dd45e62",
+      "part-of-speech": "verb",
+      "english": "to know",
+      "greek": "ξέρω",
+      "cefr": "A1",
+      "ipa": "[ˈkseɾo]",
+      "grammar": "past: ήξερα",
+      "register": [
+        "All"
+      ],
+      "image": "know"
+    },
+    {
+      "id": "05f8f61b-1677-4eeb-9ee1-56c5d9f29b75",
+      "part-of-speech": "verb",
+      "english": "to know (a person); to meet",
+      "greek": "γνωρίζω",
+      "cefr": "A1",
+      "ipa": "[ɣnoˈɾizo]",
+      "register": [
+        "All"
+      ],
+      "image": "know-person"
+    },
+    {
+      "id": "3be38531-d011-4542-ab99-414a7e0fe3f6",
+      "part-of-speech": "verb",
+      "english": "to want",
+      "greek": "θέλω",
+      "cefr": "A1",
+      "ipa": "[ˈθelo]",
+      "grammar": "past: ήθελα",
+      "register": [
+        "All"
+      ],
+      "image": "want"
+    },
+    {
+      "id": "279075e9-d4a8-4890-b8f3-7b19d502f6d0",
+      "part-of-speech": "verb",
+      "english": "can; to be able",
+      "greek": "μπορώ",
+      "cefr": "A1",
+      "ipa": "[boˈɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "can"
+    },
+    {
+      "id": "42f9062b-8b4c-4031-8571-073e195ae70f",
+      "part-of-speech": "verb",
+      "english": "must; have to",
+      "greek": "πρέπει",
+      "cefr": "A1",
+      "ipa": "[ˈpɾepi]",
+      "grammar": "impersonal: πρέπει να πάω (I must go)",
+      "register": [
+        "All"
+      ],
+      "image": "must"
+    },
+    {
+      "id": "9019ad38-b379-437f-9e09-fdbd4fb3bb46",
+      "part-of-speech": "verb",
+      "english": "I like",
+      "greek": "μου αρέσει",
+      "cefr": "A1",
+      "ipa": "[mu aˈɾesi]",
+      "grammar": "the thing liked is the subject: μου αρέσουν τα μήλα (I like apples)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c5a15bb0-98c6-426e-96bd-2deb954f1886",
+      "part-of-speech": "verb",
+      "english": "to eat",
+      "greek": "τρώω",
+      "cefr": "A1",
+      "ipa": "[ˈtɾoo]",
+      "grammar": "past: έφαγα",
+      "register": [
+        "All"
+      ],
+      "image": "eat"
+    },
+    {
+      "id": "d555a9ce-86d5-4ba6-9301-2b4cf99afa80",
+      "part-of-speech": "verb",
+      "english": "to drink",
+      "greek": "πίνω",
+      "cefr": "A1",
+      "ipa": "[ˈpino]",
+      "grammar": "past: ήπια",
+      "register": [
+        "All"
+      ],
+      "image": "drink"
+    },
+    {
+      "id": "70b1924c-f62f-409f-a546-5a85f6b9e26f",
+      "part-of-speech": "verb",
+      "english": "to speak; to talk",
+      "greek": "μιλάω",
+      "cefr": "A1",
+      "ipa": "[miˈlao]",
+      "register": [
+        "All"
+      ],
+      "image": "speak"
+    },
+    {
+      "id": "f4021662-35e1-4047-95ff-d530b6a9436a",
+      "part-of-speech": "verb",
+      "english": "to say; to tell",
+      "greek": "λέω",
+      "cefr": "A1",
+      "ipa": "[ˈleo]",
+      "grammar": "past: είπα",
+      "register": [
+        "All"
+      ],
+      "image": "say"
+    },
+    {
+      "id": "2d181170-4404-4a96-9744-f81ded395769",
+      "part-of-speech": "verb",
+      "english": "to ask",
+      "greek": "ρωτάω",
+      "cefr": "A1",
+      "ipa": "[ɾoˈtao]",
+      "register": [
+        "All"
+      ],
+      "image": "ask"
+    },
+    {
+      "id": "ce5058ed-d576-4c9a-be89-728ba8268417",
+      "part-of-speech": "verb",
+      "english": "to answer",
+      "greek": "απαντάω",
+      "cefr": "A1",
+      "ipa": "[apanˈdao]",
+      "register": [
+        "All"
+      ],
+      "image": "answer"
+    },
+    {
+      "id": "f96cee98-f22d-4aeb-88f5-a78b84dc273f",
+      "part-of-speech": "verb",
+      "english": "to be called",
+      "greek": "λέγομαι",
+      "cefr": "A1",
+      "ipa": "[ˈleɣome]",
+      "notes": "πώς λέγεσαι; (what's your name?)",
+      "register": [
+        "All"
+      ],
+      "image": "name"
+    },
+    {
+      "id": "c16537ee-7a61-42f9-b690-50fb714efe3b",
+      "part-of-speech": "verb",
+      "english": "to read; to study",
+      "greek": "διαβάζω",
+      "cefr": "A1",
+      "ipa": "[ðʝaˈvazo]",
+      "register": [
+        "All"
+      ],
+      "image": "read"
+    },
+    {
+      "id": "b82d022d-bb08-44f9-b74b-ad22ca1dca29",
+      "part-of-speech": "verb",
+      "english": "to write",
+      "greek": "γράφω",
+      "cefr": "A1",
+      "ipa": "[ˈɣɾafo]",
+      "register": [
+        "All"
+      ],
+      "image": "write"
+    },
+    {
+      "id": "cf700dfe-74ee-45b8-a948-0af533d364ce",
+      "part-of-speech": "verb",
+      "english": "to learn",
+      "greek": "μαθαίνω",
+      "cefr": "A1",
+      "ipa": "[maˈθeno]",
+      "grammar": "past: έμαθα",
+      "register": [
+        "All"
+      ],
+      "image": "learn"
+    },
+    {
+      "id": "c0dcbeb8-7a35-429d-8d17-868537e28a3e",
+      "part-of-speech": "verb",
+      "english": "to study (at university)",
+      "greek": "σπουδάζω",
+      "cefr": "A1",
+      "ipa": "[spuˈðazo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "734a6b4e-35d6-4b41-838f-5cc8559a64b9",
+      "part-of-speech": "verb",
+      "english": "to understand",
+      "greek": "καταλαβαίνω",
+      "cefr": "A1",
+      "ipa": "[katalaˈveno]",
+      "grammar": "past: κατάλαβα",
+      "register": [
+        "All"
+      ],
+      "image": "understand"
+    },
+    {
+      "id": "d3ebb844-fee4-43d8-89d9-796b47b268e3",
+      "part-of-speech": "verb",
+      "english": "to think",
+      "greek": "σκέφτομαι",
+      "cefr": "A1",
+      "ipa": "[ˈsceftome]",
+      "register": [
+        "All"
+      ],
+      "image": "think"
+    },
+    {
+      "id": "e46c859c-d813-4a8e-98c8-eb4ca0735c9d",
+      "part-of-speech": "verb",
+      "english": "to think (believe)",
+      "greek": "νομίζω",
+      "cefr": "A1",
+      "ipa": "[noˈmizo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "631701f1-18d7-47af-8beb-4922f33a075b",
+      "part-of-speech": "verb",
+      "english": "to look for",
+      "greek": "ψάχνω",
+      "cefr": "A1",
+      "ipa": "[ˈpsaxno]",
+      "register": [
+        "All"
+      ],
+      "image": "search"
+    },
+    {
+      "id": "5c8571da-dd18-4353-9017-87c3a2a308db",
+      "part-of-speech": "verb",
+      "english": "to find",
+      "greek": "βρίσκω",
+      "cefr": "A1",
+      "ipa": "[ˈvɾisko]",
+      "grammar": "past: βρήκα",
+      "register": [
+        "All"
+      ],
+      "image": "find"
+    },
+    {
+      "id": "c8d99058-9274-4b3b-a011-c1624155bd5a",
+      "part-of-speech": "verb",
+      "english": "to work",
+      "greek": "δουλεύω",
+      "cefr": "A1",
+      "ipa": "[ðuˈlevo]",
+      "register": [
+        "All"
+      ],
+      "image": "work"
+    },
+    {
+      "id": "8768f162-cac0-4c78-987f-83b9ec26ebcb",
+      "part-of-speech": "verb",
+      "english": "to live (reside); to stay",
+      "greek": "μένω",
+      "cefr": "A1",
+      "ipa": "[ˈmeno]",
+      "grammar": "past: έμεινα",
+      "register": [
+        "All"
+      ],
+      "image": "home"
+    },
+    {
+      "id": "5d0a0f86-9aab-4922-af12-10db938e4db9",
+      "part-of-speech": "verb",
+      "english": "to sleep",
+      "greek": "κοιμάμαι",
+      "cefr": "A1",
+      "ipa": "[ciˈmame]",
+      "register": [
+        "All"
+      ],
+      "image": "sleep"
+    },
+    {
+      "id": "97dbf93a-a702-4cf4-8f09-3e2c2355fa48",
+      "part-of-speech": "verb",
+      "english": "to wake up",
+      "greek": "ξυπνάω",
+      "cefr": "A1",
+      "ipa": "[ksiˈpnao]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c50ac9ec-b521-47d6-bbc0-4b67b2916fa6",
+      "part-of-speech": "verb",
+      "english": "to get up",
+      "greek": "σηκώνομαι",
+      "cefr": "A1",
+      "ipa": "[siˈkonome]",
+      "register": [
+        "All"
+      ],
+      "image": "get-up"
+    },
+    {
+      "id": "80f81582-435a-41bd-ba54-34d07ffbfd86",
+      "part-of-speech": "verb",
+      "english": "to sit",
+      "greek": "κάθομαι",
+      "cefr": "A1",
+      "ipa": "[ˈkaθome]",
+      "register": [
+        "All"
+      ],
+      "image": "sit"
+    },
+    {
+      "id": "68b4c45b-2515-4ac6-a5ea-051a1c5dea80",
+      "part-of-speech": "verb",
+      "english": "to stand",
+      "greek": "στέκομαι",
+      "cefr": "A1",
+      "ipa": "[ˈstekome]",
+      "register": [
+        "All"
+      ],
+      "image": "stand"
+    },
+    {
+      "id": "92341946-0b6d-421a-ae9b-98f740bb7014",
+      "part-of-speech": "verb",
+      "english": "to lie down",
+      "greek": "ξαπλώνω",
+      "cefr": "A1",
+      "ipa": "[ksaˈplono]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5a67a3b7-286c-478b-ab25-a1819301d635",
+      "part-of-speech": "verb",
+      "english": "to run",
+      "greek": "τρέχω",
+      "cefr": "A1",
+      "ipa": "[ˈtɾexo]",
+      "register": [
+        "All"
+      ],
+      "image": "quickly"
+    },
+    {
+      "id": "5e58b436-8a76-4c0a-9f4b-210203e0cf18",
+      "part-of-speech": "verb",
+      "english": "to swim",
+      "greek": "κολυμπάω",
+      "cefr": "A1",
+      "ipa": "[kolimˈbao]",
+      "register": [
+        "All"
+      ],
+      "image": "swim"
+    },
+    {
+      "id": "ba8b481b-b63f-4689-b2d2-8c9dcc853d4d",
+      "part-of-speech": "verb",
+      "english": "to drive",
+      "greek": "οδηγώ",
+      "cefr": "A1",
+      "ipa": "[oðiˈɣo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e4a387d0-a131-46b1-92fc-e5434c27039e",
+      "part-of-speech": "verb",
+      "english": "to travel",
+      "greek": "ταξιδεύω",
+      "cefr": "A1",
+      "ipa": "[taksiˈðevo]",
+      "register": [
+        "All"
+      ],
+      "image": "trip"
+    },
+    {
+      "id": "2edacc88-cdc4-496b-a25b-9d1d5460ed5a",
+      "part-of-speech": "verb",
+      "english": "to buy",
+      "greek": "αγοράζω",
+      "cefr": "A1",
+      "ipa": "[aɣoˈɾazo]",
+      "register": [
+        "All"
+      ],
+      "image": "buy"
+    },
+    {
+      "id": "2301789e-d26e-440f-9aea-0ff1c8836753",
+      "part-of-speech": "verb",
+      "english": "to pay",
+      "greek": "πληρώνω",
+      "cefr": "A1",
+      "ipa": "[pliˈɾono]",
+      "register": [
+        "All"
+      ],
+      "image": "pay"
+    },
+    {
+      "id": "e5badb59-bacd-4742-be73-3d98ebb9687a",
+      "part-of-speech": "verb",
+      "english": "to cost",
+      "greek": "κοστίζω",
+      "cefr": "A1",
+      "ipa": "[koˈstizo]",
+      "register": [
+        "All"
+      ],
+      "image": "price"
+    },
+    {
+      "id": "b52d24f5-98d9-4941-a119-57ef3ff45e7b",
+      "part-of-speech": "verb",
+      "english": "to open",
+      "greek": "ανοίγω",
+      "cefr": "A1",
+      "ipa": "[aˈniɣo]",
+      "register": [
+        "All"
+      ],
+      "image": "open"
+    },
+    {
+      "id": "fc692024-f8b4-4669-bc9f-7472cf71db49",
+      "part-of-speech": "verb",
+      "english": "to close",
+      "greek": "κλείνω",
+      "cefr": "A1",
+      "ipa": "[ˈklino]",
+      "register": [
+        "All"
+      ],
+      "image": "closed"
+    },
+    {
+      "id": "04d00d72-faee-4dd0-8cfb-86232a6a108d",
+      "part-of-speech": "verb",
+      "english": "to wait",
+      "greek": "περιμένω",
+      "cefr": "A1",
+      "ipa": "[peɾiˈmeno]",
+      "grammar": "past: περίμενα",
+      "register": [
+        "All"
+      ],
+      "image": "wait"
+    },
+    {
+      "id": "e55c6461-8270-430f-a48b-28c367a27dfb",
+      "part-of-speech": "verb",
+      "english": "to begin",
+      "greek": "αρχίζω",
+      "cefr": "A1",
+      "ipa": "[aˈɾçizo]",
+      "register": [
+        "All"
+      ],
+      "image": "begin"
+    },
+    {
+      "id": "a72fcbc2-de21-452a-9d11-612aac8bdfbf",
+      "part-of-speech": "verb",
+      "english": "to finish; to end",
+      "greek": "τελειώνω",
+      "cefr": "A1",
+      "ipa": "[teˈʎono]",
+      "register": [
+        "All"
+      ],
+      "image": "finish"
+    },
+    {
+      "id": "5085846c-6c72-4fe2-9ebd-ffb3c333bbec",
+      "part-of-speech": "verb",
+      "english": "to stop",
+      "greek": "σταματάω",
+      "cefr": "A1",
+      "ipa": "[stamaˈtao]",
+      "register": [
+        "All"
+      ],
+      "image": "stop"
+    },
+    {
+      "id": "ced16af7-01c6-496b-9b44-546c19d60e00",
+      "part-of-speech": "verb",
+      "english": "to play",
+      "greek": "παίζω",
+      "cefr": "A1",
+      "ipa": "[ˈpezo]",
+      "register": [
+        "All"
+      ],
+      "image": "game"
+    },
+    {
+      "id": "a2f6403e-3dd2-44cc-aed3-23fb042af5e9",
+      "part-of-speech": "verb",
+      "english": "to wash",
+      "greek": "πλένω",
+      "cefr": "A1",
+      "ipa": "[ˈpleno]",
+      "register": [
+        "All"
+      ],
+      "image": "wash"
+    },
+    {
+      "id": "f8af9563-0e3a-4698-ad4a-655dea844fcf",
+      "part-of-speech": "verb",
+      "english": "to help",
+      "greek": "βοηθάω",
+      "cefr": "A1",
+      "ipa": "[voiˈθao]",
+      "register": [
+        "All"
+      ],
+      "image": "help"
+    },
+    {
+      "id": "7316c6ac-b088-4f95-a4d8-63e18b16153a",
+      "part-of-speech": "verb",
+      "english": "to call (on the phone)",
+      "greek": "τηλεφωνώ",
+      "cefr": "A1",
+      "ipa": "[tilefoˈno]",
+      "register": [
+        "All"
+      ],
+      "image": "call"
+    },
+    {
+      "id": "8eebfb45-0c8e-43df-95f3-b0a0c70231a7",
+      "part-of-speech": "verb",
+      "english": "to sing",
+      "greek": "τραγουδάω",
+      "cefr": "A1",
+      "ipa": "[tɾaɣuˈðao]",
+      "register": [
+        "All"
+      ],
+      "image": "sing"
+    },
+    {
+      "id": "b9539665-cd6c-4c4f-9bd8-d4233b71b996",
+      "part-of-speech": "verb",
+      "english": "to dance",
+      "greek": "χορεύω",
+      "cefr": "A1",
+      "ipa": "[xoˈɾevo]",
+      "register": [
+        "All"
+      ],
+      "image": "dance"
+    },
+    {
+      "id": "8c4d3972-2b5e-4ca4-831d-70a2289594c5",
+      "part-of-speech": "adjective",
+      "english": "big; old (of age)",
+      "greek": "μεγάλος",
+      "cefr": "A1",
+      "ipa": "[meˈɣalos]",
+      "register": [
+        "All"
+      ],
+      "image": "big"
+    },
+    {
+      "id": "fc3e2a47-2b3e-4522-8773-721923d57017",
+      "part-of-speech": "adjective",
+      "english": "small; young",
+      "greek": "μικρός",
+      "cefr": "A1",
+      "ipa": "[miˈkɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "small"
+    },
+    {
+      "id": "1517d1ad-ae15-492b-a6d5-af1eed72a30b",
+      "part-of-speech": "adjective",
+      "english": "good",
+      "greek": "καλός",
+      "cefr": "A1",
+      "ipa": "[kaˈlos]",
+      "register": [
+        "All"
+      ],
+      "image": "good"
+    },
+    {
+      "id": "3eb160d5-9c6e-43da-a2b0-de76a175226f",
+      "part-of-speech": "adjective",
+      "english": "bad",
+      "greek": "κακός",
+      "cefr": "A1",
+      "ipa": "[kaˈkos]",
+      "register": [
+        "All"
+      ],
+      "image": "bad"
+    },
+    {
+      "id": "f142380c-ea4f-4a41-9de2-d971a011b060",
+      "part-of-speech": "adjective",
+      "english": "nice; lovely",
+      "greek": "ωραίος",
+      "cefr": "A1",
+      "ipa": "[oˈɾeos]",
+      "register": [
+        "All"
+      ],
+      "image": "nice"
+    },
+    {
+      "id": "bfb35039-3d92-4ee2-b077-4f985ebc89a3",
+      "part-of-speech": "adjective",
+      "english": "beautiful",
+      "greek": "όμορφος",
+      "cefr": "A1",
+      "ipa": "[ˈomoɾfos]",
+      "register": [
+        "All"
+      ],
+      "image": "beautiful"
+    },
+    {
+      "id": "d4eceaee-0c74-41f9-bd4d-0ef71ae8dd9a",
+      "part-of-speech": "adjective",
+      "english": "new",
+      "greek": "καινούριος",
+      "cefr": "A1",
+      "ipa": "[ceˈnuɾʝos]",
+      "register": [
+        "All"
+      ],
+      "image": "new"
+    },
+    {
+      "id": "88f98ebd-8912-44d1-aa0f-5491b4aae1d3",
+      "part-of-speech": "adjective",
+      "english": "old (of things)",
+      "greek": "παλιός",
+      "cefr": "A1",
+      "ipa": "[paˈʎos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0dbf8c39-c445-4137-aac3-be32a5b899f6",
+      "part-of-speech": "adjective",
+      "english": "young",
+      "greek": "νέος",
+      "cefr": "A1",
+      "ipa": "[ˈneos]",
+      "register": [
+        "All"
+      ],
+      "image": "young"
+    },
+    {
+      "id": "86681754-8ecd-4c38-a31f-659aa78d261f",
+      "part-of-speech": "adjective",
+      "english": "tall",
+      "greek": "ψηλός",
+      "cefr": "A1",
+      "ipa": "[psiˈlos]",
+      "register": [
+        "All"
+      ],
+      "image": "high"
+    },
+    {
+      "id": "a86dd79f-5c5a-4850-b598-b30109ff5424",
+      "part-of-speech": "adjective",
+      "english": "short",
+      "greek": "κοντός",
+      "cefr": "A1",
+      "ipa": "[konˈdos]",
+      "register": [
+        "All"
+      ],
+      "image": "short"
+    },
+    {
+      "id": "25ada29b-56f6-4c7c-a506-aa7b5b7edbdf",
+      "part-of-speech": "adjective",
+      "english": "long",
+      "greek": "μακρύς",
+      "cefr": "A1",
+      "ipa": "[maˈkɾis]",
+      "register": [
+        "All"
+      ],
+      "image": "long"
+    },
+    {
+      "id": "1e397d41-bac7-4951-8bd8-f68762db07e7",
+      "part-of-speech": "adjective",
+      "english": "hot; warm",
+      "greek": "ζεστός",
+      "cefr": "A1",
+      "ipa": "[zeˈstos]",
+      "register": [
+        "All"
+      ],
+      "image": "hot"
+    },
+    {
+      "id": "0652aec9-9f54-4441-8bbc-f46157de48b9",
+      "part-of-speech": "adjective",
+      "english": "cold",
+      "greek": "κρύος",
+      "cefr": "A1",
+      "ipa": "[ˈkɾios]",
+      "register": [
+        "All"
+      ],
+      "image": "cold"
+    },
+    {
+      "id": "bccd40ea-2576-4005-b2ac-0bc7e2c16fb9",
+      "part-of-speech": "adjective",
+      "english": "fast",
+      "greek": "γρήγορος",
+      "cefr": "A1",
+      "ipa": "[ˈɣɾiɣoɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "quickly"
+    },
+    {
+      "id": "47fbc595-6b54-4b50-9780-f833c92a6cf6",
+      "part-of-speech": "adjective",
+      "english": "slow",
+      "greek": "αργός",
+      "cefr": "A1",
+      "ipa": "[aɾˈɣos]",
+      "register": [
+        "All"
+      ],
+      "image": "slow"
+    },
+    {
+      "id": "44ff25c0-d25b-4306-80ab-3659afd84362",
+      "part-of-speech": "adjective",
+      "english": "easy",
+      "greek": "εύκολος",
+      "cefr": "A1",
+      "ipa": "[ˈefkolos]",
+      "register": [
+        "All"
+      ],
+      "image": "easy"
+    },
+    {
+      "id": "3cbe5ff8-d079-48bf-8209-5a453d1ee489",
+      "part-of-speech": "adjective",
+      "english": "difficult",
+      "greek": "δύσκολος",
+      "cefr": "A1",
+      "ipa": "[ˈðiskolos]",
+      "register": [
+        "All"
+      ],
+      "image": "difficult"
+    },
+    {
+      "id": "87ec7d81-1c9a-4708-95b0-1caab4ed219c",
+      "part-of-speech": "adjective",
+      "english": "cheap",
+      "greek": "φτηνός",
+      "cefr": "A1",
+      "ipa": "[ftiˈnos]",
+      "register": [
+        "All"
+      ],
+      "image": "cheap"
+    },
+    {
+      "id": "3f4ebdcb-9d22-44ad-9fc4-9bb13fe3f5ba",
+      "part-of-speech": "adjective",
+      "english": "expensive",
+      "greek": "ακριβός",
+      "cefr": "A1",
+      "ipa": "[akɾiˈvos]",
+      "register": [
+        "All"
+      ],
+      "image": "expensive"
+    },
+    {
+      "id": "8ce94e92-6c5d-443e-acbb-7307ea8e790a",
+      "part-of-speech": "adjective",
+      "english": "happy",
+      "greek": "χαρούμενος",
+      "cefr": "A1",
+      "ipa": "[xaˈɾumenos]",
+      "register": [
+        "All"
+      ],
+      "image": "happy"
+    },
+    {
+      "id": "4ec5a758-0143-4176-ad47-f958617a987f",
+      "part-of-speech": "adjective",
+      "english": "sad",
+      "greek": "λυπημένος",
+      "cefr": "A1",
+      "ipa": "[lipiˈmenos]",
+      "register": [
+        "All"
+      ],
+      "image": "sad"
+    },
+    {
+      "id": "768d59f9-e9ec-44d9-baa9-84cf6ab1a68d",
+      "part-of-speech": "adjective",
+      "english": "tired",
+      "greek": "κουρασμένος",
+      "cefr": "A1",
+      "ipa": "[kuɾaˈzmenos]",
+      "register": [
+        "All"
+      ],
+      "image": "tired"
+    },
+    {
+      "id": "b2853571-c61b-4157-9e97-dccf4cd10f44",
+      "part-of-speech": "adjective",
+      "english": "sick",
+      "greek": "άρρωστος",
+      "cefr": "A1",
+      "ipa": "[ˈaɾostos]",
+      "register": [
+        "All"
+      ],
+      "image": "sick"
+    },
+    {
+      "id": "480ee217-5f4e-4c8c-99b6-2b73b2c6fd84",
+      "part-of-speech": "adjective",
+      "english": "delicious",
+      "greek": "νόστιμος",
+      "cefr": "A1",
+      "ipa": "[ˈnostimos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "348dc323-6c91-41a2-b79c-0983442b9c96",
+      "part-of-speech": "adjective",
+      "english": "sweet",
+      "greek": "γλυκός",
+      "cefr": "A1",
+      "ipa": "[ɣliˈkos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1313eefd-c170-4cd9-b4bb-6f26a87ca5b9",
+      "part-of-speech": "adjective",
+      "english": "open",
+      "greek": "ανοιχτός",
+      "cefr": "A1",
+      "ipa": "[aniˈxtos]",
+      "register": [
+        "All"
+      ],
+      "image": "open"
+    },
+    {
+      "id": "602e632d-8a62-4f01-946f-3a54257c3cae",
+      "part-of-speech": "adjective",
+      "english": "closed",
+      "greek": "κλειστός",
+      "cefr": "A1",
+      "ipa": "[kliˈstos]",
+      "register": [
+        "All"
+      ],
+      "image": "closed"
+    },
+    {
+      "id": "d30cd96a-e5ae-41cc-8dd7-db072cf7728e",
+      "part-of-speech": "adjective",
+      "english": "clean",
+      "greek": "καθαρός",
+      "cefr": "A1",
+      "ipa": "[kaθaˈɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "clean"
+    },
+    {
+      "id": "41c35815-58f2-49b9-add5-f762bc133c66",
+      "part-of-speech": "adjective",
+      "english": "dirty",
+      "greek": "βρόμικος",
+      "cefr": "A1",
+      "ipa": "[ˈvɾomikos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "82cc7c34-eab4-41d2-bbe7-ddb67f180bc7",
+      "part-of-speech": "adjective",
+      "english": "busy",
+      "greek": "απασχολημένος",
+      "cefr": "A1",
+      "ipa": "[apasxoliˈmenos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ef6608b8-75a8-4754-930e-813d2d1772ac",
+      "part-of-speech": "adjective",
+      "english": "free",
+      "greek": "ελεύθερος",
+      "cefr": "A1",
+      "ipa": "[eˈlefθeɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "free"
+    },
+    {
+      "id": "3718f099-0bbf-45a2-bc1c-0ad606a4b187",
+      "part-of-speech": "adjective",
+      "english": "ready",
+      "greek": "έτοιμος",
+      "cefr": "A1",
+      "ipa": "[ˈetimos]",
+      "register": [
+        "All"
+      ],
+      "image": "ready"
+    },
+    {
+      "id": "6c4ba57c-8faf-418b-a73d-ad5822b0d14e",
+      "part-of-speech": "adjective",
+      "english": "other",
+      "greek": "άλλος",
+      "cefr": "A1",
+      "ipa": "[ˈalos]",
+      "register": [
+        "All"
+      ],
+      "image": "other"
+    },
+    {
+      "id": "56eb9159-8e3a-478c-9245-c75ce3dc6b43",
+      "part-of-speech": "adjective",
+      "english": "right; correct",
+      "greek": "σωστός",
+      "cefr": "A1",
+      "ipa": "[soˈstos]",
+      "register": [
+        "All"
+      ],
+      "image": "correct"
+    },
+    {
+      "id": "654d901b-31d9-4d59-95d3-364c6a473f74",
+      "part-of-speech": "adjective",
+      "english": "red",
+      "greek": "κόκκινος",
+      "cefr": "A1",
+      "ipa": "[ˈkocinos]",
+      "register": [
+        "All"
+      ],
+      "image": "red"
+    },
+    {
+      "id": "852afae7-6f30-4ddd-8615-3adc66057e73",
+      "part-of-speech": "adjective",
+      "english": "blue",
+      "greek": "μπλε",
+      "cefr": "A1",
+      "ipa": "[ble]",
+      "register": [
+        "All"
+      ],
+      "image": "blue"
+    },
+    {
+      "id": "f77ea56d-66f5-4909-a213-77f67daa966f",
+      "part-of-speech": "adjective",
+      "english": "green",
+      "greek": "πράσινος",
+      "cefr": "A1",
+      "ipa": "[ˈpɾasinos]",
+      "register": [
+        "All"
+      ],
+      "image": "green"
+    },
+    {
+      "id": "dd03b234-7f56-4ae5-a7cc-9b960a922ebc",
+      "part-of-speech": "adjective",
+      "english": "yellow",
+      "greek": "κίτρινος",
+      "cefr": "A1",
+      "ipa": "[ˈcitɾinos]",
+      "register": [
+        "All"
+      ],
+      "image": "yellow"
+    },
+    {
+      "id": "9dc9d6fe-698c-4266-afe0-9b2972a9f493",
+      "part-of-speech": "adjective",
+      "english": "black",
+      "greek": "μαύρος",
+      "cefr": "A1",
+      "ipa": "[ˈmavɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "black"
+    },
+    {
+      "id": "7453e8da-6636-4e64-956d-cb07e93c4858",
+      "part-of-speech": "adjective",
+      "english": "white",
+      "greek": "άσπρος",
+      "cefr": "A1",
+      "ipa": "[ˈaspɾos]",
+      "register": [
+        "All"
+      ],
+      "image": "white"
+    },
+    {
+      "id": "a19fe735-dd94-42a1-adeb-0c84675705df",
+      "part-of-speech": "adjective",
+      "english": "brown",
+      "greek": "καφέ",
+      "cefr": "A1",
+      "ipa": "[kaˈfe]",
+      "register": [
+        "All"
+      ],
+      "image": "brown"
+    },
+    {
+      "id": "98ab2211-f0a5-4311-9d89-4245dccdd07c",
+      "part-of-speech": "adjective",
+      "english": "gray",
+      "greek": "γκρι",
+      "cefr": "A1",
+      "ipa": "[ɡɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "gray"
+    },
+    {
+      "id": "2aabf826-de1c-4c4e-9768-98d450e75dae",
+      "part-of-speech": "adjective",
+      "english": "orange",
+      "greek": "πορτοκαλί",
+      "cefr": "A1",
+      "ipa": "[poɾtokaˈli]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dbac3630-e9f2-4c75-9278-d8e5920971cc",
+      "part-of-speech": "adverb",
+      "english": "now",
+      "greek": "τώρα",
+      "cefr": "A1",
+      "ipa": "[ˈtoɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "now"
+    },
+    {
+      "id": "417fe691-4e30-4461-8980-80ab948dece0",
+      "part-of-speech": "adverb",
+      "english": "today",
+      "greek": "σήμερα",
+      "cefr": "A1",
+      "ipa": "[ˈsimeɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "today"
+    },
+    {
+      "id": "ab724b4a-60f0-46f3-8a7a-9d64c2d1d583",
+      "part-of-speech": "adverb",
+      "english": "tomorrow",
+      "greek": "αύριο",
+      "cefr": "A1",
+      "ipa": "[ˈavɾio]",
+      "register": [
+        "All"
+      ],
+      "image": "tomorrow"
+    },
+    {
+      "id": "9baf71ae-6ab5-4b8a-841c-4aa9bf7c8078",
+      "part-of-speech": "adverb",
+      "english": "yesterday",
+      "greek": "χθες",
+      "cefr": "A1",
+      "ipa": "[xθes]",
+      "notes": "also spelled χτες",
+      "register": [
+        "All"
+      ],
+      "image": "yesterday"
+    },
+    {
+      "id": "0446b8bd-6e82-4901-bd4d-55828f6f527e",
+      "part-of-speech": "adverb",
+      "english": "here",
+      "greek": "εδώ",
+      "cefr": "A1",
+      "ipa": "[eˈðo]",
+      "register": [
+        "All"
+      ],
+      "image": "here"
+    },
+    {
+      "id": "1a643a7d-5975-459c-adbc-35976ca5cf10",
+      "part-of-speech": "adverb",
+      "english": "there",
+      "greek": "εκεί",
+      "cefr": "A1",
+      "ipa": "[eˈci]",
+      "register": [
+        "All"
+      ],
+      "image": "there"
+    },
+    {
+      "id": "6fd5a1d1-680c-4595-a536-4c729e81f676",
+      "part-of-speech": "adverb",
+      "english": "not",
+      "greek": "δεν",
+      "cefr": "A1",
+      "ipa": "[ðen]",
+      "grammar": "before verbs: δεν ξέρω (I don't know)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fd7e12ae-c220-4a53-9d9d-e69bc728f0e7",
+      "part-of-speech": "adverb",
+      "english": "also",
+      "greek": "επίσης",
+      "cefr": "A1",
+      "ipa": "[eˈpisis]",
+      "register": [
+        "All"
+      ],
+      "image": "also"
+    },
+    {
+      "id": "bd9ddf10-25bb-45e7-b130-397a3c18bde4",
+      "part-of-speech": "adverb",
+      "english": "very; a lot",
+      "greek": "πολύ",
+      "cefr": "A1",
+      "ipa": "[poˈli]",
+      "register": [
+        "All"
+      ],
+      "image": "very"
+    },
+    {
+      "id": "55b1f6fc-9ad4-4c21-8a12-6472dc5ff325",
+      "part-of-speech": "adverb",
+      "english": "a little",
+      "greek": "λίγο",
+      "cefr": "A1",
+      "ipa": "[ˈliɣo]",
+      "register": [
+        "All"
+      ],
+      "image": "a-little"
+    },
+    {
+      "id": "69cb7dc8-ed73-44ad-b236-b31b62f85b54",
+      "part-of-speech": "adverb",
+      "english": "more (comparative)",
+      "greek": "πιο",
+      "cefr": "A1",
+      "ipa": "[pço]",
+      "notes": "πιο μεγάλος: bigger",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "02add655-e20a-4f9a-a461-f84b1554415e",
+      "part-of-speech": "adverb",
+      "english": "always",
+      "greek": "πάντα",
+      "cefr": "A1",
+      "ipa": "[ˈpanda]",
+      "register": [
+        "All"
+      ],
+      "image": "always"
+    },
+    {
+      "id": "352f826e-6fe4-4e5f-9f47-d6a07628c9cf",
+      "part-of-speech": "adverb",
+      "english": "never; ever",
+      "greek": "ποτέ",
+      "cefr": "A1",
+      "ipa": "[poˈte]",
+      "register": [
+        "All"
+      ],
+      "image": "never"
+    },
+    {
+      "id": "317e56ac-1944-4fca-92db-0bb2aef730fd",
+      "part-of-speech": "adverb",
+      "english": "sometimes",
+      "greek": "μερικές φορές",
+      "cefr": "A1",
+      "ipa": "[meɾiˈces foˈɾes]",
+      "register": [
+        "All"
+      ],
+      "image": "sometimes"
+    },
+    {
+      "id": "b5b1e017-d684-4ac6-8ddc-0c3f185c91d8",
+      "part-of-speech": "adverb",
+      "english": "often",
+      "greek": "συχνά",
+      "cefr": "A1",
+      "ipa": "[siˈxna]",
+      "register": [
+        "All"
+      ],
+      "image": "often"
+    },
+    {
+      "id": "d044199a-cff8-4366-b973-aa0f1813ac16",
+      "part-of-speech": "adverb",
+      "english": "already",
+      "greek": "ήδη",
+      "cefr": "A1",
+      "ipa": "[ˈiði]",
+      "register": [
+        "All"
+      ],
+      "image": "already"
+    },
+    {
+      "id": "ddcc93de-0f5e-4d03-a206-9c43c6bffa60",
+      "part-of-speech": "adverb",
+      "english": "still; yet",
+      "greek": "ακόμα",
+      "cefr": "A1",
+      "ipa": "[aˈkoma]",
+      "register": [
+        "All"
+      ],
+      "image": "still-going"
+    },
+    {
+      "id": "c3b6ef7c-5cf2-4a58-b482-5f1abc8e2ac8",
+      "part-of-speech": "adverb",
+      "english": "again",
+      "greek": "ξανά",
+      "cefr": "A1",
+      "ipa": "[ksaˈna]",
+      "register": [
+        "All"
+      ],
+      "image": "again"
+    },
+    {
+      "id": "963b7dad-73dc-434a-8b67-28c89bffeb02",
+      "part-of-speech": "adverb",
+      "english": "together",
+      "greek": "μαζί",
+      "cefr": "A1",
+      "ipa": "[maˈzi]",
+      "register": [
+        "All"
+      ],
+      "image": "together"
+    },
+    {
+      "id": "475c3ada-1d0c-4903-adf0-54f4432efbe4",
+      "part-of-speech": "adverb",
+      "english": "maybe",
+      "greek": "ίσως",
+      "cefr": "A1",
+      "ipa": "[ˈisos]",
+      "register": [
+        "All"
+      ],
+      "image": "maybe"
+    },
+    {
+      "id": "c43e6482-a0aa-48bb-aa12-0ba2433a25de",
+      "part-of-speech": "adverb",
+      "english": "later",
+      "greek": "αργότερα",
+      "cefr": "A1",
+      "ipa": "[aɾˈɣoteɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "later"
+    },
+    {
+      "id": "5bbb936e-0e1b-4445-83cd-037f4372faa0",
+      "part-of-speech": "adverb",
+      "english": "first",
+      "greek": "πρώτα",
+      "cefr": "A1",
+      "ipa": "[ˈpɾota]",
+      "register": [
+        "All"
+      ],
+      "image": "first"
+    },
+    {
+      "id": "c9f98026-0307-4420-a2b2-ef5981fb76cc",
+      "part-of-speech": "adverb",
+      "english": "then; afterward",
+      "greek": "μετά",
+      "cefr": "A1",
+      "ipa": "[meˈta]",
+      "register": [
+        "All"
+      ],
+      "image": "next-step"
+    },
+    {
+      "id": "33ae243e-907f-463e-b87b-2f10ec30c438",
+      "part-of-speech": "adverb",
+      "english": "early",
+      "greek": "νωρίς",
+      "cefr": "A1",
+      "ipa": "[noˈɾis]",
+      "register": [
+        "All"
+      ],
+      "image": "early"
+    },
+    {
+      "id": "72ea1f58-8158-4932-9a93-0b735664550b",
+      "part-of-speech": "adverb",
+      "english": "late; slowly",
+      "greek": "αργά",
+      "cefr": "A1",
+      "ipa": "[aɾˈɣa]",
+      "register": [
+        "All"
+      ],
+      "image": "late"
+    },
+    {
+      "id": "1ddba066-6ce4-4454-820e-d89559e3df07",
+      "part-of-speech": "adverb",
+      "english": "well",
+      "greek": "καλά",
+      "cefr": "A1",
+      "ipa": "[kaˈla]",
+      "register": [
+        "All"
+      ],
+      "image": "good"
+    },
+    {
+      "id": "0b70fbdd-1160-4798-a2a4-af1d875ae62f",
+      "part-of-speech": "adverb",
+      "english": "only",
+      "greek": "μόνο",
+      "cefr": "A1",
+      "ipa": "[ˈmono]",
+      "register": [
+        "All"
+      ],
+      "image": "only"
+    },
+    {
+      "id": "3e0d10ba-303e-4eb6-bc58-15e0782494d8",
+      "part-of-speech": "adverb",
+      "english": "far",
+      "greek": "μακριά",
+      "cefr": "A1",
+      "ipa": "[maˈkɾʝa]",
+      "register": [
+        "All"
+      ],
+      "image": "far"
+    },
+    {
+      "id": "d83816ab-cdaa-46df-b5ad-0d702af64712",
+      "part-of-speech": "adverb",
+      "english": "near",
+      "greek": "κοντά",
+      "cefr": "A1",
+      "ipa": "[konˈda]",
+      "register": [
+        "All"
+      ],
+      "image": "near"
+    },
+    {
+      "id": "1002c958-b65b-4024-9e64-ea61b7fddc44",
+      "part-of-speech": "adverb",
+      "english": "left",
+      "greek": "αριστερά",
+      "cefr": "A1",
+      "ipa": "[aɾisteˈɾa]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6370a1be-3ae0-4beb-adc2-024c7b334374",
+      "part-of-speech": "adverb",
+      "english": "right",
+      "greek": "δεξιά",
+      "cefr": "A1",
+      "ipa": "[ðeˈksça]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fdf51374-bf19-4a7e-b44f-a10b584ef296",
+      "part-of-speech": "adverb",
+      "english": "where",
+      "greek": "πού",
+      "cefr": "A1",
+      "ipa": "[pu]",
+      "register": [
+        "All"
+      ],
+      "image": "where"
+    },
+    {
+      "id": "11dbe460-5088-49b0-b631-4b55dd55feb9",
+      "part-of-speech": "adverb",
+      "english": "when",
+      "greek": "πότε",
+      "cefr": "A1",
+      "ipa": "[ˈpote]",
+      "register": [
+        "All"
+      ],
+      "image": "when"
+    },
+    {
+      "id": "3c75d28b-4b1e-48ed-b819-126240fa3698",
+      "part-of-speech": "adverb",
+      "english": "how",
+      "greek": "πώς",
+      "cefr": "A1",
+      "ipa": "[pos]",
+      "register": [
+        "All"
+      ],
+      "image": "how"
+    },
+    {
+      "id": "566d1e43-57e0-488a-8fa8-c6c94de07301",
+      "part-of-speech": "adverb",
+      "english": "why; because",
+      "greek": "γιατί",
+      "cefr": "A1",
+      "ipa": "[ʝaˈti]",
+      "register": [
+        "All"
+      ],
+      "image": "why"
+    },
+    {
+      "id": "148cdeba-302a-43c4-9d6d-f841760bfcba",
+      "part-of-speech": "adverb",
+      "english": "how much",
+      "greek": "πόσο",
+      "cefr": "A1",
+      "ipa": "[ˈposo]",
+      "register": [
+        "All"
+      ],
+      "image": "how-much"
+    },
+    {
+      "id": "8b7dc64a-0dec-4d6e-8036-bb5dc26e5cc2",
+      "part-of-speech": "adjective",
+      "english": "alone",
+      "greek": "μόνος",
+      "cefr": "A1",
+      "ipa": "[ˈmonos]",
+      "register": [
+        "All"
+      ],
+      "image": "alone"
+    },
+    {
+      "id": "0690dd3c-5415-4ce5-9e08-409370aa4587",
+      "part-of-speech": "pronoun",
+      "english": "I",
+      "greek": "εγώ",
+      "cefr": "A1",
+      "ipa": "[eˈɣo]",
+      "register": [
+        "All"
+      ],
+      "image": "i"
+    },
+    {
+      "id": "d9b2e916-85b3-4d79-bafa-8e922a7398df",
+      "part-of-speech": "pronoun",
+      "english": "you (singular)",
+      "greek": "εσύ",
+      "cefr": "A1",
+      "ipa": "[eˈsi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "195a7c34-0c6d-4842-a1d3-4cda4d152fa7",
+      "part-of-speech": "pronoun",
+      "english": "he; this",
+      "greek": "αυτός",
+      "cefr": "A1",
+      "ipa": "[aˈftos]",
+      "register": [
+        "All"
+      ],
+      "image": "he-she"
+    },
+    {
+      "id": "e966cd40-49de-4a3a-b2c7-6e182172a53d",
+      "part-of-speech": "pronoun",
+      "english": "she; this",
+      "greek": "αυτή",
+      "cefr": "A1",
+      "ipa": "[aˈfti]",
+      "register": [
+        "All"
+      ],
+      "image": "he-she"
+    },
+    {
+      "id": "7a287e4e-4738-4906-bce9-214af01b7cfe",
+      "part-of-speech": "pronoun",
+      "english": "it; this",
+      "greek": "αυτό",
+      "cefr": "A1",
+      "ipa": "[aˈfto]",
+      "register": [
+        "All"
+      ],
+      "image": "it"
+    },
+    {
+      "id": "5a3f2d98-bbfb-45f7-81e6-6040c5e00d64",
+      "part-of-speech": "pronoun",
+      "english": "we",
+      "greek": "εμείς",
+      "cefr": "A1",
+      "ipa": "[eˈmis]",
+      "register": [
+        "All"
+      ],
+      "image": "we"
+    },
+    {
+      "id": "0d5ad60f-1333-4edd-a31c-ec3933943ddc",
+      "part-of-speech": "pronoun",
+      "english": "you (plural; formal)",
+      "greek": "εσείς",
+      "cefr": "A1",
+      "ipa": "[eˈsis]",
+      "register": [
+        "All"
+      ],
+      "image": "you-all"
+    },
+    {
+      "id": "2d8a0d7f-78ec-481a-9580-96aeaa5a624c",
+      "part-of-speech": "pronoun",
+      "english": "they",
+      "greek": "αυτοί",
+      "cefr": "A1",
+      "ipa": "[aˈfti]",
+      "register": [
+        "All"
+      ],
+      "image": "they"
+    },
+    {
+      "id": "ebcf8197-2e58-4e26-a423-fd79ea362e38",
+      "part-of-speech": "pronoun",
+      "english": "my; me",
+      "greek": "μου",
+      "cefr": "A1",
+      "ipa": "[mu]",
+      "grammar": "after the noun: ο φίλος μου (my friend)",
+      "register": [
+        "All"
+      ],
+      "image": "my"
+    },
+    {
+      "id": "ae74397e-8a16-4e80-bf49-7c386babd895",
+      "part-of-speech": "pronoun",
+      "english": "your (singular); you",
+      "greek": "σου",
+      "cefr": "A1",
+      "ipa": "[su]",
+      "grammar": "after the noun: το σπίτι σου (your house)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c61b8c9f-7484-4610-8646-70a9a3a60a01",
+      "part-of-speech": "pronoun",
+      "english": "his; him",
+      "greek": "του",
+      "cefr": "A1",
+      "ipa": "[tu]",
+      "grammar": "after the noun",
+      "register": [
+        "All"
+      ],
+      "image": "his-her"
+    },
+    {
+      "id": "23c202f9-acf0-49a1-bfa9-d967e1e40429",
+      "part-of-speech": "pronoun",
+      "english": "her",
+      "greek": "της",
+      "cefr": "A1",
+      "ipa": "[tis]",
+      "grammar": "after the noun",
+      "register": [
+        "All"
+      ],
+      "image": "his-her"
+    },
+    {
+      "id": "1c697008-1ffd-41e1-a3d3-3aec40706907",
+      "part-of-speech": "pronoun",
+      "english": "our; us",
+      "greek": "μας",
+      "cefr": "A1",
+      "ipa": "[mas]",
+      "grammar": "after the noun",
+      "register": [
+        "All"
+      ],
+      "image": "our"
+    },
+    {
+      "id": "a4a7ccf9-3e04-45dd-aa44-6238806420bb",
+      "part-of-speech": "pronoun",
+      "english": "your (plural; formal); you",
+      "greek": "σας",
+      "cefr": "A1",
+      "ipa": "[sas]",
+      "grammar": "after the noun",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8834e2e4-c513-4ad6-979f-d30daa6536e2",
+      "part-of-speech": "pronoun",
+      "english": "their; them",
+      "greek": "τους",
+      "cefr": "A1",
+      "ipa": "[tus]",
+      "grammar": "after the noun",
+      "register": [
+        "All"
+      ],
+      "image": "their"
+    },
+    {
+      "id": "de2c052e-f034-4bbc-94b9-23226ab11929",
+      "part-of-speech": "pronoun",
+      "english": "what",
+      "greek": "τι",
+      "cefr": "A1",
+      "ipa": "[ti]",
+      "register": [
+        "All"
+      ],
+      "image": "what"
+    },
+    {
+      "id": "9886f914-14fa-455d-aa44-7448fc23212e",
+      "part-of-speech": "pronoun",
+      "english": "who; which",
+      "greek": "ποιος",
+      "cefr": "A1",
+      "ipa": "[pços]",
+      "register": [
+        "All"
+      ],
+      "image": "who"
+    },
+    {
+      "id": "eb722225-f298-4f29-b2eb-5b5aac0f2c87",
+      "part-of-speech": "pronoun",
+      "english": "that (one)",
+      "greek": "εκείνος",
+      "cefr": "A1",
+      "ipa": "[eˈcinos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a0953e24-e18d-4626-9cbd-c7fb25f8009a",
+      "part-of-speech": "pronoun",
+      "english": "every; each",
+      "greek": "κάθε",
+      "cefr": "A1",
+      "ipa": "[ˈkaθe]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "95645a71-3d8d-443b-827a-8b0394ec02c6",
+      "part-of-speech": "pronoun",
+      "english": "all; whole",
+      "greek": "όλος",
+      "cefr": "A1",
+      "ipa": "[ˈolos]",
+      "register": [
+        "All"
+      ],
+      "image": "all"
+    },
+    {
+      "id": "b491ff0f-efc9-45cf-85ab-283eeeea86b2",
+      "part-of-speech": "preposition",
+      "english": "in; at; to",
+      "greek": "σε",
+      "cefr": "A1",
+      "ipa": "[se]",
+      "grammar": "merges with the article: στο, στη, στον",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "938d08eb-f8d5-48d2-b4b6-8057611f30ab",
+      "part-of-speech": "preposition",
+      "english": "from; by",
+      "greek": "από",
+      "cefr": "A1",
+      "ipa": "[aˈpo]",
+      "register": [
+        "All"
+      ],
+      "image": "from-there"
+    },
+    {
+      "id": "f51407a3-2062-4b6a-820b-f6b2d610423b",
+      "part-of-speech": "preposition",
+      "english": "with",
+      "greek": "με",
+      "cefr": "A1",
+      "ipa": "[me]",
+      "register": [
+        "All"
+      ],
+      "image": "with"
+    },
+    {
+      "id": "8806746c-4079-474e-baea-d8aa23dbf925",
+      "part-of-speech": "preposition",
+      "english": "for; about",
+      "greek": "για",
+      "cefr": "A1",
+      "ipa": "[ʝa]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b6e9f5eb-530c-49a2-84ad-be513cce429b",
+      "part-of-speech": "preposition",
+      "english": "without",
+      "greek": "χωρίς",
+      "cefr": "A1",
+      "ipa": "[xoˈɾis]",
+      "register": [
+        "All"
+      ],
+      "image": "without"
+    },
+    {
+      "id": "6977c932-651d-4f2c-a3df-7201e5d8c9d5",
+      "part-of-speech": "preposition",
+      "english": "until; up to",
+      "greek": "μέχρι",
+      "cefr": "A1",
+      "ipa": "[ˈmexɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "until"
+    },
+    {
+      "id": "4df5713a-9823-4d4b-b6e3-e90410e8ace5",
+      "part-of-speech": "conjunction",
+      "english": "and",
+      "greek": "και",
+      "cefr": "A1",
+      "ipa": "[ce]",
+      "register": [
+        "All"
+      ],
+      "image": "and"
+    },
+    {
+      "id": "6dce79e9-9997-4db8-b876-7ef0eb401362",
+      "part-of-speech": "conjunction",
+      "english": "or",
+      "greek": "ή",
+      "cefr": "A1",
+      "ipa": "[i]",
+      "register": [
+        "All"
+      ],
+      "image": "or"
+    },
+    {
+      "id": "831eecd4-92cb-4a0d-b718-dc98634c3571",
+      "part-of-speech": "conjunction",
+      "english": "but",
+      "greek": "αλλά",
+      "cefr": "A1",
+      "ipa": "[aˈla]",
+      "register": [
+        "All"
+      ],
+      "image": "but"
+    },
+    {
+      "id": "cfe469cb-af27-4764-bae1-4969529dc95e",
+      "part-of-speech": "conjunction",
+      "english": "that",
+      "greek": "ότι",
+      "cefr": "A1",
+      "ipa": "[ˈoti]",
+      "register": [
+        "All"
+      ],
+      "image": "that-conj"
+    },
+    {
+      "id": "bbd07be7-3247-45cb-bcca-01b937073809",
+      "part-of-speech": "conjunction",
+      "english": "if",
+      "greek": "αν",
+      "cefr": "A1",
+      "ipa": "[an]",
+      "register": [
+        "All"
+      ],
+      "image": "if"
+    },
+    {
+      "id": "b9a8eb38-241d-4f48-9780-2054795fe696",
+      "part-of-speech": "conjunction",
+      "english": "who; that; which",
+      "greek": "που",
+      "cefr": "A1",
+      "ipa": "[pu]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "043b9d1a-f96f-4a21-aea9-8ca68a38887b",
+      "part-of-speech": "conjunction",
+      "english": "when",
+      "greek": "όταν",
+      "cefr": "A1",
+      "ipa": "[ˈotan]",
+      "register": [
+        "All"
+      ],
+      "image": "when-conj"
+    },
+    {
+      "id": "772d0318-59bc-4591-ba2b-bc19cc7f50f0",
+      "part-of-speech": "conjunction",
+      "english": "to (before verbs)",
+      "greek": "να",
+      "cefr": "A1",
+      "ipa": "[na]",
+      "grammar": "θέλω να φάω: I want to eat",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3a9ec9fc-873c-47db-a765-df944630ed4b",
+      "part-of-speech": "interjection",
+      "english": "yes",
+      "greek": "ναι",
+      "cefr": "A1",
+      "ipa": "[ne]",
+      "register": [
+        "All"
+      ],
+      "image": "yes"
+    },
+    {
+      "id": "8c718a5f-ea0e-44c4-b844-2f4c9954dc74",
+      "part-of-speech": "interjection",
+      "english": "no; not",
+      "greek": "όχι",
+      "cefr": "A1",
+      "ipa": "[ˈoçi]",
+      "register": [
+        "All"
+      ],
+      "image": "no"
+    },
+    {
+      "id": "6cd465e1-efa3-414e-b45f-56c63f30f86d",
+      "part-of-speech": "interjection",
+      "english": "hi; bye",
+      "greek": "γεια",
+      "cefr": "A1",
+      "ipa": "[ʝa]",
+      "notes": "γεια σου (to one person you know), γεια σας (to several people or politely)",
+      "register": [
+        "All"
+      ],
+      "image": "hello"
+    },
+    {
+      "id": "64490bbe-fa75-4592-a771-ed55d0ad677a",
+      "part-of-speech": "interjection",
+      "english": "good morning",
+      "greek": "καλημέρα",
+      "cefr": "A1",
+      "ipa": "[kaliˈmeɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "good-morning"
+    },
+    {
+      "id": "15e4cfd4-d9ee-4910-af22-1954f43ad2b8",
+      "part-of-speech": "interjection",
+      "english": "good evening",
+      "greek": "καλησπέρα",
+      "cefr": "A1",
+      "ipa": "[kaliˈspeɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "good-evening"
+    },
+    {
+      "id": "0e56d318-65ea-4942-b7b0-6cc06c5c3fb0",
+      "part-of-speech": "interjection",
+      "english": "good night",
+      "greek": "καληνύχτα",
+      "cefr": "A1",
+      "ipa": "[kaliˈnixta]",
+      "register": [
+        "All"
+      ],
+      "image": "good-night"
+    },
+    {
+      "id": "ac82c764-bf62-4b48-adca-337b617e7b88",
+      "part-of-speech": "interjection",
+      "english": "goodbye",
+      "greek": "αντίο",
+      "cefr": "A1",
+      "ipa": "[anˈdio]",
+      "register": [
+        "All"
+      ],
+      "image": "goodbye"
+    },
+    {
+      "id": "2715b30f-c6be-4631-813e-cc8cdd82e39a",
+      "part-of-speech": "interjection",
+      "english": "thank you",
+      "greek": "ευχαριστώ",
+      "cefr": "A1",
+      "ipa": "[efxaɾiˈsto]",
+      "register": [
+        "All"
+      ],
+      "image": "thanks"
+    },
+    {
+      "id": "d6ae06a2-88c8-483e-859e-36c4d328c55a",
+      "part-of-speech": "interjection",
+      "english": "please; you're welcome",
+      "greek": "παρακαλώ",
+      "cefr": "A1",
+      "ipa": "[paɾakaˈlo]",
+      "register": [
+        "All"
+      ],
+      "image": "please"
+    },
+    {
+      "id": "1effc7c2-958f-42d6-a441-2901c208d668",
+      "part-of-speech": "interjection",
+      "english": "sorry; excuse me",
+      "greek": "συγγνώμη",
+      "cefr": "A1",
+      "ipa": "[siˈɣnomi]",
+      "register": [
+        "All"
+      ],
+      "image": "sorry"
+    },
+    {
+      "id": "0a41d060-edec-44b4-9934-0c55708e06e6",
+      "part-of-speech": "interjection",
+      "english": "okay",
+      "greek": "εντάξει",
+      "cefr": "A1",
+      "ipa": "[enˈdaksi]",
+      "register": [
+        "All"
+      ],
+      "image": "ok"
+    },
+    {
+      "id": "4a4caf5d-c3b7-4c38-a715-7a3ebaa60d53",
+      "part-of-speech": "interjection",
+      "english": "how are you?",
+      "greek": "τι κάνεις;",
+      "cefr": "A1",
+      "ipa": "[ti ˈkanis]",
+      "notes": "τι κάνετε; (polite or to several people)",
+      "register": [
+        "All"
+      ],
+      "image": "how-are-you"
+    },
+    {
+      "id": "15ded16e-0122-4fb6-8977-a096333b6dd7",
+      "part-of-speech": "interjection",
+      "english": "nice to meet you",
+      "greek": "χάρηκα",
+      "cefr": "A1",
+      "ipa": "[ˈxaɾika]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "22db7b69-579a-4199-a852-8a78c24e4f28",
+      "part-of-speech": "interjection",
+      "english": "welcome",
+      "greek": "καλώς ήρθες",
+      "cefr": "A1",
+      "ipa": "[kaˈlos ˈiɾθes]",
+      "notes": "καλώς ήρθατε (polite or to several people)",
+      "register": [
+        "All"
+      ],
+      "image": "welcome"
+    },
+    {
+      "id": "4f31f874-6388-40bf-973b-0e2dff42e862",
+      "part-of-speech": "noun",
+      "english": "uncle",
+      "greek": "θείος",
+      "gender": "masculine",
+      "plural": "θείοι",
+      "cefr": "A2",
+      "ipa": "[ˈθios]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "041d7672-9d31-4cfd-842a-35b15ab6db73",
+      "part-of-speech": "noun",
+      "english": "aunt",
+      "greek": "θεία",
+      "gender": "feminine",
+      "plural": "θείες",
+      "cefr": "A2",
+      "ipa": "[ˈθia]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "68b95a1f-c2f2-445d-95b9-73f38d648e53",
+      "part-of-speech": "noun",
+      "english": "spouse",
+      "greek": "σύζυγος",
+      "gender": "masculine",
+      "plural": "σύζυγοι",
+      "cefr": "A2",
+      "ipa": "[ˈsiziɣos]",
+      "grammar": "ο σύζυγος: husband; η σύζυγος: wife",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "acab8c62-e3fa-45c1-9a0d-d4711902ec97",
+      "part-of-speech": "noun",
+      "english": "neighbor",
+      "greek": "γείτονας",
+      "gender": "masculine",
+      "plural": "γείτονες",
+      "cefr": "A2",
+      "ipa": "[ˈʝitonas]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fd52ffc0-8b2d-4764-9c38-90452623aab6",
+      "part-of-speech": "noun",
+      "english": "colleague",
+      "greek": "συνάδελφος",
+      "gender": "masculine",
+      "plural": "συνάδελφοι",
+      "cefr": "A2",
+      "ipa": "[siˈnaðelfos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "394025f3-09b5-4972-821f-63f13d3aa32f",
+      "part-of-speech": "noun",
+      "english": "age",
+      "greek": "ηλικία",
+      "gender": "feminine",
+      "plural": "ηλικίες",
+      "cefr": "A2",
+      "ipa": "[iliˈcia]",
+      "register": [
+        "All"
+      ],
+      "image": "age"
+    },
+    {
+      "id": "94890022-bf38-4401-9407-be702bb7c1ba",
+      "part-of-speech": "noun",
+      "english": "spring",
+      "greek": "άνοιξη",
+      "gender": "feminine",
+      "plural": "ανοίξεις",
+      "cefr": "A2",
+      "ipa": "[ˈaniksi]",
+      "register": [
+        "All"
+      ],
+      "image": "spring"
+    },
+    {
+      "id": "2b8a8796-a67b-4bcf-abfd-2b09b36b6a4c",
+      "part-of-speech": "noun",
+      "english": "summer",
+      "greek": "καλοκαίρι",
+      "gender": "neuter",
+      "plural": "καλοκαίρια",
+      "cefr": "A2",
+      "ipa": "[kaloˈceɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "summer"
+    },
+    {
+      "id": "1bdc2ab0-856f-42ea-bc56-722be1c497b5",
+      "part-of-speech": "noun",
+      "english": "fall (season)",
+      "greek": "φθινόπωρο",
+      "gender": "neuter",
+      "plural": "φθινόπωρα",
+      "cefr": "A2",
+      "ipa": "[fθiˈnopoɾo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b164e94a-9126-4ac9-9928-32df94762e15",
+      "part-of-speech": "noun",
+      "english": "winter",
+      "greek": "χειμώνας",
+      "gender": "masculine",
+      "plural": "χειμώνες",
+      "cefr": "A2",
+      "ipa": "[çiˈmonas]",
+      "register": [
+        "All"
+      ],
+      "image": "winter"
+    },
+    {
+      "id": "da79fdd5-2d8a-47cf-9828-6ce6aba74523",
+      "part-of-speech": "noun",
+      "english": "present; gift",
+      "greek": "δώρο",
+      "gender": "neuter",
+      "plural": "δώρα",
+      "cefr": "A2",
+      "ipa": "[ˈðoɾo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f5a4b447-fed7-4213-82cc-a0056451580a",
+      "part-of-speech": "noun",
+      "english": "refrigerator",
+      "greek": "ψυγείο",
+      "gender": "neuter",
+      "plural": "ψυγεία",
+      "cefr": "A2",
+      "ipa": "[psiˈʝio]",
+      "register": [
+        "All"
+      ],
+      "image": "refrigerator"
+    },
+    {
+      "id": "78b7ebb6-cb2b-4d6a-9e48-090c1b4f682c",
+      "part-of-speech": "noun",
+      "english": "salt",
+      "greek": "αλάτι",
+      "gender": "neuter",
+      "cefr": "A2",
+      "ipa": "[aˈlati]",
+      "register": [
+        "All"
+      ],
+      "image": "salt"
+    },
+    {
+      "id": "c4af2805-316b-49dc-9265-8e77fd0d7510",
+      "part-of-speech": "noun",
+      "english": "oil",
+      "greek": "λάδι",
+      "gender": "neuter",
+      "plural": "λάδια",
+      "cefr": "A2",
+      "ipa": "[ˈlaði]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0833a23c-88e6-43b7-983c-7c0a0e54f22a",
+      "part-of-speech": "noun",
+      "english": "olive",
+      "greek": "ελιά",
+      "gender": "feminine",
+      "plural": "ελιές",
+      "cefr": "A2",
+      "ipa": "[eˈʎa]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "173b9b41-5ea1-4cef-a489-7f5f638e3f09",
+      "part-of-speech": "noun",
+      "english": "tomato",
+      "greek": "ντομάτα",
+      "gender": "feminine",
+      "plural": "ντομάτες",
+      "cefr": "A2",
+      "ipa": "[doˈmata]",
+      "register": [
+        "All"
+      ],
+      "image": "tomato"
+    },
+    {
+      "id": "6abf766c-9b04-4215-99d9-d5e393a5032a",
+      "part-of-speech": "noun",
+      "english": "salad",
+      "greek": "σαλάτα",
+      "gender": "feminine",
+      "plural": "σαλάτες",
+      "cefr": "A2",
+      "ipa": "[saˈlata]",
+      "register": [
+        "All"
+      ],
+      "image": "salad"
+    },
+    {
+      "id": "357aa088-2fda-4662-9e6c-c562172df460",
+      "part-of-speech": "noun",
+      "english": "plate; dish",
+      "greek": "πιάτο",
+      "gender": "neuter",
+      "plural": "πιάτα",
+      "cefr": "A2",
+      "ipa": "[ˈpçato]",
+      "register": [
+        "All"
+      ],
+      "image": "plate"
+    },
+    {
+      "id": "76035d38-2e46-4423-a11e-3267417a45ff",
+      "part-of-speech": "noun",
+      "english": "knife",
+      "greek": "μαχαίρι",
+      "gender": "neuter",
+      "plural": "μαχαίρια",
+      "cefr": "A2",
+      "ipa": "[maˈçeɾi]",
+      "register": [
+        "All"
+      ],
+      "image": "knife"
+    },
+    {
+      "id": "af033280-9190-4e00-acbe-6bce04e797bb",
+      "part-of-speech": "noun",
+      "english": "fork",
+      "greek": "πιρούνι",
+      "gender": "neuter",
+      "plural": "πιρούνια",
+      "cefr": "A2",
+      "ipa": "[piˈɾuni]",
+      "register": [
+        "All"
+      ],
+      "image": "fork"
+    },
+    {
+      "id": "4180de66-9936-4de5-9251-b48cf82bd8f4",
+      "part-of-speech": "noun",
+      "english": "spoon",
+      "greek": "κουτάλι",
+      "gender": "neuter",
+      "plural": "κουτάλια",
+      "cefr": "A2",
+      "ipa": "[kuˈtali]",
+      "register": [
+        "All"
+      ],
+      "image": "spoon"
+    },
+    {
+      "id": "2f29ceaf-3b1e-4af6-9bd0-04ab189fa4aa",
+      "part-of-speech": "noun",
+      "english": "bill; account",
+      "greek": "λογαριασμός",
+      "gender": "masculine",
+      "plural": "λογαριασμοί",
+      "cefr": "A2",
+      "ipa": "[loɣaɾʝaˈzmos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "03b90f02-9b73-4005-a2b3-050f1fa9c606",
+      "part-of-speech": "noun",
+      "english": "market; purchase",
+      "greek": "αγορά",
+      "gender": "feminine",
+      "plural": "αγορές",
+      "cefr": "A2",
+      "ipa": "[aɣoˈɾa]",
+      "register": [
+        "All"
+      ],
+      "image": "market"
+    },
+    {
+      "id": "71e929e3-fa83-4a20-8242-6e1934a9dd26",
+      "part-of-speech": "noun",
+      "english": "office; desk",
+      "greek": "γραφείο",
+      "gender": "neuter",
+      "plural": "γραφεία",
+      "cefr": "A2",
+      "ipa": "[ɣɾaˈfio]",
+      "register": [
+        "All"
+      ],
+      "image": "office"
+    },
+    {
+      "id": "5f97db58-1e38-4935-b642-ea083e5f5687",
+      "part-of-speech": "noun",
+      "english": "pharmacy",
+      "greek": "φαρμακείο",
+      "gender": "neuter",
+      "plural": "φαρμακεία",
+      "cefr": "A2",
+      "ipa": "[faɾmaˈcio]",
+      "register": [
+        "All"
+      ],
+      "image": "pharmacy"
+    },
+    {
+      "id": "7fda4f33-e17f-49bd-9d15-59d594a8f0e7",
+      "part-of-speech": "noun",
+      "english": "church",
+      "greek": "εκκλησία",
+      "gender": "feminine",
+      "plural": "εκκλησίες",
+      "cefr": "A2",
+      "ipa": "[ekliˈsia]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b402cdda-d82d-4a8e-9d2b-20b857823f6c",
+      "part-of-speech": "noun",
+      "english": "museum",
+      "greek": "μουσείο",
+      "gender": "neuter",
+      "plural": "μουσεία",
+      "cefr": "A2",
+      "ipa": "[muˈsio]",
+      "register": [
+        "All"
+      ],
+      "image": "museum"
+    },
+    {
+      "id": "077caee5-e517-4d07-9dbf-76d01211c8a8",
+      "part-of-speech": "noun",
+      "english": "library; bookcase",
+      "greek": "βιβλιοθήκη",
+      "gender": "feminine",
+      "plural": "βιβλιοθήκες",
+      "cefr": "A2",
+      "ipa": "[vivlioˈθici]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "054f96a4-1d86-4a2b-8f3f-4e317d199067",
+      "part-of-speech": "noun",
+      "english": "subway",
+      "greek": "μετρό",
+      "gender": "neuter",
+      "plural": "μετρό",
+      "cefr": "A2",
+      "ipa": "[meˈtɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "subway"
+    },
+    {
+      "id": "580d5627-a6eb-4338-bec6-50d635fca7f0",
+      "part-of-speech": "noun",
+      "english": "ship",
+      "greek": "πλοίο",
+      "gender": "neuter",
+      "plural": "πλοία",
+      "cefr": "A2",
+      "ipa": "[ˈplio]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a014200e-27ea-468c-bd1e-f04fa915eb0c",
+      "part-of-speech": "noun",
+      "english": "boat",
+      "greek": "βάρκα",
+      "gender": "feminine",
+      "plural": "βάρκες",
+      "cefr": "A2",
+      "ipa": "[ˈvaɾka]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d02ae615-1430-4189-8fd1-ab929e96fc42",
+      "part-of-speech": "noun",
+      "english": "trip",
+      "greek": "ταξίδι",
+      "gender": "neuter",
+      "plural": "ταξίδια",
+      "cefr": "A2",
+      "ipa": "[taˈksiði]",
+      "register": [
+        "All"
+      ],
+      "image": "trip"
+    },
+    {
+      "id": "fe07875a-fdce-4cc7-bbae-99591f7d2286",
+      "part-of-speech": "noun",
+      "english": "map",
+      "greek": "χάρτης",
+      "gender": "masculine",
+      "plural": "χάρτες",
+      "cefr": "A2",
+      "ipa": "[ˈxaɾtis]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3d514c17-3992-4068-8ec7-6f9209424429",
+      "part-of-speech": "noun",
+      "english": "island",
+      "greek": "νησί",
+      "gender": "neuter",
+      "plural": "νησιά",
+      "cefr": "A2",
+      "ipa": "[niˈsi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "41aec29c-3e06-49ce-9eb4-94ae6f6318d2",
+      "part-of-speech": "noun",
+      "english": "village",
+      "greek": "χωριό",
+      "gender": "neuter",
+      "plural": "χωριά",
+      "cefr": "A2",
+      "ipa": "[xoˈɾʝo]",
+      "register": [
+        "All"
+      ],
+      "image": "village"
+    },
+    {
+      "id": "9010419f-da65-4f8d-8de5-e251b18019b6",
+      "part-of-speech": "noun",
+      "english": "square (in a town)",
+      "greek": "πλατεία",
+      "gender": "feminine",
+      "plural": "πλατείες",
+      "cefr": "A2",
+      "ipa": "[plaˈtia]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "28f88967-5af3-45df-ac64-96aa91038b14",
+      "part-of-speech": "noun",
+      "english": "mountain",
+      "greek": "βουνό",
+      "gender": "neuter",
+      "plural": "βουνά",
+      "cefr": "A2",
+      "ipa": "[vuˈno]",
+      "register": [
+        "All"
+      ],
+      "image": "mountain"
+    },
+    {
+      "id": "527080e8-ee2d-454d-8eb0-7d947bca2c48",
+      "part-of-speech": "noun",
+      "english": "lake",
+      "greek": "λίμνη",
+      "gender": "feminine",
+      "plural": "λίμνες",
+      "cefr": "A2",
+      "ipa": "[ˈlimni]",
+      "register": [
+        "All"
+      ],
+      "image": "lake"
+    },
+    {
+      "id": "d9227961-693f-49d5-a398-0e00d0535629",
+      "part-of-speech": "noun",
+      "english": "forest",
+      "greek": "δάσος",
+      "gender": "neuter",
+      "plural": "δάση",
+      "cefr": "A2",
+      "ipa": "[ˈðasos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "613bb19f-00e5-41f1-a9b8-1d8571063244",
+      "part-of-speech": "noun",
+      "english": "horse",
+      "greek": "άλογο",
+      "gender": "neuter",
+      "plural": "άλογα",
+      "cefr": "A2",
+      "ipa": "[ˈaloɣo]",
+      "register": [
+        "All"
+      ],
+      "image": "horse"
+    },
+    {
+      "id": "6a8b4cb5-f420-4e4b-8dc4-91f9df838e33",
+      "part-of-speech": "noun",
+      "english": "wind; air",
+      "greek": "αέρας",
+      "gender": "masculine",
+      "plural": "αέρηδες",
+      "cefr": "A2",
+      "ipa": "[aˈeɾas]",
+      "register": [
+        "All"
+      ],
+      "image": "wind"
+    },
+    {
+      "id": "ac0356e4-8bb0-4b1c-8107-aee514e03b42",
+      "part-of-speech": "noun",
+      "english": "sky",
+      "greek": "ουρανός",
+      "gender": "masculine",
+      "plural": "ουρανοί",
+      "cefr": "A2",
+      "ipa": "[uɾaˈnos]",
+      "register": [
+        "All"
+      ],
+      "image": "sky"
+    },
+    {
+      "id": "b89c731a-cd51-4e5c-a09b-f607c216a566",
+      "part-of-speech": "noun",
+      "english": "world; people",
+      "greek": "κόσμος",
+      "gender": "masculine",
+      "plural": "κόσμοι",
+      "cefr": "A2",
+      "ipa": "[ˈkozmos]",
+      "register": [
+        "All"
+      ],
+      "image": "world"
+    },
+    {
+      "id": "39e18474-8fd7-4ac4-aed8-1a2aee61f6af",
+      "part-of-speech": "noun",
+      "english": "body",
+      "greek": "σώμα",
+      "gender": "neuter",
+      "plural": "σώματα",
+      "cefr": "A2",
+      "ipa": "[ˈsoma]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "229021f8-405d-4b70-b81e-8513ec55e4a5",
+      "part-of-speech": "noun",
+      "english": "tooth",
+      "greek": "δόντι",
+      "gender": "neuter",
+      "plural": "δόντια",
+      "cefr": "A2",
+      "ipa": "[ˈðondi]",
+      "register": [
+        "All"
+      ],
+      "image": "tooth"
+    },
+    {
+      "id": "d4f773f0-c89d-4579-b5a9-b594a3b1bc6e",
+      "part-of-speech": "noun",
+      "english": "stomach",
+      "greek": "κοιλιά",
+      "gender": "feminine",
+      "plural": "κοιλιές",
+      "cefr": "A2",
+      "ipa": "[ciˈʎa]",
+      "register": [
+        "All"
+      ],
+      "image": "stomach"
+    },
+    {
+      "id": "9025c957-b81e-47f6-ab7f-a5857a88e04f",
+      "part-of-speech": "noun",
+      "english": "back (of the body)",
+      "greek": "πλάτη",
+      "gender": "feminine",
+      "plural": "πλάτες",
+      "cefr": "A2",
+      "ipa": "[ˈplati]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "02ee8ac7-59c7-487c-91ab-d4df6b3a547e",
+      "part-of-speech": "noun",
+      "english": "heart",
+      "greek": "καρδιά",
+      "gender": "feminine",
+      "plural": "καρδιές",
+      "cefr": "A2",
+      "ipa": "[kaɾˈðʝa]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b512fe86-da70-42c7-8839-afe2628b35c3",
+      "part-of-speech": "noun",
+      "english": "medicine",
+      "greek": "φάρμακο",
+      "gender": "neuter",
+      "plural": "φάρμακα",
+      "cefr": "A2",
+      "ipa": "[ˈfaɾmako]",
+      "register": [
+        "All"
+      ],
+      "image": "medicine"
+    },
+    {
+      "id": "0e3dcdfd-1b6d-49b2-a2de-e8f7b5bc0e42",
+      "part-of-speech": "noun",
+      "english": "sweater",
+      "greek": "πουλόβερ",
+      "gender": "neuter",
+      "plural": "πουλόβερ",
+      "cefr": "A2",
+      "ipa": "[puˈloveɾ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3d2b5e4d-425f-4958-b10a-65e1b496e54c",
+      "part-of-speech": "noun",
+      "english": "skirt",
+      "greek": "φούστα",
+      "gender": "feminine",
+      "plural": "φούστες",
+      "cefr": "A2",
+      "ipa": "[ˈfusta]",
+      "register": [
+        "All"
+      ],
+      "image": "skirt"
+    },
+    {
+      "id": "1e5de3a7-477a-460b-a30b-0aefbd266fc2",
+      "part-of-speech": "noun",
+      "english": "hat",
+      "greek": "καπέλο",
+      "gender": "neuter",
+      "plural": "καπέλα",
+      "cefr": "A2",
+      "ipa": "[kaˈpelo]",
+      "register": [
+        "All"
+      ],
+      "image": "hat"
+    },
+    {
+      "id": "b94f5767-2d2d-49b8-922a-5c15c47bb745",
+      "part-of-speech": "noun",
+      "english": "song",
+      "greek": "τραγούδι",
+      "gender": "neuter",
+      "plural": "τραγούδια",
+      "cefr": "A2",
+      "ipa": "[tɾaˈɣuði]",
+      "register": [
+        "All"
+      ],
+      "image": "sing"
+    },
+    {
+      "id": "0a42cfdb-44e0-49dc-8e25-495604a7a1d4",
+      "part-of-speech": "noun",
+      "english": "game; toy",
+      "greek": "παιχνίδι",
+      "gender": "neuter",
+      "plural": "παιχνίδια",
+      "cefr": "A2",
+      "ipa": "[peˈxniði]",
+      "register": [
+        "All"
+      ],
+      "image": "game"
+    },
+    {
+      "id": "014cea05-98b0-40a0-984a-dc9de883cdb3",
+      "part-of-speech": "noun",
+      "english": "sentence; proposal",
+      "greek": "πρόταση",
+      "gender": "feminine",
+      "plural": "προτάσεις",
+      "cefr": "A2",
+      "ipa": "[ˈpɾotasi]",
+      "register": [
+        "All"
+      ],
+      "image": "sentence"
+    },
+    {
+      "id": "c975652c-90aa-4f46-9831-f1b9f797bdec",
+      "part-of-speech": "noun",
+      "english": "problem",
+      "greek": "πρόβλημα",
+      "gender": "neuter",
+      "plural": "προβλήματα",
+      "cefr": "A2",
+      "ipa": "[ˈpɾovlima]",
+      "register": [
+        "All"
+      ],
+      "image": "problem"
+    },
+    {
+      "id": "4df0acfd-100a-4cda-a035-bebd35010bac",
+      "part-of-speech": "noun",
+      "english": "idea",
+      "greek": "ιδέα",
+      "gender": "feminine",
+      "plural": "ιδέες",
+      "cefr": "A2",
+      "ipa": "[iˈðea]",
+      "register": [
+        "All"
+      ],
+      "image": "idea"
+    },
+    {
+      "id": "d1f67759-6271-4dd1-8d69-a6751b6d544c",
+      "part-of-speech": "noun",
+      "english": "million",
+      "greek": "εκατομμύριο",
+      "gender": "neuter",
+      "plural": "εκατομμύρια",
+      "cefr": "A2",
+      "ipa": "[ekatoˈmiɾio]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7bc47636-3c8e-49c9-8386-725f1c7515f0",
+      "part-of-speech": "noun",
+      "english": "holiday; name day",
+      "greek": "γιορτή",
+      "gender": "feminine",
+      "plural": "γιορτές",
+      "cefr": "A2",
+      "ipa": "[ʝoɾˈti]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4271dc0c-8848-430f-9b4b-a06b90a49770",
+      "part-of-speech": "noun",
+      "english": "Easter",
+      "greek": "Πάσχα",
+      "gender": "neuter",
+      "cefr": "A2",
+      "ipa": "[ˈpasxa]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "533bafcc-9e58-419f-bab9-24c4421a2cb9",
+      "part-of-speech": "noun",
+      "english": "Christmas",
+      "greek": "Χριστούγεννα",
+      "gender": "neuter",
+      "plural": "Χριστούγεννα",
+      "cefr": "A2",
+      "ipa": "[xɾiˈstuʝena]",
+      "countability": "plural-only",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "01de35e2-a057-4655-9984-d8d4bb0f7bd2",
+      "part-of-speech": "verb",
+      "english": "to love",
+      "greek": "αγαπάω",
+      "cefr": "A2",
+      "ipa": "[aɣaˈpao]",
+      "register": [
+        "All"
+      ],
+      "image": "love"
+    },
+    {
+      "id": "cf0a64b7-7c3b-4372-85f8-7de1c9f42229",
+      "part-of-speech": "verb",
+      "english": "to believe",
+      "greek": "πιστεύω",
+      "cefr": "A2",
+      "ipa": "[piˈstevo]",
+      "register": [
+        "All"
+      ],
+      "image": "believe"
+    },
+    {
+      "id": "76da3036-0e1a-47db-885f-5f44a32a0c60",
+      "part-of-speech": "verb",
+      "english": "to live",
+      "greek": "ζω",
+      "cefr": "A2",
+      "ipa": "[zo]",
+      "grammar": "past: έζησα",
+      "register": [
+        "All"
+      ],
+      "image": "live"
+    },
+    {
+      "id": "6da8ca33-bdca-4952-9f91-a101d52840c4",
+      "part-of-speech": "verb",
+      "english": "to sell",
+      "greek": "πουλάω",
+      "cefr": "A2",
+      "ipa": "[puˈlao]",
+      "register": [
+        "All"
+      ],
+      "image": "sell"
+    },
+    {
+      "id": "e7bfdcbd-879a-4f1c-b4a5-0452a58387a1",
+      "part-of-speech": "verb",
+      "english": "to use",
+      "greek": "χρησιμοποιώ",
+      "cefr": "A2",
+      "ipa": "[xɾisimopiˈo]",
+      "register": [
+        "All"
+      ],
+      "image": "use"
+    },
+    {
+      "id": "615e484b-8890-47a7-8260-6dedeed4e0d3",
+      "part-of-speech": "verb",
+      "english": "to put",
+      "greek": "βάζω",
+      "cefr": "A2",
+      "ipa": "[ˈvazo]",
+      "grammar": "past: έβαλα",
+      "register": [
+        "All"
+      ],
+      "image": "put"
+    },
+    {
+      "id": "c5870a2e-3bdc-4b95-b8c0-31ebe65d099f",
+      "part-of-speech": "verb",
+      "english": "to forget",
+      "greek": "ξεχνάω",
+      "cefr": "A2",
+      "ipa": "[kseˈxnao]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fad5286d-c1ee-4f63-8286-259041fcb477",
+      "part-of-speech": "verb",
+      "english": "to remember",
+      "greek": "θυμάμαι",
+      "cefr": "A2",
+      "ipa": "[θiˈmame]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9d5653b7-c81b-4728-a4a8-2d6988a2c911",
+      "part-of-speech": "verb",
+      "english": "to try; to taste",
+      "greek": "δοκιμάζω",
+      "cefr": "A2",
+      "ipa": "[ðociˈmazo]",
+      "register": [
+        "All"
+      ],
+      "image": "try"
+    },
+    {
+      "id": "69f5bab7-03ee-4de2-aa25-91286c990644",
+      "part-of-speech": "verb",
+      "english": "to change",
+      "greek": "αλλάζω",
+      "cefr": "A2",
+      "ipa": "[aˈlazo]",
+      "register": [
+        "All"
+      ],
+      "image": "change"
+    },
+    {
+      "id": "6410353c-ea5f-42bc-af5d-a41a0776af97",
+      "part-of-speech": "verb",
+      "english": "to send",
+      "greek": "στέλνω",
+      "cefr": "A2",
+      "ipa": "[ˈstelno]",
+      "grammar": "past: έστειλα",
+      "register": [
+        "All"
+      ],
+      "image": "send"
+    },
+    {
+      "id": "5b49d20d-f31f-4782-a2e8-3287e5d7de24",
+      "part-of-speech": "verb",
+      "english": "to lose",
+      "greek": "χάνω",
+      "cefr": "A2",
+      "ipa": "[ˈxano]",
+      "register": [
+        "All"
+      ],
+      "image": "lose"
+    },
+    {
+      "id": "2479e673-9fd8-49d0-84f8-2c9e60cd4e3a",
+      "part-of-speech": "verb",
+      "english": "to win",
+      "greek": "κερδίζω",
+      "cefr": "A2",
+      "ipa": "[ceɾˈðizo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e2a3e041-eeca-454f-89e6-6e1dce4bcaf3",
+      "part-of-speech": "verb",
+      "english": "to get married",
+      "greek": "παντρεύομαι",
+      "cefr": "A2",
+      "ipa": "[panˈdɾevome]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f06f80e0-d1e2-43e9-b8ae-d2eeee8e742d",
+      "part-of-speech": "verb",
+      "english": "to visit",
+      "greek": "επισκέπτομαι",
+      "cefr": "A2",
+      "ipa": "[episˈceptome]",
+      "register": [
+        "All"
+      ],
+      "image": "visit"
+    },
+    {
+      "id": "caf4b8f9-745b-498b-b4b5-71462a3475b7",
+      "part-of-speech": "verb",
+      "english": "to meet",
+      "greek": "συναντάω",
+      "cefr": "A2",
+      "ipa": "[sinanˈdao]",
+      "register": [
+        "All"
+      ],
+      "image": "meet"
+    },
+    {
+      "id": "3d3725ca-184b-478e-99f5-65da9df66883",
+      "part-of-speech": "verb",
+      "english": "to explain",
+      "greek": "εξηγώ",
+      "cefr": "A2",
+      "ipa": "[eksiˈɣo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f908a75f-d05e-4e5f-b29e-d2ba35f7fedf",
+      "part-of-speech": "verb",
+      "english": "to translate",
+      "greek": "μεταφράζω",
+      "cefr": "A2",
+      "ipa": "[metaˈfɾazo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7a45b9db-7bbd-4bce-822f-662dde633385",
+      "part-of-speech": "verb",
+      "english": "to choose",
+      "greek": "διαλέγω",
+      "cefr": "A2",
+      "ipa": "[ðʝaˈleɣo]",
+      "register": [
+        "All"
+      ],
+      "image": "choose"
+    },
+    {
+      "id": "fc517f48-5a5c-4452-9358-adf9cfad66a6",
+      "part-of-speech": "verb",
+      "english": "to feel",
+      "greek": "νιώθω",
+      "cefr": "A2",
+      "ipa": "[ˈɲoθo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1dd3b2ce-a745-49e2-a7f9-e83512cd269c",
+      "part-of-speech": "verb",
+      "english": "to hope",
+      "greek": "ελπίζω",
+      "cefr": "A2",
+      "ipa": "[elˈpizo]",
+      "register": [
+        "All"
+      ],
+      "image": "hopefully"
+    },
+    {
+      "id": "786dd3bd-91fa-4170-9378-67acf5e9ad90",
+      "part-of-speech": "verb",
+      "english": "to laugh",
+      "greek": "γελάω",
+      "cefr": "A2",
+      "ipa": "[ʝeˈlao]",
+      "register": [
+        "All"
+      ],
+      "image": "laugh"
+    },
+    {
+      "id": "2ed567f5-58ca-4d44-bb9f-82095e98a6d4",
+      "part-of-speech": "verb",
+      "english": "to cry",
+      "greek": "κλαίω",
+      "cefr": "A2",
+      "ipa": "[ˈkleo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9a2ba47e-d24a-4fe4-8e80-034b9b79303a",
+      "part-of-speech": "verb",
+      "english": "to fall",
+      "greek": "πέφτω",
+      "cefr": "A2",
+      "ipa": "[ˈpefto]",
+      "grammar": "past: έπεσα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "bd258859-e569-4e83-8ecc-f134ea9b40f2",
+      "part-of-speech": "verb",
+      "english": "to fly; to throw",
+      "greek": "πετάω",
+      "cefr": "A2",
+      "ipa": "[peˈtao]",
+      "register": [
+        "All"
+      ],
+      "image": "fly"
+    },
+    {
+      "id": "3dee5255-6594-489c-a23b-52c41c5921c4",
+      "part-of-speech": "verb",
+      "english": "to rent",
+      "greek": "νοικιάζω",
+      "cefr": "A2",
+      "ipa": "[niˈcazo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ea87867e-4e15-48fd-89dd-73d1b002e38d",
+      "part-of-speech": "verb",
+      "english": "to order",
+      "greek": "παραγγέλνω",
+      "cefr": "A2",
+      "ipa": "[paɾaŋˈɟelno]",
+      "register": [
+        "All"
+      ],
+      "image": "order"
+    },
+    {
+      "id": "a42fe237-ddc9-487c-8bd7-2f102dc7168b",
+      "part-of-speech": "verb",
+      "english": "to happen",
+      "greek": "συμβαίνει",
+      "cefr": "A2",
+      "ipa": "[simˈveni]",
+      "grammar": "impersonal: τι συμβαίνει; (what's happening?)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d8dd1ebe-44f3-4803-90d3-01931a25efa6",
+      "part-of-speech": "verb",
+      "english": "it rains",
+      "greek": "βρέχει",
+      "cefr": "A2",
+      "ipa": "[ˈvɾeçi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "67dd64bd-bed4-438a-ae1c-2071c3551251",
+      "part-of-speech": "verb",
+      "english": "it snows",
+      "greek": "χιονίζει",
+      "cefr": "A2",
+      "ipa": "[çoˈnizi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b13a2b6c-c0c8-4e92-91cd-5970e5e882dc",
+      "part-of-speech": "verb",
+      "english": "to show",
+      "greek": "δείχνω",
+      "cefr": "A2",
+      "ipa": "[ˈðixno]",
+      "register": [
+        "All"
+      ],
+      "image": "show"
+    },
+    {
+      "id": "ba71c0f5-6b32-4fad-86ef-69ee21706773",
+      "part-of-speech": "verb",
+      "english": "to move (house)",
+      "greek": "μετακομίζω",
+      "cefr": "A2",
+      "ipa": "[metakoˈmizo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2272af69-abd9-42a4-86b9-fd08b76f8c87",
+      "part-of-speech": "verb",
+      "english": "to die",
+      "greek": "πεθαίνω",
+      "cefr": "A2",
+      "ipa": "[peˈθeno]",
+      "grammar": "past: πέθανα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "60cca7e5-0df2-4b5f-8c01-fad4ad512c5d",
+      "part-of-speech": "verb",
+      "english": "to arrive",
+      "greek": "φτάνω",
+      "cefr": "A2",
+      "ipa": "[ˈftano]",
+      "register": [
+        "All"
+      ],
+      "image": "arrive"
+    },
+    {
+      "id": "613485e3-ec80-4e13-9c47-633882e2062e",
+      "part-of-speech": "verb",
+      "english": "to leave",
+      "greek": "φεύγω",
+      "cefr": "A2",
+      "ipa": "[ˈfevɣo]",
+      "grammar": "past: έφυγα",
+      "register": [
+        "All"
+      ],
+      "image": "leave"
+    },
+    {
+      "id": "0462e293-ca85-45f1-8872-578ec00600f7",
+      "part-of-speech": "verb",
+      "english": "to return; to turn",
+      "greek": "γυρίζω",
+      "cefr": "A2",
+      "ipa": "[ʝiˈɾizo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0ff71da3-0494-4423-8310-80b43afc98e9",
+      "part-of-speech": "verb",
+      "english": "to cook",
+      "greek": "μαγειρεύω",
+      "cefr": "A2",
+      "ipa": "[maʝiˈɾevo]",
+      "register": [
+        "All"
+      ],
+      "image": "cook"
+    },
+    {
+      "id": "205aca2a-c484-41e9-b04c-03b39e7445fb",
+      "part-of-speech": "verb",
+      "english": "to clean",
+      "greek": "καθαρίζω",
+      "cefr": "A2",
+      "ipa": "[kaθaˈɾizo]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6ae3d163-c6b6-4aec-97f1-2f600167bfdb",
+      "part-of-speech": "verb",
+      "english": "to wear",
+      "greek": "φοράω",
+      "cefr": "A2",
+      "ipa": "[foˈɾao]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6d8a2956-8b23-430c-bf73-89426411bc44",
+      "part-of-speech": "verb",
+      "english": "to go in",
+      "greek": "μπαίνω",
+      "cefr": "A2",
+      "ipa": "[ˈbeno]",
+      "grammar": "past: μπήκα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a5454b36-e2c1-4d1d-aeda-079023fe28d4",
+      "part-of-speech": "verb",
+      "english": "to go out",
+      "greek": "βγαίνω",
+      "cefr": "A2",
+      "ipa": "[ˈvʝeno]",
+      "grammar": "past: βγήκα",
+      "register": [
+        "All"
+      ],
+      "image": "out"
+    },
+    {
+      "id": "afa6df59-ef99-4d4a-91e0-b98ea5634190",
+      "part-of-speech": "verb",
+      "english": "to go up",
+      "greek": "ανεβαίνω",
+      "cefr": "A2",
+      "ipa": "[aneˈveno]",
+      "grammar": "past: ανέβηκα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a67903f3-eb54-4e1d-85b4-805259dd48e6",
+      "part-of-speech": "verb",
+      "english": "to go down",
+      "greek": "κατεβαίνω",
+      "cefr": "A2",
+      "ipa": "[kateˈveno]",
+      "grammar": "past: κατέβηκα",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "68cd89cf-e856-465f-b47f-7d237c386acd",
+      "part-of-speech": "verb",
+      "english": "to shop",
+      "greek": "ψωνίζω",
+      "cefr": "A2",
+      "ipa": "[psoˈnizo]",
+      "register": [
+        "All"
+      ],
+      "image": "buy"
+    },
+    {
+      "id": "dbfac529-3ac4-46a2-a52e-2cefbe7ff119",
+      "part-of-speech": "verb",
+      "english": "to be afraid",
+      "greek": "φοβάμαι",
+      "cefr": "A2",
+      "ipa": "[foˈvame]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "654f41d6-c740-4b89-8c17-2b835ca9b978",
+      "part-of-speech": "adjective",
+      "english": "ugly",
+      "greek": "άσχημος",
+      "cefr": "A2",
+      "ipa": "[ˈasçimos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ff98f125-96a8-4a22-90ed-8ab94466d59b",
+      "part-of-speech": "adjective",
+      "english": "low",
+      "greek": "χαμηλός",
+      "cefr": "A2",
+      "ipa": "[xamiˈlos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "255d1cd2-dfe9-4e0d-869e-36b4d7917282",
+      "part-of-speech": "adjective",
+      "english": "happy (content)",
+      "greek": "ευτυχισμένος",
+      "cefr": "A2",
+      "ipa": "[eftiçiˈzmenos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e144e43a-180f-4afa-859d-d64851b55841",
+      "part-of-speech": "adjective",
+      "english": "angry",
+      "greek": "θυμωμένος",
+      "cefr": "A2",
+      "ipa": "[θimoˈmenos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9afef216-c309-4100-8395-743c191cb9a3",
+      "part-of-speech": "adjective",
+      "english": "healthy",
+      "greek": "υγιής",
+      "cefr": "A2",
+      "ipa": "[iˈʝis]",
+      "register": [
+        "All"
+      ],
+      "image": "healthy"
+    },
+    {
+      "id": "412cf55f-6e50-474e-9aad-b6870bb5cc0d",
+      "part-of-speech": "adjective",
+      "english": "important",
+      "greek": "σημαντικός",
+      "cefr": "A2",
+      "ipa": "[simandiˈkos]",
+      "register": [
+        "All"
+      ],
+      "image": "important"
+    },
+    {
+      "id": "c67b2eec-4c38-43ad-9845-091a5258b08f",
+      "part-of-speech": "adjective",
+      "english": "interesting",
+      "greek": "ενδιαφέρων",
+      "cefr": "A2",
+      "ipa": "[enðiaˈfeɾon]",
+      "grammar": "feminine: ενδιαφέρουσα; neuter: ενδιαφέρον",
+      "register": [
+        "All"
+      ],
+      "image": "interesting"
+    },
+    {
+      "id": "b49a9c59-b5ae-45c6-82e3-b3e299a52cf1",
+      "part-of-speech": "adjective",
+      "english": "boring",
+      "greek": "βαρετός",
+      "cefr": "A2",
+      "ipa": "[vaɾeˈtos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "add4ed90-ec49-4ff0-b5e8-d6dd0133672f",
+      "part-of-speech": "adjective",
+      "english": "strong; loud; possible",
+      "greek": "δυνατός",
+      "cefr": "A2",
+      "ipa": "[ðinaˈtos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d4e35213-7a45-4cdb-aa78-eaa70625b255",
+      "part-of-speech": "adjective",
+      "english": "same",
+      "greek": "ίδιος",
+      "cefr": "A2",
+      "ipa": "[ˈiðʝos]",
+      "register": [
+        "All"
+      ],
+      "image": "same"
+    },
+    {
+      "id": "f8ed5ddd-c11b-4455-a70d-b1c68e402eaf",
+      "part-of-speech": "adjective",
+      "english": "different",
+      "greek": "διαφορετικός",
+      "cefr": "A2",
+      "ipa": "[ðiafoɾetiˈkos]",
+      "register": [
+        "All"
+      ],
+      "image": "different"
+    },
+    {
+      "id": "556e5733-c219-47e7-bc07-dcc6ec229f7d",
+      "part-of-speech": "adjective",
+      "english": "full",
+      "greek": "γεμάτος",
+      "cefr": "A2",
+      "ipa": "[ʝeˈmatos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8faa5e85-5603-41c0-baba-f3f46a755583",
+      "part-of-speech": "adjective",
+      "english": "empty",
+      "greek": "άδειος",
+      "cefr": "A2",
+      "ipa": "[ˈaðʝos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "75b53848-c84e-4d26-bf16-a51b13f9de1f",
+      "part-of-speech": "adjective",
+      "english": "rich",
+      "greek": "πλούσιος",
+      "cefr": "A2",
+      "ipa": "[ˈplusios]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8667b3cb-b89a-46da-a0c4-58c97f917e55",
+      "part-of-speech": "adjective",
+      "english": "poor",
+      "greek": "φτωχός",
+      "cefr": "A2",
+      "ipa": "[ftoˈxos]",
+      "register": [
+        "All"
+      ],
+      "image": "poor"
+    },
+    {
+      "id": "c9ed1e85-99d7-4dd8-aa82-00f5855eccc7",
+      "part-of-speech": "adjective",
+      "english": "heavy",
+      "greek": "βαρύς",
+      "cefr": "A2",
+      "ipa": "[vaˈɾis]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ae6fa9e8-45e0-4058-963b-e1e4df076454",
+      "part-of-speech": "adjective",
+      "english": "light (not heavy)",
+      "greek": "ελαφρύς",
+      "cefr": "A2",
+      "ipa": "[elaˈfɾis]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c8640e2e-e4ec-4280-b771-42d46dc46656",
+      "part-of-speech": "adjective",
+      "english": "thick; fat",
+      "greek": "χοντρός",
+      "cefr": "A2",
+      "ipa": "[xonˈdɾos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3547b27d-324c-4784-85c5-bef6d49a5245",
+      "part-of-speech": "adjective",
+      "english": "thin",
+      "greek": "λεπτός",
+      "cefr": "A2",
+      "ipa": "[leˈptos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "edfe6c48-821b-46ed-a0e6-cafcdec0d27d",
+      "part-of-speech": "adjective",
+      "english": "pink",
+      "greek": "ροζ",
+      "cefr": "A2",
+      "ipa": "[ɾoz]",
+      "register": [
+        "All"
+      ],
+      "image": "pink"
+    },
+    {
+      "id": "307e9963-0e12-43c7-b39e-510fbd9c48ab",
+      "part-of-speech": "adjective",
+      "english": "purple",
+      "greek": "μωβ",
+      "cefr": "A2",
+      "ipa": "[mov]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "fbb7eb53-9add-4eae-8d32-14afb48a1b5c",
+      "part-of-speech": "adjective",
+      "english": "quiet; calm",
+      "greek": "ήσυχος",
+      "cefr": "A2",
+      "ipa": "[ˈisixos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "440a6be0-24ca-4785-9119-c3e4ef4b4139",
+      "part-of-speech": "adjective",
+      "english": "famous",
+      "greek": "διάσημος",
+      "cefr": "A2",
+      "ipa": "[ˈðiasimos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "bfa6b466-4644-4fc8-9298-24d31a9e4b7a",
+      "part-of-speech": "adjective",
+      "english": "funny",
+      "greek": "αστείος",
+      "cefr": "A2",
+      "ipa": "[aˈstios]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "108791ea-edf8-45df-8514-0f26e95626e8",
+      "part-of-speech": "adjective",
+      "english": "smart",
+      "greek": "έξυπνος",
+      "cefr": "A2",
+      "ipa": "[ˈeksipnos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "031dd78f-408d-408c-81e3-93bb76498f71",
+      "part-of-speech": "adjective",
+      "english": "polite; kind",
+      "greek": "ευγενικός",
+      "cefr": "A2",
+      "ipa": "[evʝeniˈkos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "21a0c0a2-fccd-4695-9674-81e7b5171f3a",
+      "part-of-speech": "adverb",
+      "english": "less",
+      "greek": "λιγότερο",
+      "cefr": "A2",
+      "ipa": "[liˈɣoteɾo]",
+      "register": [
+        "All"
+      ],
+      "image": "less-degree"
+    },
+    {
+      "id": "13e8d429-6242-4ec1-9fa8-acedbb2d7ddc",
+      "part-of-speech": "adverb",
+      "english": "usually",
+      "greek": "συνήθως",
+      "cefr": "A2",
+      "ipa": "[siˈniθos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b06b5e9f-7fcd-4afb-9060-2e6d808fcb4b",
+      "part-of-speech": "adverb",
+      "english": "almost",
+      "greek": "σχεδόν",
+      "cefr": "A2",
+      "ipa": "[sçeˈðon]",
+      "register": [
+        "All"
+      ],
+      "image": "almost"
+    },
+    {
+      "id": "f7a13634-baab-4be0-acb5-c83884eb90d5",
+      "part-of-speech": "adverb",
+      "english": "right away",
+      "greek": "αμέσως",
+      "cefr": "A2",
+      "ipa": "[aˈmesos]",
+      "register": [
+        "All"
+      ],
+      "image": "right-away"
+    },
+    {
+      "id": "463e0ae6-2baa-4118-bc9d-efefc66a91c7",
+      "part-of-speech": "adverb",
+      "english": "of course",
+      "greek": "φυσικά",
+      "cefr": "A2",
+      "ipa": "[fisiˈka]",
+      "register": [
+        "All"
+      ],
+      "image": "of-course"
+    },
+    {
+      "id": "d151e43e-eca4-437c-bb67-f66193cb7544",
+      "part-of-speech": "adverb",
+      "english": "enough; quite",
+      "greek": "αρκετά",
+      "cefr": "A2",
+      "ipa": "[aɾceˈta]",
+      "register": [
+        "All"
+      ],
+      "image": "enough"
+    },
+    {
+      "id": "2aa8aca4-e7f5-40f0-80ee-a868fb83d1ea",
+      "part-of-speech": "adverb",
+      "english": "probably; rather",
+      "greek": "μάλλον",
+      "cefr": "A2",
+      "ipa": "[ˈmalon]",
+      "register": [
+        "All"
+      ],
+      "image": "probably"
+    },
+    {
+      "id": "ae5d683d-b8bd-4a79-91ba-6ef189b393c2",
+      "part-of-speech": "adverb",
+      "english": "exactly",
+      "greek": "ακριβώς",
+      "cefr": "A2",
+      "ipa": "[akɾiˈvos]",
+      "register": [
+        "All"
+      ],
+      "image": "exactly"
+    },
+    {
+      "id": "cada6863-9f21-4b1b-bb07-8ea1561a1e9e",
+      "part-of-speech": "adverb",
+      "english": "anymore; already",
+      "greek": "πια",
+      "cefr": "A2",
+      "ipa": "[pça]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "77f64e4c-c414-4cfc-8d77-8129192a2508",
+      "part-of-speech": "adverb",
+      "english": "so; well",
+      "greek": "λοιπόν",
+      "cefr": "A2",
+      "ipa": "[liˈpon]",
+      "register": [
+        "All"
+      ],
+      "image": "so"
+    },
+    {
+      "id": "9c989984-c057-43d1-a7c8-43d7cfe42e62",
+      "part-of-speech": "adverb",
+      "english": "straight ahead",
+      "greek": "ευθεία",
+      "cefr": "A2",
+      "ipa": "[efˈθia]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "23816eee-7639-4194-9146-62b4d84f172a",
+      "part-of-speech": "adverb",
+      "english": "inside",
+      "greek": "μέσα",
+      "cefr": "A2",
+      "ipa": "[ˈmesa]",
+      "register": [
+        "All"
+      ],
+      "image": "inside"
+    },
+    {
+      "id": "3089c455-06f2-462a-a27d-336cde652e9e",
+      "part-of-speech": "adverb",
+      "english": "outside",
+      "greek": "έξω",
+      "cefr": "A2",
+      "ipa": "[ˈekso]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "33e97c06-ac30-4274-969c-719401f71b1e",
+      "part-of-speech": "adverb",
+      "english": "up; upstairs",
+      "greek": "πάνω",
+      "cefr": "A2",
+      "ipa": "[ˈpano]",
+      "register": [
+        "All"
+      ],
+      "image": "up"
+    },
+    {
+      "id": "020fca3c-3276-4050-8dec-51b409933991",
+      "part-of-speech": "adverb",
+      "english": "down; downstairs",
+      "greek": "κάτω",
+      "cefr": "A2",
+      "ipa": "[ˈkato]",
+      "register": [
+        "All"
+      ],
+      "image": "down"
+    },
+    {
+      "id": "caab5000-f9ea-4508-9d8f-61b8a07549e3",
+      "part-of-speech": "adverb",
+      "english": "next to",
+      "greek": "δίπλα",
+      "cefr": "A2",
+      "ipa": "[ˈðipla]",
+      "grammar": "δίπλα σε: δίπλα στο σπίτι (next to the house)",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5cc8ccf6-cd18-4a90-b7d4-c2a0b70458fa",
+      "part-of-speech": "adverb",
+      "english": "in front",
+      "greek": "μπροστά",
+      "cefr": "A2",
+      "ipa": "[bɾoˈsta]",
+      "grammar": "μπροστά σε: in front of",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b49de8f2-569b-49ea-a787-507df659147d",
+      "part-of-speech": "adverb",
+      "english": "behind; back",
+      "greek": "πίσω",
+      "cefr": "A2",
+      "ipa": "[ˈpiso]",
+      "grammar": "πίσω από: behind",
+      "register": [
+        "All"
+      ],
+      "image": "behind"
+    },
+    {
+      "id": "45dbc19d-c36c-4d10-91d0-44c710a97b2a",
+      "part-of-speech": "adverb",
+      "english": "between",
+      "greek": "ανάμεσα",
+      "cefr": "A2",
+      "ipa": "[aˈnamesa]",
+      "grammar": "ανάμεσα σε",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "70b80ee3-d3c3-43a1-b243-8d165ca7f52f",
+      "part-of-speech": "pronoun",
+      "english": "something",
+      "greek": "κάτι",
+      "cefr": "A2",
+      "ipa": "[ˈkati]",
+      "register": [
+        "All"
+      ],
+      "image": "something"
+    },
+    {
+      "id": "2aac55f8-c62e-4760-aa51-67858fa6a5e8",
+      "part-of-speech": "pronoun",
+      "english": "nothing; anything",
+      "greek": "τίποτα",
+      "cefr": "A2",
+      "ipa": "[ˈtipota]",
+      "register": [
+        "All"
+      ],
+      "image": "nothing"
+    },
+    {
+      "id": "85cc586e-fc45-4fae-b739-2fe60aecebc7",
+      "part-of-speech": "pronoun",
+      "english": "someone; some",
+      "greek": "κάποιος",
+      "cefr": "A2",
+      "ipa": "[ˈkapços]",
+      "register": [
+        "All"
+      ],
+      "image": "someone"
+    },
+    {
+      "id": "6d48b4a0-a890-43e4-ba57-047520eb126b",
+      "part-of-speech": "pronoun",
+      "english": "no one; anyone",
+      "greek": "κανείς",
+      "cefr": "A2",
+      "ipa": "[kaˈnis]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9461cb31-5505-4b51-8fbb-3da8b0e24f5b",
+      "part-of-speech": "preposition",
+      "english": "toward",
+      "greek": "προς",
+      "cefr": "A2",
+      "ipa": "[pɾos]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a82ac5f1-f8a1-4de7-8af6-06b4d0856088",
+      "part-of-speech": "conjunction",
+      "english": "while",
+      "greek": "ενώ",
+      "cefr": "A2",
+      "ipa": "[eˈno]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2b0f1f9f-4f3f-42ff-ae0c-492e2d2eda32",
+      "part-of-speech": "conjunction",
+      "english": "even though",
+      "greek": "αν και",
+      "cefr": "A2",
+      "ipa": "[an ce]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a9dd5526-2438-4f84-b98a-f136168ac3cd",
+      "part-of-speech": "interjection",
+      "english": "enjoy your meal",
+      "greek": "καλή όρεξη",
+      "cefr": "A2",
+      "ipa": "[kaˈli ˈoɾeksi]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "224d08a3-dc16-471d-b591-f36761ec8f26",
+      "part-of-speech": "interjection",
+      "english": "cheers",
+      "greek": "στην υγειά μας",
+      "cefr": "A2",
+      "ipa": "[stin iˈʝa mas]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "49889628-3069-4f6e-a280-e43ce48b33d4",
+      "part-of-speech": "interjection",
+      "english": "congratulations",
+      "greek": "συγχαρητήρια",
+      "cefr": "A2",
+      "ipa": "[siŋxaɾiˈtiɾʝa]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3cc22ecf-c26a-4a2f-982b-16055a8cdf56",
+      "part-of-speech": "interjection",
+      "english": "happy birthday; happy holidays",
+      "greek": "χρόνια πολλά",
+      "cefr": "A2",
+      "ipa": "[ˈxɾoɲa poˈla]",
+      "notes": "literally \"many years\"",
+      "register": [
+        "All"
+      ]
+    }
+  ]
+}
