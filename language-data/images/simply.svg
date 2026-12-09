@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+
+  <circle cx="12" cy="50" r="6"/>
+  <rect x="80" y="44" width="12" height="12" rx="1.5"/>
+  <path class="pic-faded" d="M18 46c10-30 20 20 28-10s14 30 20 0 8-6 12 4" stroke-width="3"/>
+  <path class="pic-accent-line" d="M20 72h54M68 66l7 6-7 6" stroke-width="4"/>
+  <path class="pic-faded" d="M12 56v16h6M86 56v16h-6" stroke-width="2" stroke-dasharray="2 4"/>
+</svg>

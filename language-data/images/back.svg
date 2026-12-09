@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M4 86h92" stroke-width="2.5" class="pic-faded"/>
+  <ellipse class="pic-accent" cx="20" cy="86" rx="12" ry="3.5"/>
+  <g><circle cx="76" cy="30" r="6.3"/><path d="M76 36v24M76 60l-6.5 21M76 60l6.5 21M76 42l-8 13M76 42l8 13"/></g>
+  <path class="pic-accent-line" d="M66 22H30a12 12 0 0 0-12 12v32" stroke-width="3.5"/>
+  <path class="pic-accent" d="M11 62h14l-7 10z" stroke-width="2"/>
+</svg>

@@ -445,7 +445,8 @@
       "ipa": "[²vɑːra]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "be"
     },
     {
       "id": "17d5db2d-94da-4031-8291-158e1aa3cb57",
@@ -1844,7 +1845,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[ɛns]"
+      "ipa": "[ɛns]",
+      "image": "even"
     },
     {
       "id": "3cbddfc7-04a9-4646-b25a-68d064df13bb",
@@ -2020,7 +2022,7 @@
       "register": [
         "All"
       ],
-      "image": "matter"
+      "image": "thing"
     },
     {
       "id": "0373205a-6f08-4ac8-a37b-50bf417df646",
@@ -2243,7 +2245,8 @@
       "ipa": "[²ʉːtɛ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "21c97bc0-e10b-473c-8081-3752a211ba80",
@@ -3167,7 +3170,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[ˈanːaʂ]"
+      "ipa": "[ˈanːaʂ]",
+      "image": "otherwise"
     },
     {
       "id": "f30fe02c-5f11-4789-967d-f95877204978",
@@ -4586,7 +4590,8 @@
       "ipa": "[²ʉːtanˌfœːr]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "0db8d348-0703-4405-b5fa-73ba9ba9908c",
@@ -4819,7 +4824,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[ˈviːdarɛ]"
+      "ipa": "[ˈviːdarɛ]",
+      "image": "further"
     },
     {
       "id": "a8b7d815-2c20-4296-bcfc-cbddfa6acf99",
@@ -6721,7 +6727,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[ˈɛŋkɛlt]"
+      "ipa": "[ˈɛŋkɛlt]",
+      "image": "simply"
     },
     {
       "id": "fe06311f-84ab-41d2-86b5-a82147e983bb",
@@ -7313,7 +7320,8 @@
       "ipa": "[ˈɛntlɪɡɛn]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "8885f15f-5a47-4752-b844-1335860612b4",
@@ -7625,7 +7633,8 @@
       "ipa": "[heːl]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "whole"
     },
     {
       "id": "a1d8f0fc-e855-40b6-90d1-6347341d6911",
@@ -9540,7 +9549,8 @@
       "register": [
         "All"
       ],
-      "ipa": "[²noːɡɔnˌstans]"
+      "ipa": "[²noːɡɔnˌstans]",
+      "image": "somewhere"
     },
     {
       "id": "a9e7b688-89af-48c9-824b-a1a3933339c0",
@@ -10371,7 +10381,8 @@
       "countability": "mass",
       "register": [
         "All"
-      ]
+      ],
+      "image": "christmas"
     },
     {
       "id": "d8775182-86e4-4930-a2a7-7175edebe49b",
@@ -12248,7 +12259,8 @@
       "ipa": "[fœːr]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "for"
     },
     {
       "id": "282352da-bf6d-4834-b480-c670985ec68f",

@@ -15,7 +15,8 @@
       "cefr": "A1",
       "register": [
         "All"
-      ]
+      ],
+      "image": "be"
     },
     {
       "id": "7c030bac-0b18-49e8-8617-cfb8c12258c4",
@@ -251,7 +252,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "further"
     },
     {
       "id": "480a4af3-47a4-49b9-97de-70b5f7f0e41f",
@@ -1158,7 +1160,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "better"
     },
     {
       "id": "30712098-6b13-4a6a-9b49-fa68942e6371",
@@ -6040,7 +6043,7 @@
       "register": [
         "All"
       ],
-      "image": "matter"
+      "image": "thing"
     },
     {
       "id": "3d7bf235-9de2-46f0-b352-2513c7155bcc",
@@ -6052,7 +6055,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "thing"
     },
     {
       "id": "47ad1228-c7c8-412d-b39c-fef887f7cd9e",
@@ -6470,7 +6474,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "4891b68f-20f8-4c19-aafa-1a1e3649de9c",
@@ -24111,7 +24116,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "christmas"
     },
     {
       "id": "5a2920b7-cbbc-4430-95ac-2bed315e4de2",
@@ -41530,7 +41536,8 @@
       "cefr": "C2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "meanwhile"
     },
     {
       "id": "d22a92af-90d5-469a-b49b-a267de39ff5f",
@@ -44114,7 +44121,8 @@
       "cefr": "C2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "czech"
     },
     {
       "id": "c80358d4-6a63-4741-ac69-ce8fa5ea5a19",
@@ -53647,7 +53655,8 @@
       "cefr": "B1",
       "register": [
         "All"
-      ]
+      ],
+      "image": "smile"
     },
     {
       "id": "4838e572-d94f-4887-a523-88512f5ddd52",
@@ -92487,7 +92496,8 @@
       "cefr": "C2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "christmas"
     },
     {
       "id": "101ba536-ce5b-4e61-8a47-646b96cb8dc1",
@@ -112314,7 +112324,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "even"
     },
     {
       "id": "ddb83b0a-9e87-45d4-abdb-33773dee2762",
@@ -112912,7 +112923,8 @@
       "cefr": "B2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "917d2e65-6e7f-4861-8de6-e55d47c6757e",
@@ -113418,7 +113430,8 @@
       "cefr": "A2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "a4b8adde-0406-43e9-80f3-494abb63b47a",
@@ -117707,7 +117720,8 @@
       "cefr": "B2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "otherwise"
     },
     {
       "id": "63743a18-4251-4a8b-a210-6f38df3de6c0",
@@ -120465,7 +120479,8 @@
       "context": "+ dative; often placed after its noun",
       "register": [
         "All"
-      ]
+      ],
+      "image": "according-to"
     },
     {
       "id": "5ba7635a-5254-427d-8a34-c4e7d4ac251d",
@@ -120498,7 +120513,8 @@
       "context": "+ dative; placed after its noun",
       "register": [
         "All"
-      ]
+      ],
+      "image": "according-to"
     },
     {
       "id": "0f1f75bf-2a83-44c5-afb4-e7cbe0a65620",
@@ -120553,7 +120569,8 @@
       "context": "+ accusative",
       "register": [
         "All"
-      ]
+      ],
+      "image": "for"
     },
     {
       "id": "b93d7e0b-eb47-4669-970e-cdfea7b91fb9",
@@ -120564,7 +120581,8 @@
       "context": "+ accusative; time",
       "register": [
         "All"
-      ]
+      ],
+      "image": "against"
     },
     {
       "id": "68cf0354-5e0e-41c1-a3f4-fd3eef6ba711",
@@ -120609,7 +120627,8 @@
       "context": "+ accusative",
       "register": [
         "All"
-      ]
+      ],
+      "image": "against"
     },
     {
       "id": "18165077-6013-4311-8ceb-6a12faa27f35",
@@ -120696,7 +120715,8 @@
       "context": "+ genitive",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "5c41acd9-2063-4c79-aef8-3b592ef0eaa6",
@@ -120839,7 +120859,8 @@
       "context": "+ genitive or dative; often no article (laut Bericht)",
       "register": [
         "All"
-      ]
+      ],
+      "image": "according-to"
     },
     {
       "id": "23c40872-e31e-418e-9905-5e6c55de8613",
@@ -121953,7 +121974,8 @@
       "cefr": "B2",
       "register": [
         "All"
-      ]
+      ],
+      "image": "otherwise"
     },
     {
       "id": "7e442239-b090-4b49-915c-65aebbe9e702",

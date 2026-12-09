@@ -2242,7 +2242,8 @@
       "ipa": "[poɾuɭ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "thing"
     },
     {
       "id": "356ccc2d-7a33-4f60-93eb-65cb0cfc0c14",
@@ -2533,7 +2534,8 @@
       "morphology": "மு (three) + பது (ten)",
       "register": [
         "All"
-      ]
+      ],
+      "image": "thirty"
     },
     {
       "id": "89eb38cd-a5a0-49a3-8e00-9121e4d7bba1",
@@ -2593,7 +2595,8 @@
       "grammar": "present: இருக்கிறேன் (I am); with dative it means \"have\": எனக்கு ஒரு தம்பி இருக்கிறான் (I have a younger brother)",
       "register": [
         "All"
-      ]
+      ],
+      "image": "be"
     },
     {
       "id": "7220f3b9-9e81-4a0f-91bf-f1b6ebcf5766",
@@ -4455,7 +4458,8 @@
       "grammar": "after the accusative: அதைப் பற்றி (about it)",
       "register": [
         "All"
-      ]
+      ],
+      "image": "about"
     },
     {
       "id": "4efe378a-4efc-450f-ad51-95421564731b",
@@ -5173,7 +5177,8 @@
       "notes": "உடம்பு சரியில்லை: I'm not well",
       "register": [
         "All"
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "4b788518-fbf5-4062-ba38-b9086a4855b1",
@@ -5361,7 +5366,8 @@
       "ipa": "[kirist̪umɐs]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "christmas"
     },
     {
       "id": "056269ed-4299-4072-aa46-9edace6e6384",
@@ -5721,7 +5727,8 @@
       "grammar": "past: திரும்பினேன்",
       "register": [
         "All"
-      ]
+      ],
+      "image": "back"
     },
     {
       "id": "31d674b2-7ce5-4288-9dc0-23f263b066e9",
@@ -6166,7 +6173,8 @@
       "ipa": "[ʋeɭijeː]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "b08a0b9f-9600-42b8-9b22-b64660561973",

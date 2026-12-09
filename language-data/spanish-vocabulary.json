@@ -332,7 +332,8 @@
       "context": "identity, origin, profession: soy profesor",
       "register": [
         "All"
-      ]
+      ],
+      "image": "be"
     },
     {
       "id": "5b07c684-42ad-4cbc-a36f-d5647e60a8a8",
@@ -596,7 +597,8 @@
       "ipa": "[meˈxoɾ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "better"
     },
     {
       "id": "9ded5e1a-8543-4162-ba99-b18cc7262566",
@@ -710,7 +712,8 @@
       "ipa": "[ˈasta]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "even"
     },
     {
       "id": "aca0a09c-35c2-4044-bcb4-ea7a1c918ea5",
@@ -758,7 +761,8 @@
       "context": "location and states: estoy en casa, estoy cansado",
       "register": [
         "All"
-      ]
+      ],
+      "image": "be"
     },
     {
       "id": "1aa2dea0-7be4-4890-9e0a-857b7ecde616",
@@ -964,7 +968,8 @@
       "ipa": "[ˈfweɾa]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "e9af9ffb-0113-4296-998b-30d2902d3148",
@@ -1184,7 +1189,7 @@
       "register": [
         "All"
       ],
-      "image": "matter"
+      "image": "thing"
     },
     {
       "id": "4201b6da-d0fe-4d56-936e-a31c64aecdf8",
@@ -1854,7 +1859,8 @@
       "ipa": "[ˈmjentɾas]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "meanwhile"
     },
     {
       "id": "b69f30ec-bc05-49bc-bf0b-e5d37cb27a80",
@@ -3066,7 +3072,8 @@
       "context": "the physical structure of a human or animal",
       "register": [
         "All"
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "5b4a4a9b-c310-4efd-9b5c-7f4a8fe2bb27",
@@ -3631,7 +3638,8 @@
       "ipa": "[simpleˈmente]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "simply"
     },
     {
       "id": "c5941667-249d-4b75-a845-c7d21baefba1",
@@ -7419,7 +7427,8 @@
       "context": "implying an extreme example in the case mentioned",
       "register": [
         "All"
-      ]
+      ],
+      "image": "even"
     },
     {
       "id": "a19ae5d7-7d48-4ae6-8802-75f1af2b55a8",
@@ -17387,7 +17396,8 @@
       "ipa": "[sonˈrisa]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "smile"
     },
     {
       "id": "bf8818b1-8ff5-4d2e-b63e-cf65d662838c",
@@ -20363,7 +20373,8 @@
       "ipa": "[eksteˈɾjoɾ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "f8067925-f7d5-46be-a97d-2cd2f79fdba2",
@@ -37614,7 +37625,8 @@
       "ipa": "[sonreˈiɾ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "smile"
     },
     {
       "id": "07a5d139-1432-456c-ba73-69d246aaefb2",
@@ -107848,7 +107860,8 @@
       "context": "para que: so that",
       "register": [
         "All"
-      ]
+      ],
+      "image": "for"
     },
     {
       "id": "5ddcdff9-7f7e-4370-af2b-e6058b7c86ec",

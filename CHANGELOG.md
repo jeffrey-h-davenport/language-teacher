@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.85.1 — 2026-12-09
+- Czech A1–A2 verbs: English for 745 past, conditional and present forms rewritten in 50 verbs. The old ones were built from whole dictionary glosses ("I walk, goed", "I stop, desist, ceased", "I would must, to have to"); now they read "I went", "I stopped", "I would have to"
+  - být: "I was / you were" (was "was/were" for every person); moci: "I could", "I would be able to"; bát se: "I was afraid"
+
+## 0.85.0 — 2026-12-09
+- 29 new Czech A1 words, each with a picture: greetings and courtesies (děkuji, dobrý den, na shledanou, prosím, není zač, jak se máš?, uvidíme se, haló), family and people (prarodič, sourozenec, pan), food (citron, hruška, těstoviny), free time and homework (volný čas, domácí úkol), small words (mezi, přes, kromě, nad, než, kolik, tyto, tamty, už ne, dvacet) and verbs (stát se, jít spát, vyzvednout)
+  - Nouns come with all their case forms and verbs with past and conditional forms (plus the present for jít spát)
+- Moved up to A1 with pictures: rodič "parent", nejdříve "first (of all)" and pero, now "pen; feather"
+- Czech jít: past and conditional pronunciations now show both forms, [ˈʃɛl/ʃla] (were run together)
+
+## 0.84.0 — 2026-12-09
+- 34 new pictures, so every Czech A1 word now has one: for, be, back, thing, body, better, best, whole, another, against, about, according to, further, outside, somewhere, somehow, otherwise, meanwhile, even, at last, all the time, simply, after all, what kind of, well/yeah, smile, thirty, Christmas, Prague, Bohemia, Germany, America, the Czech flag and "in Czech"
+- The new pictures also go to 117 matching words in Finnish, French, German, Greek, Spanish, Swedish and Tamil (outside, body, better, Christmas, smile, according to …); words glossed simply "thing" (chose, cosa, Ding, sak) now use the new "thing" picture instead of "matter"
+- 26 more Czech words linked to existing pictures, with glosses fixed where they hid the meaning: jazyk "language; tongue", štěstí "luck; happiness", salát "salad; lettuce", kalhoty "pants", bota "shoe; boot", kuře "chicken; chick"
+
+## 0.83.1 — 2026-12-09
+- Czech pictures: 902 more words now share pictures from the library (908 in all) (215 of 256 at A1, 146 at A2, the rest across B1–C2), matched by meaning and checked by hand; wrong-sense matches left out (pochod "march" is not the month, nábřeží is a river bank, not a money bank)
+- Czech odtud now means "from here" (was "from there")
+
 ## 0.83.0 — 2026-12-09
 - New language: Tamil, with 500 words (366 A1, 134 A2) in standard written Tamil
   - Bracketed IPA following Tamil's voicing rules: stops voiceless at the start of a word or doubled (அப்பா [ɐpːaː]), voiced between vowels and after nasals (மகன் [mɐɡɐn], பந்து [pɐn̪d̪ɯ]); retroflex ட ண ள ழ, the two r's (ர [ɾ], ற [r]), final -u as [ɯ]

@@ -1104,7 +1104,8 @@
           "form": "olisivat",
           "ipa": "[ˈo̞lisiʋɑt̪]"
         }
-      ]
+      ],
+      "image": "be"
     },
     {
       "id": "fcda2635-acb9-436f-bd61-7c8b98b30ed2",
@@ -2892,7 +2893,8 @@
       "ipa": "[ˈe̞de̞s]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "even"
     },
     {
       "id": "cb920fc7-41c2-423a-b37d-2dbb131c99a9",
@@ -10972,7 +10974,8 @@
       "ipa": "[ˈjo̞pɑ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "even"
     },
     {
       "id": "e3c96d2a-603d-4552-b1d3-d23120bbaf47",
@@ -14308,7 +14311,8 @@
       "grammar": "the comparative of hyvin, well",
       "register": [
         "All"
-      ]
+      ],
+      "image": "better"
     },
     {
       "id": "79d57ec8-1a54-4724-b73c-a8e4351f22fa",
@@ -15507,7 +15511,8 @@
       "ipa": "[ˈulko̞nɑ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "outside"
     },
     {
       "id": "48c9b3fd-9be4-4afd-ae95-5246413967b3",
@@ -24413,7 +24418,8 @@
       "ipa": "[ˈjo̞t̪e̞ŋkin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "somehow"
     },
     {
       "id": "2136cf27-ca2f-44d2-ab31-e6c6e1afb178",
@@ -30410,7 +30416,8 @@
       "ipa": "[ˈt̪o̞i̯sin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "otherwise"
     },
     {
       "id": "1ba0d79f-35e7-4adf-bdd0-0035a68e14c8",
@@ -31348,7 +31355,8 @@
           "form": "ruumiiksi",
           "ipa": "[ˈruːmiːksi]"
         }
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "3d26992b-03b6-4426-a3cb-a8135aa06c9c",
@@ -39804,7 +39812,8 @@
       "ipa": "[ˈjo̞nːe̞kin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "somewhere"
     },
     {
       "id": "78b1d787-f2ed-4693-9322-d22b70b4b5ec",
@@ -40313,7 +40322,8 @@
       "ipa": "[ˈʋihdo̞i̯n]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "c12c7204-7cbc-4c68-a054-87ca30f5b4df",
@@ -44106,7 +44116,8 @@
       "ipa": "[ˈʋiːme̞i̯n]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "7aaecd25-62ca-4e18-8ef2-04ace294458f",
@@ -44960,7 +44971,8 @@
       "ipa": "[ˈʋihdo̞i̯ŋkin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "3d2c3ed4-b57b-47e3-9b86-f3e929a702e9",
@@ -47440,7 +47452,8 @@
       "ipa": "[ˈsit̪ːe̞ŋkin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "after-all"
     },
     {
       "id": "6dbcd5fd-d3f7-4d58-9692-e0a85d8cf296",
@@ -49718,7 +49731,8 @@
       "ipa": "[ˈʋiːme̞i̯ŋkin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "471d61b8-c1a2-4f76-bc05-de70dc714548",
@@ -51448,7 +51462,8 @@
       "grammar": "the superlative of hyvin, well",
       "register": [
         "All"
-      ]
+      ],
+      "image": "best"
     },
     {
       "id": "f0e2f8b4-0e7f-49d9-9928-9a307bfac0af",
@@ -51975,7 +51990,8 @@
       "plural": "joulut",
       "register": [
         "All"
-      ]
+      ],
+      "image": "christmas"
     },
     {
       "id": "29b9fe1b-408d-4b2c-a1e5-9d1ed815bd2b",
@@ -57279,7 +57295,8 @@
       "ipa": "[ˈkɑu̯e̞mːɑs]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "further"
     },
     {
       "id": "d8870ddd-a273-46fd-9d15-0b40419d1215",
@@ -59444,7 +59461,8 @@
       "ipa": "[ˈlo̞pult̪ɑkin]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-last"
     },
     {
       "id": "f4f34e17-9fc5-4e31-8c15-62911149e002",
@@ -63294,7 +63312,8 @@
       "plural": "hymyt",
       "register": [
         "All"
-      ]
+      ],
+      "image": "smile"
     },
     {
       "id": "08836ff4-7bbb-4c85-b91f-630024ab9c64",
@@ -63471,7 +63490,8 @@
       "ipa": "[ˈmiŋkælɑi̯ne̞n]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "what-kind"
     },
     {
       "id": "3335cb9f-7ce5-4ec3-8098-376e7d3a5e9b",
@@ -63721,7 +63741,8 @@
       "ipa": "[ˈko̞ko̞nɑi̯ne̞n]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "whole"
     },
     {
       "id": "227ba6cf-c990-48f1-bb71-d9cea979de93",
@@ -65312,7 +65333,8 @@
       "ipa": "[ˈyksiŋke̞rt̪ɑi̯se̞st̪i]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "simply"
     },
     {
       "id": "9d87e229-9276-4a28-a04e-6970b9ccdd59",
@@ -74023,7 +74045,8 @@
       "ipa": "[ˈsit̪ːe̞ŋkæːn]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "after-all"
     },
     {
       "id": "047a6f5f-aa59-4f0f-9721-5b0c572135bf",
@@ -74598,7 +74621,8 @@
       "plural": "kehot",
       "register": [
         "All"
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "92472bab-57d1-449d-b1d8-aefe1f4e6384",
@@ -76373,7 +76397,8 @@
       "ipa": "[ˈmuːt̪o̞i̯n]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "otherwise"
     },
     {
       "id": "1be8125e-e008-4260-b035-79061983afbe",
@@ -83665,7 +83690,8 @@
       "ipa": "[ˈhymyi̯lːæ]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "smile"
     },
     {
       "id": "1e580a1d-0c13-4726-bcb5-ca06b0aeb29c",
@@ -87284,7 +87310,8 @@
       "plural": "vartalot",
       "register": [
         "All"
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "9f317cf9-c39d-45a7-afe2-20ff71904ab7",
@@ -93766,7 +93793,8 @@
       "plural": "kropat",
       "register": [
         "All"
-      ]
+      ],
+      "image": "body"
     },
     {
       "id": "cd4781f6-cada-432d-93c3-757c4e48759b",
@@ -95945,7 +95973,8 @@
       "ipa": "[ˈyht̪e̞næːn]",
       "register": [
         "All"
-      ]
+      ],
+      "image": "all-the-time"
     },
     {
       "id": "9b414641-ad47-454d-b90f-49af74460448",
@@ -133842,7 +133871,8 @@
         "arkikieli",
         "slangi",
         "alatyyli"
-      ]
+      ],
+      "image": "thing"
     },
     {
       "id": "bbaf96f7-2fd1-4181-a857-890517e8b4ac",
@@ -141380,7 +141410,8 @@
       "grammar": "follows the partitive",
       "register": [
         "All"
-      ]
+      ],
+      "image": "against"
     },
     {
       "id": "654d9bae-f97a-48d5-afbe-f9b4740b9bb1",
