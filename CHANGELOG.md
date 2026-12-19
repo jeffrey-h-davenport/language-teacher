@@ -1,5 +1,113 @@
 # Changelog
 
+## 0.97.0 — 2026-12-19
+- German pronunciation: all 5,141 C2 entries now have bracketed IPA, so every German entry has one; separable and inseparable homographs get their own stress (umfassen "clasp" [ʔʊmˈfasn̩] vs. "change grip" [ˈʔʊmˌfasn̩]; likewise umstellen, umbauen, umschreiben, unterziehen, unterstellen, unterbreiten, überziehen, überstehen), and die Promotion "doctorate" [pʁomoˈtsi̯oːn] vs. "promo" [pʁoˈmoːʃn̩]
+
+## 0.96.0 — 2026-12-19
+- German pronunciation: all 1,704 C1 entries now have bracketed IPA, with the same conventions as A1–B2; homographs get their own pronunciation (das Lob [loːp] vs. the tennis lob [lɔp]; übergehen "ignore" [ˌʔyːbɐˈɡeːən] vs. "change" [ˈʔyːbɐˌɡeːən]; durchbrechen and durchdringen separable vs. inseparable)
+
+## 0.95.0 — 2026-12-19
+- German pronunciation: all 1,011 B2 entries now have bracketed IPA, with the same conventions as A1–B1 (das Model [ˈmɔdl̩] vs. der Model [ˈmoːdl̩])
+
+## 0.94.1 — 2026-12-19
+- German Umgebung is "area, vicinity" (a town, a city; was "ambience"), plus new "surroundings, environment" (a new, a quiet; B1)
+- German der Bauer "hick, boor" is salopp at B2; new der Bauer "pawn" (chess, B2); das Bauer "birdcage" and das Fall "hoisting rope" moved to C2
+- German der Tor "fool" moved to C2; new das Tor "goal" (soccer, B1)
+- German die See "sea" now shows the sea picture
+
+## 0.94.0 — 2026-12-19
+- German pronunciation: all 1,817 B1 entries now have bracketed IPA, with the same conventions as A1 and A2; homographs get their own pronunciation (die Gang [ɡɛŋ] vs. der Gang [ɡaŋ]; überholen, übergeben and umgehen separable vs. inseparable)
+
+## 0.93.2 — 2026-12-19
+- German Beförderung is "transportation" (passengers, goods; was "carriage"), plus new "promotion" (at work, B1); befördern is "transport, carry" at B2 (was "bring", C1), plus new "promote" (at work, B1)
+- German Transport is "transportation" (was "carriage")
+- German Förderung is "support, encouragement" (was "conveyance"), plus new "funding" (B2) and "extraction" (coal, oil; C1); fördern is "support, encourage" (was "advance"), plus new "mine, extract" (C1)
+
+## 0.93.1 — 2026-12-19
+- German einschlagen now has one entry per sense: "take" (a path, a direction; was "take, go in"), "smash, break" (a window, a door), "drive in, hammer in" (a nail), "strike, hit" (lightning, a bomb), "turn" (the steering wheel), "beat, pound" (auf jemanden), and "be a hit" (umgangssprachlich; was "be well received")
+
+## 0.93.0 — 2026-12-19
+- German pronunciation: all 836 A2 entries now have bracketed IPA, with the same conventions as A1; homographs get their own pronunciation (die Band [bɛnt] vs. das Band [bant], übersetzen "translate" [ˌʔyːbɐˈzɛtsn̩] vs. "carry over" [ˈʔyːbɐˌzɛtsn̩])
+- German A1 IPA: 16 entries now mark aspiration consistently (Polizei [pʰoliˈtsaɪ̯], Eltern [ˈʔɛltʰɐn], Zeitung [ˈtsaɪ̯tʰʊŋ])
+
+## 0.92.0 — 2026-12-19
+- German pronunciation: all 613 A1 entries now have bracketed IPA (standard German of Germany), with aspiration (Tag [tʰaːk]), glottal stops (Abend [ˈʔaːbn̩t]), vocalized r (Tür [tʰyːɐ̯]) and syllabic endings (haben [ˈhaːbn̩]) marked
+
+## 0.91.1 — 2026-12-19
+- German zuerst and zunächst now have one entry per sense: both have "first, to start with" (zuerst …, dann …) and "at first, initially"; only zuerst has "first" (before anyone else); only zunächst has "for the time being, for now"
+
+## 0.91.0 — 2026-12-19
+- Quiz: a word is no longer offered as a wrong answer when its meaning shares any sense with the right answer's (zunächst "at first, initially" next to zuerst "first, at first"), in all languages and both directions
+- German: removed zunächst einmal "to begin with", which only repeated zunächst; zuerst is now "first, at first" and zunächst "at first, initially"
+
+## 0.90.8 — 2026-12-19
+- German die Police is now "insurance policy" at C1 (was "policy", B2); die Politik is "politics, policy" (was "policy")
+- German die Versicherung is now "insurance" (was "affirmation"); die Richtlinie is "guideline" at B2 (was "directive", C2)
+
+## 0.90.7 — 2026-12-19
+- New German word: sich quälen "struggle" (B2)
+
+## 0.90.6 — 2026-12-19
+- German quälen is now "torment, torture" (was "harry")
+
+## 0.90.5 — 2026-12-19
+- German aufstellen is now "set up, put up" at B1 (was "deploy", B2); removed das Aufstellen "erection", which only repeated the verb
+- German die Aufstellung is now "lineup" (a team), with a new entry "list, breakdown" (costs)
+
+## 0.90.4 — 2026-12-19
+- German der Orden is now "medal, decoration" (an honor) at C1, with a new entry "religious order" (C1)
+- German die Auszeichnung is now "award, honor" at B2 (was "accolade", C1); die Medaille and die Dekoration moved to B1
+
+## 0.90.3 — 2026-12-19
+- German auftragen "serve" (food) is now C1 and marked formal; new entry auftragen "instruct, tell" (jemandem etwas, C1)
+- German der Auftrag is now "order, assignment" (was "application"); servieren moved from B2 to B1
+
+## 0.90.2 — 2026-12-19
+- German das Verfahren is now "procedure, process" (was "action"), with a new entry "proceedings" (legal)
+- German der Prozess is now "process" (was "lawsuit"), with a new entry "trial" (court)
+- New German word: sich verfahren "get lost" (driving, B1)
+
+## 0.90.1 — 2026-12-19
+- German die Flagge is now "flag" (a country, a ship) at B1 (was "colors", B2); die Fahne is "flag, banner" at B1 (was C1)
+
+## 0.90.0 — 2026-12-19
+- German meanings checked for obscure, archaic and garbled English: 328 entries fixed, mostly common words whose everyday meaning was missing or replaced by a rare word
+  - Wrong meanings: Schlaf "sleep" (was "eye boogers"), Brücke "bridge" (was "backbend"), Ente "duck" (was "canard"), Nest "nest" (was "hicksville"), Reifen "tire" (was "bangle"), Stempel "stamp" (was "pistil"), Flüchtling "refugee" (was "flibbertigibbet"), Italienisch and Spanisch "Italian"/"Spanish" (were chess openings), Mönch "monk", Kaiser "emperor", Mücke "mosquito", Drachen "kite", Roller "scooter", Urwald "jungle"
+  - Garbled or invented words: Schuss "shot" (was "gunshoot"), überleben "survive" (was "overlive"), Augenblick "moment" (was "eyeblink"), bemerkenswert "remarkable" (was "markworthy")
+  - Archaic or rare English replaced with everyday words: folgen "follow" (was "ensue"), landen "land" (was "alight"), Vormittag "morning" (was "forenoon", now A1), fleißig "hardworking" (was "assiduous"), witzig "funny" (was "facetious"), Mitbewohner "roommate" (was "flatmate")
+  - somit is now the adverb "thus, therefore" (was a noun "somite"); umschreiben "circumscribe" is now "paraphrase"
+- Removed 6 junk entries: Wetter "bettor", Schock "threescore", Wende "Sorb", Kran "kran", Bernd "an anon", and a duplicate Lift
+
+## 0.89.5 — 2026-12-19
+- German begeben "betake" is now sich begeben "proceed, go", marked formal (gehoben)
+
+## 0.89.4 — 2026-12-19
+- German die Spitze "tip, point, top" has the context "a pencil, a mountain" (was an explanation about hair ends); Spitze "cutting remark" is now "dig, jab" (a remark) at C1
+- New German word: Spitze! "great!" (colloquial, B1)
+- German spitz is now "pointed, sharp" (was "acute"), and der Gipfel is "summit, peak" at B1 (was C1)
+
+## 0.89.3 — 2026-12-19
+- Redrew the kitchen picture as a row of refrigerator, sink and stove (it showed only a stove)
+
+## 0.89.2 — 2026-12-19
+- German verb meanings no longer start with "to" (76 entries: "to do, to make" is now "do, make"), matching the rest of the German list; gefallen is "please, appeal to" so it isn't confused with bitte "please"
+
+## 0.89.1 — 2026-12-19
+- New "drive" picture (a moving car with a driver at the wheel) for the drive / go-by-vehicle verbs: German fahren, Swedish åka and köra, Czech jet and řídit, French conduire, Spanish conducir, Finnish ajaa, Greek οδηγώ, Tamil ஓட்டு (fahren, åka and jet used the walking "go" picture before)
+- German mitfahren is now "ride along, get a ride" (was "drive")
+
+## 0.89.0 — 2026-12-19
+- German junk glosses fixed: Tierarzt "veterinarian, vet" (was "VS"), Kapitän "captain", Leder "leather" (was "football"), Web "web" (was "W3"), Geldautomat "ATM" (was "ABM"), Beamer "projector", Netzteil "power supply", Betriebssystem "operating system", Rollenspiel "role-playing game", Übernachtung "overnight stay"; removed a junk entry "RUF"
+- German wrong meanings fixed: verletzen "injure, hurt" (was "bruise"), bemerken "notice" (was "comment"), funktionieren "work", alltäglich "everyday", aufteilen "divide, split up", vermehren "increase, multiply", färben "dye", Farbton "shade, hue"
+- German glosses now use American English throughout: about 60 spellings and words changed (neighbor, color, organization, license, defense, jewelry, aluminum; sidewalk, truck, elevator, cookie, parking lot, vacation, soccer, fall)
+- German levels: Erwachsener "adult" A2, funktionieren A2, Parkplatz A2, Tierarzt B1, Schildkröte "turtle, tortoise" B1, Lastwagen B1, Leder B1; the literary verb erwachsen "arise" C2
+- German Ferien "vacation" has the context "school" (Urlaub is the general word), and übertragen "figurative" has the context "im übertragenen Sinn"
+
+## 0.88.8 — 2026-12-19
+- German übertragen is now "transfer" (was "infect"), with new entries "broadcast" (live) and "transmit" (a disease)
+- German die Übertragung is now "broadcast, transmission" at B2 (was a junk gloss)
+- German anstecken is now "pin on" (a badge, C1), with a new entry "infect" (jemanden, B1)
+
 ## 0.88.7 — 2026-12-19
 - German der Rettungswagen "ambulance" moved from C2 to B1
 

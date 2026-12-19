@@ -987,8 +987,15 @@ function makeQuestion(word, { showNative = Math.random() < 0.5 } = {}) {
   // With a picture as the question, another word drawn with the same
   // picture would also be a right answer. So would another sense of the same
   // word (Czech šaty "dress" and šaty "clothes"), or another word with the
-  // same meaning when the meaning is the question.
-  const usable = w => (!pictureprompt || w.image !== word.image) && prompt(w) !== prompt(word)
+  // same meaning when the meaning is the question. Meanings clash if they
+  // share any one sense: German zunächst "at first, initially" can't be a
+  // wrong answer next to zuerst "first, at first", in either direction.
+  const senses = w => new Set(String(w.english).toLowerCase().split(/[,;]\s*/)
+    .map(s => s.replace(/\([^)]*\)/g, '').replace(/^to /, '').trim()).filter(Boolean))
+  const wordSenses = senses(word)
+  const sharesSense = w => [...senses(w)].some(s => wordSenses.has(s))
+  const usable = w => (!pictureprompt || w.image !== word.image) &&
+    prompt(w) !== prompt(word) && !sharesSense(w)
 
   // A declined or conjugated form is quizzed against the other forms of the
   // same word, so the question tests the ending, not the vocabulary. There

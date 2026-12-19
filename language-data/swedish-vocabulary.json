@@ -2483,7 +2483,7 @@
       "register": [
         "All"
       ],
-      "image": "go"
+      "image": "drive"
     },
     {
       "id": "db2751f4-7b71-406a-b89b-5d1d30f82ca0",
@@ -4885,7 +4885,8 @@
       "context": "(of) a (motorized) vehicle",
       "register": [
         "All"
-      ]
+      ],
+      "image": "drive"
     },
     {
       "id": "5d37ff0f-ac7e-495f-abef-8d23d17d779b",
