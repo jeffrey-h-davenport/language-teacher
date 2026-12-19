@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path class="pic-accent-line" d="M44 58L62 14M60 58L42 16" stroke-width="8"/>
-  <rect x="32" y="54" width="38" height="34" rx="9" fill="var(--surface, #fff)"/>
-  <path d="M42 62v8M52 62v8M62 62v8" stroke-width="2.5"/>
-  <path d="M32 72c-8 0-10-10-4-12" stroke-width="3"/>
-  <path d="M74 20l4 6M82 30l5 2M22 26l-3 6" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(39 72) rotate(-55)"><rect x="-4" y="-24" width="8" height="28" rx="4" fill="var(--surface, #fff)"/></g>
+  <g transform="translate(57 62) rotate(2)"><rect x="-3.5" y="-42" width="7" height="46" rx="3.5" fill="var(--surface, #fff)"/></g>
+  <g transform="translate(63.5 63) rotate(8)"><rect x="-3.5" y="-32" width="7" height="36" rx="3.5" fill="var(--surface, #fff)"/></g>
+  <g transform="translate(38 62) rotate(14)"><rect class="pic-accent-soft" x="-3.5" y="-44" width="7" height="48" rx="3.5"/></g>
+  <g transform="translate(49 62) rotate(-20)"><rect class="pic-accent" x="-3.5" y="-46" width="7" height="50" rx="3.5"/></g>
+  <path d="M35 60V80c0 5 3 9 7 10V100M67 60V80c0 5-3 9-7 10V100" fill="var(--surface, #fff)"/>
+  <path d="M36.2 56h29.6v24h-29.6z" fill="var(--surface, #fff)" stroke="none"/>
+  <g transform="translate(39 72) rotate(-55)"><rect x="-2.8" y="-18" width="5.6" height="26" fill="var(--surface, #fff)" stroke="none"/></g>
+  <path d="M14 30l6 4M12 44h7M88 30l-6 4M90 44h-7"/>
 </svg>

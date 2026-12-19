@@ -32606,6 +32606,18 @@
       ]
     },
     {
+      "id": "d9e6d8ac-5a6c-4360-8166-a0493a38b2dd",
+      "part-of-speech": "verb",
+      "english": "to turn on",
+      "french": "allumer",
+      "cefr": "A2",
+      "ipa": "/a.ly.me/",
+      "context": "a light, a device",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "1c0c3f06-4e88-41fb-9654-e3bcb03ebee0",
       "part-of-speech": "verb",
       "english": "to rent",
@@ -118597,10 +118609,23 @@
     {
       "id": "5e5835df-ee8f-4fda-8897-53e7cefbfaec",
       "part-of-speech": "verb",
-      "english": "to come on, to light up",
+      "english": "to turn on (by itself)",
       "french": "s'allumer",
       "cefr": "B1",
       "ipa": "/sa.ly.me/",
+      "context": "a light, a screen",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "89816ccf-caa2-4c1a-9929-22b04e9a728e",
+      "part-of-speech": "verb",
+      "english": "to turn off (by itself)",
+      "french": "s'éteindre",
+      "cefr": "B1",
+      "ipa": "/se.tɛ̃dʁ/",
+      "context": "a light, a screen",
       "register": [
         "All"
       ]

@@ -156,13 +156,24 @@
     {
       "id": "8567d356-62fc-4e64-8d4a-e0168893b664",
       "part-of-speech": "adjective",
-      "english": "big, large; tall",
+      "english": "big, large",
       "german": "groß",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "big"
+    },
+    {
+      "id": "5ff54a2b-254f-4a50-8c4c-ee60d396f177",
+      "part-of-speech": "adjective",
+      "english": "tall",
+      "german": "groß",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "tall"
     },
     {
       "id": "5c96d77d-11ef-453e-875b-ecaa36e7b71a",
@@ -189,13 +200,24 @@
     {
       "id": "b8d6f80f-e991-48a7-8607-7ba77d0a86e0",
       "part-of-speech": "verb",
-      "english": "let; leave",
+      "english": "leave (behind)",
       "german": "lassen",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "leave-behind"
+    },
+    {
+      "id": "9212f9da-2be1-4835-9b27-dc671181e9ef",
+      "part-of-speech": "verb",
+      "english": "let",
+      "german": "lassen",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "allow"
     },
     {
       "id": "37051752-093c-437d-a6d0-e8567e9d425f",
@@ -462,7 +484,7 @@
     {
       "id": "bdd5d271-5056-4039-a074-3bad6bd5b75b",
       "part-of-speech": "noun",
-      "english": "work; job",
+      "english": "work, job",
       "german": "Arbeit",
       "gender": "feminine",
       "plural": "Arbeiten",
@@ -588,7 +610,7 @@
     {
       "id": "7ab61191-21e7-4899-8b6f-2d4de7cb177d",
       "part-of-speech": "noun",
-      "english": "clock, watch; o'clock",
+      "english": "clock, watch",
       "german": "Uhr",
       "gender": "feminine",
       "plural": "Uhren",
@@ -599,9 +621,22 @@
       "image": "clock"
     },
     {
+      "id": "89f6d710-e1d6-4621-bf36-703df129c792",
+      "part-of-speech": "noun",
+      "english": "o'clock",
+      "german": "Uhr",
+      "gender": "feminine",
+      "plural": "Uhren",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "oclock"
+    },
+    {
       "id": "55ec6d56-fa11-4604-b47b-b0871b4d4f80",
       "part-of-speech": "noun",
-      "english": "woman; wife; Mrs.",
+      "english": "woman",
       "german": "Frau",
       "gender": "feminine",
       "plural": "Frauen",
@@ -610,6 +645,32 @@
         "All"
       ],
       "image": "woman"
+    },
+    {
+      "id": "3d7f7593-6b70-488f-bfa0-c6eb327cb136",
+      "part-of-speech": "noun",
+      "english": "wife",
+      "german": "Frau",
+      "gender": "feminine",
+      "plural": "Frauen",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "wife"
+    },
+    {
+      "id": "3da8d672-2432-4c6d-9708-c316dfeb14a8",
+      "part-of-speech": "noun",
+      "english": "Mrs.",
+      "german": "Frau",
+      "gender": "feminine",
+      "plural": "Frauen",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "mrs"
     },
     {
       "id": "8def62b9-281b-4cbd-9aa9-dcc2a6889c85",
@@ -1045,7 +1106,17 @@
     {
       "id": "4728fa39-9ed4-48d3-8337-17ed50090be3",
       "part-of-speech": "verb",
-      "english": "to hold; to stop",
+      "english": "to hold",
+      "german": "halten",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1df4a711-1072-420b-88d1-2562b01fd843",
+      "part-of-speech": "verb",
+      "english": "to stop",
       "german": "halten",
       "cefr": "A2",
       "register": [
@@ -1388,13 +1459,24 @@
     {
       "id": "37d0a050-ca67-4a13-ab99-1865be5ad660",
       "part-of-speech": "adjective",
-      "english": "whole; quite",
+      "english": "whole",
       "german": "ganz",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "all"
+    },
+    {
+      "id": "69ac4cba-61b4-4a8c-b78b-8dd11af2a9fb",
+      "part-of-speech": "adjective",
+      "english": "quite",
+      "german": "ganz",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "quite"
     },
     {
       "id": "d23d004f-78d7-4670-b5f0-48a541aae429",
@@ -1484,7 +1566,7 @@
     {
       "id": "f2511f2b-c89a-445c-843f-74323e858f28",
       "part-of-speech": "noun",
-      "english": "square; seat; room",
+      "english": "place, spot",
       "german": "Platz",
       "gender": "masculine",
       "plural": "Plätze",
@@ -1493,6 +1575,43 @@
         "All"
       ],
       "image": "place"
+    },
+    {
+      "id": "1aceccb8-b8a5-448d-bda5-f9142e7af7f8",
+      "part-of-speech": "noun",
+      "english": "square",
+      "german": "Platz",
+      "gender": "masculine",
+      "plural": "Plätze",
+      "cefr": "A2",
+      "context": "in a town",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2726b6fd-d14c-4f2d-ba4e-fa1ccfecf4bc",
+      "part-of-speech": "noun",
+      "english": "seat",
+      "german": "Platz",
+      "gender": "masculine",
+      "plural": "Plätze",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "de1cba07-0336-4297-bd00-f2641175a1bb",
+      "part-of-speech": "noun",
+      "english": "room, space",
+      "german": "Platz",
+      "gender": "masculine",
+      "plural": "Plätze",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "b4410512-df50-4407-ba7d-f84499f386a2",
@@ -1685,7 +1804,7 @@
     {
       "id": "78ec6857-2d98-45dd-838c-8ff8bba6aba0",
       "part-of-speech": "noun",
-      "english": "story; history",
+      "english": "story",
       "german": "Geschichte",
       "gender": "feminine",
       "plural": "Geschichten",
@@ -1694,6 +1813,18 @@
         "All"
       ],
       "image": "story"
+    },
+    {
+      "id": "b29a73d1-6e1d-4922-8786-3862345f9345",
+      "part-of-speech": "noun",
+      "english": "history",
+      "german": "Geschichte",
+      "gender": "feminine",
+      "plural": "Geschichten",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "acd89186-8fa0-4328-a910-296dc459ef6e",
@@ -1799,7 +1930,19 @@
     {
       "id": "7bbd7ce7-f207-4395-98f3-058384d21c02",
       "part-of-speech": "noun",
-      "english": "job, position; place",
+      "english": "job, position",
+      "german": "Stelle",
+      "gender": "feminine",
+      "plural": "Stellen",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e3e09086-d5e7-44f2-a7d3-6f516a07ffc3",
+      "part-of-speech": "noun",
+      "english": "place, spot",
       "german": "Stelle",
       "gender": "feminine",
       "plural": "Stellen",
@@ -1929,13 +2072,23 @@
     {
       "id": "d7417243-07b8-4624-9c3b-63f11a1b5752",
       "part-of-speech": "verb",
-      "english": "to manage, to get done; to create",
+      "english": "to manage, to get done",
       "german": "schaffen",
       "cefr": "A2",
       "register": [
         "All"
       ],
       "image": "attain"
+    },
+    {
+      "id": "b4411049-6450-4afc-b390-1a8c8512c680",
+      "part-of-speech": "verb",
+      "english": "to create",
+      "german": "schaffen",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "9c6753dd-79b9-4a78-845f-ebb937e40945",
@@ -1972,7 +2125,7 @@
     {
       "id": "a2101fdd-57a8-4e84-8392-993209835a94",
       "part-of-speech": "noun",
-      "english": "man; husband",
+      "english": "man",
       "german": "Mann",
       "gender": "masculine",
       "plural": "Männer",
@@ -1981,6 +2134,19 @@
         "All"
       ],
       "image": "man"
+    },
+    {
+      "id": "bca276a9-78b1-4058-92ca-89bc0b96f855",
+      "part-of-speech": "noun",
+      "english": "husband",
+      "german": "Mann",
+      "gender": "masculine",
+      "plural": "Männer",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "husband"
     },
     {
       "id": "f9140aab-57d5-40b0-bf7c-8d4023dacdc3",
@@ -2016,7 +2182,19 @@
     {
       "id": "9e92e6a7-d3c4-44bd-99f8-313208a7073b",
       "part-of-speech": "noun",
-      "english": "room; space",
+      "english": "room",
+      "german": "Raum",
+      "gender": "masculine",
+      "plural": "Räume",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "60ba67b1-9636-4c62-a93f-ecf01fdb5c9c",
+      "part-of-speech": "noun",
+      "english": "space",
       "german": "Raum",
       "gender": "masculine",
       "plural": "Räume",
@@ -2304,13 +2482,25 @@
     {
       "id": "80a47be3-49c4-4c3d-a98d-563d1744557b",
       "part-of-speech": "adjective",
-      "english": "easy; light",
+      "english": "easy",
       "german": "leicht",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "easy"
+    },
+    {
+      "id": "744de24c-41db-4c9b-b65f-433165953ddc",
+      "part-of-speech": "adjective",
+      "english": "light",
+      "german": "leicht",
+      "cefr": "A1",
+      "context": "not heavy",
+      "register": [
+        "All"
+      ],
+      "image": "light"
     },
     {
       "id": "12debb81-7d42-4bc5-86e7-74cbe30491e2",
@@ -2364,13 +2554,24 @@
     {
       "id": "b69e24a1-17da-4bbf-bcc1-6f3a308f2d83",
       "part-of-speech": "adjective",
-      "english": "sure, certain; safe",
+      "english": "sure, certain",
       "german": "sicher",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "certainly"
+    },
+    {
+      "id": "1615749c-a5a9-4071-bf17-f2c486752e1b",
+      "part-of-speech": "adjective",
+      "english": "safe",
+      "german": "sicher",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "safe"
     },
     {
       "id": "37a07d5c-a48c-49f5-bc0f-53101d35e44d",
@@ -2510,13 +2711,24 @@
     {
       "id": "1eecda14-b729-4c70-9e37-c5e4bb0c6fa8",
       "part-of-speech": "verb",
-      "english": "carry; wear",
+      "english": "carry",
       "german": "tragen",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "carry"
+    },
+    {
+      "id": "44343e0a-6653-44cf-bef8-3c09eae1bc46",
+      "part-of-speech": "verb",
+      "english": "wear",
+      "german": "tragen",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "wear"
     },
     {
       "id": "3d566f6f-51e6-4df8-85f0-3726fef38f2c",
@@ -3470,13 +3682,24 @@
     {
       "id": "936badd1-27ab-479d-b0a1-2aa79f6b6cc8",
       "part-of-speech": "adjective",
-      "english": "heavy; difficult",
+      "english": "difficult",
       "german": "schwer",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "difficult"
+    },
+    {
+      "id": "d79de1ff-89c1-4d30-8d8b-a8711277c705",
+      "part-of-speech": "adjective",
+      "english": "heavy",
+      "german": "schwer",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "heavy"
     },
     {
       "id": "04d5fe40-4c9a-467f-b23a-c148cda60a05",
@@ -4064,7 +4287,7 @@
     {
       "id": "17965aab-4250-41d6-9dfd-ccf678b6d1e6",
       "part-of-speech": "noun",
-      "english": "friend; boyfriend",
+      "english": "friend",
       "german": "Freund",
       "gender": "masculine",
       "plural": "Freunde",
@@ -4073,6 +4296,19 @@
         "All"
       ],
       "image": "friend"
+    },
+    {
+      "id": "eba32c26-4850-4256-a682-becade6ed4f8",
+      "part-of-speech": "noun",
+      "english": "boyfriend",
+      "german": "Freund",
+      "gender": "masculine",
+      "plural": "Freunde",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "boyfriend"
     },
     {
       "id": "fd67b942-4067-491d-a5e0-33d1136c951c",
@@ -4442,13 +4678,24 @@
     {
       "id": "647e41ad-1778-4a13-8287-c56fc295ec38",
       "part-of-speech": "adjective",
-      "english": "same; right away",
+      "english": "same",
       "german": "gleich",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "same"
+    },
+    {
+      "id": "8e90efbc-9f53-4ed8-877a-23cffc14c27f",
+      "part-of-speech": "adjective",
+      "english": "right away",
+      "german": "gleich",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "right-away"
     },
     {
       "id": "2c9d8eb0-0015-4873-9bd9-31d2e7a95f4c",
@@ -4699,7 +4946,7 @@
     {
       "id": "afe2ceb9-46dc-4b7d-91e5-98587ed5c242",
       "part-of-speech": "noun",
-      "english": "Mr.; gentleman",
+      "english": "Mr., gentleman",
       "german": "Herr",
       "gender": "masculine",
       "plural": "Herren",
@@ -5974,7 +6221,17 @@
     {
       "id": "35563294-1bfe-44c1-9e2e-e9d736bb9976",
       "part-of-speech": "verb",
-      "english": "to shine; to seem",
+      "english": "to shine",
+      "german": "scheinen",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0cf3fbb7-45ff-4634-9e23-fd0c9bf557c2",
+      "part-of-speech": "verb",
+      "english": "to seem",
       "german": "scheinen",
       "cefr": "A2",
       "register": [
@@ -6723,9 +6980,10 @@
     {
       "id": "8c2da3a3-cb0a-4635-a916-becbc248a2c8",
       "part-of-speech": "verb",
-      "english": "economise",
+      "english": "save",
       "german": "sparen",
       "cefr": "A2",
+      "context": "money",
       "register": [
         "All"
       ]
@@ -7753,7 +8011,7 @@
     {
       "id": "2107c5a7-1e52-4e84-922f-5c9d21fb351e",
       "part-of-speech": "noun",
-      "english": "ticket; card; map",
+      "english": "card",
       "german": "Karte",
       "gender": "feminine",
       "plural": "Karten",
@@ -7762,6 +8020,32 @@
         "All"
       ],
       "image": "card"
+    },
+    {
+      "id": "549df4e1-786f-490e-98c2-98061ca05371",
+      "part-of-speech": "noun",
+      "english": "ticket",
+      "german": "Karte",
+      "gender": "feminine",
+      "plural": "Karten",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "ticket"
+    },
+    {
+      "id": "e437e715-7646-402a-b0da-0640daef975a",
+      "part-of-speech": "noun",
+      "english": "map",
+      "german": "Karte",
+      "gender": "feminine",
+      "plural": "Karten",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "map"
     },
     {
       "id": "59c4ce90-f50e-4754-92a8-3813c9745746",
@@ -7835,7 +8119,7 @@
     {
       "id": "dda4d8a1-abc1-4ea6-a3be-5c9b6bc467ef",
       "part-of-speech": "noun",
-      "english": "message; news",
+      "english": "message",
       "german": "Nachricht",
       "gender": "feminine",
       "plural": "Nachrichten",
@@ -7844,6 +8128,18 @@
         "All"
       ],
       "image": "message"
+    },
+    {
+      "id": "9b1770e2-bb45-42a3-96eb-692126f520f0",
+      "part-of-speech": "noun",
+      "english": "news",
+      "german": "Nachricht",
+      "gender": "feminine",
+      "plural": "Nachrichten",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "533c73df-e072-46a5-95e9-0649e9d0356e",
@@ -8464,6 +8760,7 @@
       "english": "save",
       "german": "speichern",
       "cefr": "A2",
+      "context": "a file",
       "register": [
         "All"
       ]
@@ -8553,7 +8850,7 @@
     {
       "id": "a48cbff9-b6ca-4bdd-a049-05210ccb2e9e",
       "part-of-speech": "noun",
-      "english": "band",
+      "english": "ribbon, tape",
       "german": "Band",
       "gender": "neuter",
       "plural": "Bänder",
@@ -8565,7 +8862,7 @@
     {
       "id": "22ecf2d1-d7d7-44e7-882c-a01aac371dcb",
       "part-of-speech": "noun",
-      "english": "tome",
+      "english": "volume (book)",
       "german": "Band",
       "gender": "masculine",
       "plural": "Bände",
@@ -8577,7 +8874,7 @@
     {
       "id": "aeb747cb-82af-4e18-9547-23e7b8c624c4",
       "part-of-speech": "noun",
-      "english": "band",
+      "english": "band (music)",
       "german": "Band",
       "gender": "feminine",
       "plural": "Bands",
@@ -8996,9 +9293,20 @@
     {
       "id": "bf382d2e-5029-4739-ad12-39151d6cb7c7",
       "part-of-speech": "verb",
-      "english": "to load; to charge",
+      "english": "to load",
       "german": "laden",
       "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d1b6bb7a-e164-4626-8780-9700f579ee3f",
+      "part-of-speech": "verb",
+      "english": "to charge",
+      "german": "laden",
+      "cefr": "B1",
+      "context": "a battery",
       "register": [
         "All"
       ]
@@ -10111,7 +10419,7 @@
     {
       "id": "09d6efc2-27e4-4c52-b63c-3aa9bc034d04",
       "part-of-speech": "noun",
-      "english": "affiliate",
+      "english": "relative, family member",
       "german": "Angehöriger",
       "gender": "masculine",
       "plural": "Angehörige",
@@ -10256,7 +10564,19 @@
     {
       "id": "d382c2cb-0892-4f9a-bd2c-67392602584f",
       "part-of-speech": "noun",
-      "english": "store; business",
+      "english": "store",
+      "german": "Geschäft",
+      "gender": "neuter",
+      "plural": "Geschäfte",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "78639daf-d870-43af-857a-b8af99368258",
+      "part-of-speech": "noun",
+      "english": "business",
       "german": "Geschäft",
       "gender": "neuter",
       "plural": "Geschäfte",
@@ -11487,11 +11807,23 @@
     {
       "id": "5986d2d7-682c-4e31-9cb1-a68aabbdeadc",
       "part-of-speech": "noun",
-      "english": "act of calculation",
+      "english": "bill, check",
       "german": "Rechnung",
       "gender": "feminine",
       "plural": "Rechnungen",
       "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "bb248617-c71f-431e-9cf3-912d741bb1ac",
+      "part-of-speech": "noun",
+      "english": "calculation",
+      "german": "Rechnung",
+      "gender": "feminine",
+      "plural": "Rechnungen",
+      "cefr": "B2",
       "register": [
         "All"
       ]
@@ -11653,7 +11985,7 @@
     {
       "id": "78f82134-9653-44a8-932d-cdc7bd126475",
       "part-of-speech": "noun",
-      "english": "luck; happiness",
+      "english": "luck",
       "german": "Glück",
       "gender": "neuter",
       "cefr": "A2",
@@ -11661,6 +11993,17 @@
         "All"
       ],
       "image": "luck"
+    },
+    {
+      "id": "8d7714ba-e2af-4a00-b760-0f7172a3d7b5",
+      "part-of-speech": "noun",
+      "english": "happiness",
+      "german": "Glück",
+      "gender": "neuter",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "d2e7d538-79a7-42e7-a971-6a0ae65ecbae",
@@ -12063,7 +12406,7 @@
     {
       "id": "4c0af182-3cc9-47b1-8cf5-292f995882aa",
       "part-of-speech": "noun",
-      "english": "acting person",
+      "english": "player, participant",
       "german": "Akteur",
       "gender": "masculine",
       "plural": "Akteure",
@@ -12617,7 +12960,7 @@
     {
       "id": "0af03f76-b1e4-462b-82b5-686655744642",
       "part-of-speech": "noun",
-      "english": "train; railroad",
+      "english": "train, railroad",
       "german": "Bahn",
       "gender": "feminine",
       "plural": "Bahnen",
@@ -12685,7 +13028,7 @@
     {
       "id": "525bf71f-cd59-4c17-893c-5ba8a957da19",
       "part-of-speech": "noun",
-      "english": "food; meal",
+      "english": "food, meal",
       "german": "Essen",
       "gender": "neuter",
       "plural": "Essen",
@@ -15008,7 +15351,19 @@
     {
       "id": "61ce14da-2929-490c-beb7-323644466ecf",
       "part-of-speech": "noun",
-      "english": "stay; stop",
+      "english": "stay",
+      "german": "Aufenthalt",
+      "gender": "masculine",
+      "plural": "Aufenthalte",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "85d08c68-0bb3-4665-ae1e-184fb8cf338a",
+      "part-of-speech": "noun",
+      "english": "stop, stopover",
       "german": "Aufenthalt",
       "gender": "masculine",
       "plural": "Aufenthalte",
@@ -18144,9 +18499,10 @@
     {
       "id": "3719f82a-8ae1-47b9-aa05-08ccfe6cf870",
       "part-of-speech": "verb",
-      "english": "escape",
+      "english": "save, rescue",
       "german": "retten",
       "cefr": "B1",
+      "context": "a life",
       "register": [
         "All"
       ]
@@ -18253,7 +18609,19 @@
     {
       "id": "eaac4d6a-73ba-4360-ad7d-6acf34f00905",
       "part-of-speech": "noun",
-      "english": "argument, dispute; examination",
+      "english": "argument, dispute",
+      "german": "Auseinandersetzung",
+      "gender": "feminine",
+      "plural": "Auseinandersetzungen",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "df8139c0-00f3-4c38-b431-020edc586ac8",
+      "part-of-speech": "noun",
+      "english": "examination",
       "german": "Auseinandersetzung",
       "gender": "feminine",
       "plural": "Auseinandersetzungen",
@@ -19049,10 +19417,19 @@
     {
       "id": "da43be70-094c-4f69-83ac-572f59f07bc8",
       "part-of-speech": "verb",
-      "english": "explain (to someone); deal with, grapple with",
+      "english": "explain (to someone)",
       "german": "auseinandersetzen",
       "cefr": "C2",
-      "context": "sich auseinandersetzen mit: deal with, grapple with",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1806e97a-bb29-49d6-8b11-0d8b052718c1",
+      "part-of-speech": "verb",
+      "english": "deal with, grapple with",
+      "german": "sich auseinandersetzen mit",
+      "cefr": "C2",
       "register": [
         "All"
       ]
@@ -19310,7 +19687,7 @@
     {
       "id": "b90b8217-ac10-47ce-aff0-540270f02020",
       "part-of-speech": "verb",
-      "english": "ask",
+      "english": "commission, put in charge",
       "german": "beauftragen",
       "cefr": "C2",
       "register": [
@@ -26472,7 +26849,7 @@
     {
       "id": "a8422863-140b-4a4d-9137-cdd136224303",
       "part-of-speech": "verb",
-      "english": "calculate something at something",
+      "english": "estimate (at)",
       "german": "ansetzen",
       "cefr": "C1",
       "register": [
@@ -29566,6 +29943,18 @@
       "german": "Akzeptanz",
       "gender": "feminine",
       "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "68671485-ed8a-4cb4-b2d6-42e8cb3d2702",
+      "part-of-speech": "noun",
+      "english": "farmer",
+      "german": "Bauer",
+      "gender": "masculine",
+      "plural": "Bauern",
+      "cefr": "A2",
       "register": [
         "All"
       ]
@@ -33031,7 +33420,7 @@
     {
       "id": "251c1e70-eadb-4a67-8956-9b22ef1b7007",
       "part-of-speech": "noun",
-      "english": "concern",
+      "english": "doubts, reservations",
       "german": "Bedenken",
       "gender": "neuter",
       "plural": "Bedenken",
@@ -36042,7 +36431,19 @@
     {
       "id": "a9d48565-b6f8-4c09-a867-5f627922708d",
       "part-of-speech": "noun",
-      "english": "treasure; darling",
+      "english": "treasure",
+      "german": "Schatz",
+      "gender": "masculine",
+      "plural": "Schätze",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5400eb28-13a2-4358-8f01-1fdcf89922a0",
+      "part-of-speech": "noun",
+      "english": "darling",
       "german": "Schatz",
       "gender": "masculine",
       "plural": "Schätze",
@@ -39954,7 +40355,7 @@
     {
       "id": "7c9354f5-a47b-47c8-8b51-405b20c11cf7",
       "part-of-speech": "noun",
-      "english": "salad; lettuce",
+      "english": "salad",
       "german": "Salat",
       "gender": "masculine",
       "plural": "Salate",
@@ -39963,6 +40364,18 @@
         "All"
       ],
       "image": "salad"
+    },
+    {
+      "id": "4c2f996c-2c28-4b07-a311-3437c66d524e",
+      "part-of-speech": "noun",
+      "english": "lettuce",
+      "german": "Salat",
+      "gender": "masculine",
+      "plural": "Salate",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "4ad0ce74-ffbe-4b58-8938-901f328d3dce",
@@ -44660,7 +45073,7 @@
     {
       "id": "db87b01e-1030-46ef-a499-0ecd8d173f46",
       "part-of-speech": "noun",
-      "english": "march",
+      "english": "mark (former currency)",
       "german": "Mark",
       "gender": "feminine",
       "plural": "Mark",
@@ -44672,7 +45085,7 @@
     {
       "id": "eae1a905-f263-4df4-8de8-c0a86414659a",
       "part-of-speech": "noun",
-      "english": "soft center of something hard",
+      "english": "marrow, pith",
       "german": "Mark",
       "gender": "neuter",
       "cefr": "A2",
@@ -44945,7 +45358,7 @@
     {
       "id": "ed6ab16c-a222-4de6-a6f6-7cd65f04ade0",
       "part-of-speech": "interjection",
-      "english": "please; you're welcome",
+      "english": "please",
       "german": "Bitte",
       "gender": "feminine",
       "plural": "Bitten",
@@ -44954,6 +45367,19 @@
         "All"
       ],
       "image": "please"
+    },
+    {
+      "id": "5601c821-ed7c-4016-91a3-2ef1ec850e14",
+      "part-of-speech": "interjection",
+      "english": "you're welcome",
+      "german": "Bitte",
+      "gender": "feminine",
+      "plural": "Bitten",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "youre-welcome"
     },
     {
       "id": "0ebc594a-9471-4da3-a3e4-16ff75a127f9",
@@ -48343,7 +48769,19 @@
     {
       "id": "6c4dc935-d2f0-47e9-90d4-6bad9abaf7e7",
       "part-of-speech": "noun",
-      "english": "decree; remission",
+      "english": "decree",
+      "german": "Erlass",
+      "gender": "masculine",
+      "plural": "Erlasse",
+      "cefr": "C2",
+      "register": [
+        "gehoben"
+      ]
+    },
+    {
+      "id": "dbf286ed-73be-4367-9904-0d5bb7d0b372",
+      "part-of-speech": "noun",
+      "english": "remission",
       "german": "Erlass",
       "gender": "masculine",
       "plural": "Erlasse",
@@ -49785,7 +50223,7 @@
     {
       "id": "28c7713e-ab9d-4652-a6ed-a5f550f8d331",
       "part-of-speech": "noun",
-      "english": "ambulance",
+      "english": "rescue",
       "german": "Rettung",
       "gender": "feminine",
       "plural": "Rettungen",
@@ -54223,7 +54661,7 @@
     {
       "id": "7fa6a792-57a2-400f-a1d3-0361fff39fbf",
       "part-of-speech": "verb",
-      "english": "somebody is blessed with something",
+      "english": "give (as a present)",
       "german": "bescheren",
       "cefr": "C2",
       "register": [
@@ -56462,9 +56900,9 @@
     {
       "id": "4277e0d0-2a20-485f-815f-91e1a3472796",
       "part-of-speech": "verb",
-      "english": "escape",
+      "english": "flee",
       "german": "flüchten",
-      "cefr": "C1",
+      "cefr": "B2",
       "register": [
         "All"
       ]
@@ -58727,7 +59165,7 @@
     {
       "id": "1d563540-c27e-4d96-b3da-58f664f3d3f0",
       "part-of-speech": "verb",
-      "english": "Ph.D.",
+      "english": "do a doctorate",
       "german": "promovieren",
       "cefr": "C2",
       "register": [
@@ -60189,13 +60627,26 @@
       ]
     },
     {
-      "id": "5faaeb23-83a3-4a1f-b3ff-417ff64a092b",
+      "id": "b1df122f-1250-42b5-b88a-1fa56de39958",
       "part-of-speech": "noun",
-      "english": "something impressive",
+      "english": "hammer",
       "german": "Hammer",
       "gender": "masculine",
       "plural": "Hämmer",
       "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5faaeb23-83a3-4a1f-b3ff-417ff64a092b",
+      "part-of-speech": "noun",
+      "english": "something else",
+      "german": "Hammer",
+      "gender": "masculine",
+      "plural": "Hämmer",
+      "cefr": "B1",
+      "context": "das ist der Hammer!",
       "register": [
         "salopp",
         "derb",
@@ -63433,7 +63884,7 @@
     {
       "id": "d6b05e77-da9f-4d29-8c9a-3f2ebf10cc1d",
       "part-of-speech": "noun",
-      "english": "act of friendship",
+      "english": "gesture",
       "german": "Geste",
       "gender": "feminine",
       "plural": "Gesten",
@@ -73635,9 +74086,21 @@
       ]
     },
     {
+      "id": "e954c67a-06a9-4ec1-b0bb-0b28ab76ba44",
+      "part-of-speech": "noun",
+      "english": "fright, scare",
+      "german": "Schreck",
+      "gender": "masculine",
+      "plural": "Schrecke",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "28cc1fc1-8d9b-4c11-8d64-e032fcf609a9",
       "part-of-speech": "noun",
-      "english": "fear",
+      "english": "terror, fright",
       "german": "Schrecken",
       "gender": "masculine",
       "plural": "Schrecken",
@@ -80247,7 +80710,7 @@
     {
       "id": "7f29f788-4af0-4c61-885f-08ab70a92496",
       "part-of-speech": "noun",
-      "english": "band",
+      "english": "gang",
       "german": "Bande",
       "gender": "feminine",
       "plural": "Banden",
@@ -80640,7 +81103,7 @@
     {
       "id": "84ae32f6-22e7-4acf-b145-a9bd08934bfd",
       "part-of-speech": "noun",
-      "english": "middle class person",
+      "english": "small-business owner",
       "german": "Mittelständler",
       "gender": "masculine",
       "plural": "Mittelständler",
@@ -82150,7 +82613,7 @@
     {
       "id": "87a144d9-a279-4cfc-a57e-7f328a9229d3",
       "part-of-speech": "noun",
-      "english": "digger",
+      "english": "excavator",
       "german": "Bagger",
       "gender": "masculine",
       "plural": "Bagger",
@@ -83734,7 +84197,7 @@
     {
       "id": "eccbe1ba-feff-4049-bc0b-ce44f7c7444d",
       "part-of-speech": "noun",
-      "english": "reference person",
+      "english": "caregiver, key person",
       "german": "Bezugsperson",
       "gender": "feminine",
       "plural": "Bezugspersonen",
@@ -84148,11 +84611,11 @@
     {
       "id": "39b672e3-9eb1-483d-91b7-cb8b921090a8",
       "part-of-speech": "noun",
-      "english": "Mobile Intensive Care Unit",
+      "english": "ambulance",
       "german": "Rettungswagen",
       "gender": "masculine",
       "plural": "Rettungswagen",
-      "cefr": "C2",
+      "cefr": "B1",
       "register": [
         "All"
       ]
@@ -85677,7 +86140,19 @@
     {
       "id": "a7f76298-abfd-4398-b5b6-c93443ebc22c",
       "part-of-speech": "noun",
-      "english": "rooster; faucet",
+      "english": "rooster",
+      "german": "Hahn",
+      "gender": "masculine",
+      "plural": "Hähne",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0b61e7fa-d887-4709-a301-939c75a54c1b",
+      "part-of-speech": "noun",
+      "english": "faucet",
       "german": "Hahn",
       "gender": "masculine",
       "plural": "Hähne",
@@ -90597,7 +91072,17 @@
     {
       "id": "a6f8f915-bffe-49af-8e0a-dfc9298fe618",
       "part-of-speech": "adjective",
-      "english": "straight; just (now)",
+      "english": "straight",
+      "german": "gerade",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "11c2d888-1977-4d6b-8c96-40f55e10fc32",
+      "part-of-speech": "adjective",
+      "english": "just (now)",
       "german": "gerade",
       "cefr": "A2",
       "register": [
@@ -90975,7 +91460,19 @@
     {
       "id": "a7d566a3-39c1-4615-8c2e-d82e8af2a142",
       "part-of-speech": "noun",
-      "english": "guidebook; tour guide",
+      "english": "guidebook",
+      "german": "Reiseführer",
+      "gender": "masculine",
+      "plural": "Reiseführer",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a0b37f4e-c4ad-4fca-8c6a-c4343486cb52",
+      "part-of-speech": "noun",
+      "english": "tour guide",
       "german": "Reiseführer",
       "gender": "masculine",
       "plural": "Reiseführer",
@@ -94579,7 +95076,7 @@
     {
       "id": "ad37cbfc-d50a-4b52-931d-b1462721c448",
       "part-of-speech": "verb",
-      "english": "plunder",
+      "english": "rob, steal",
       "german": "rauben",
       "cefr": "C1",
       "register": [
@@ -98934,7 +99431,7 @@
     {
       "id": "a17f5f81-bcc5-43d1-ae21-0bcca5d1b516",
       "part-of-speech": "adjective",
-      "english": "dubious",
+      "english": "worrying, questionable",
       "german": "bedenklich",
       "cefr": "C2",
       "register": [
@@ -100355,7 +100852,7 @@
     {
       "id": "8b03b65d-8b07-44c5-9d64-e8b3e21c21fa",
       "part-of-speech": "noun",
-      "english": "excuse me; apology",
+      "english": "excuse me",
       "german": "Entschuldigung",
       "gender": "feminine",
       "plural": "Entschuldigungen",
@@ -100364,6 +100861,18 @@
         "All"
       ],
       "image": "sorry"
+    },
+    {
+      "id": "f023a2a8-fd77-4ecc-adef-924ddb00b3e3",
+      "part-of-speech": "noun",
+      "english": "apology",
+      "german": "Entschuldigung",
+      "gender": "feminine",
+      "plural": "Entschuldigungen",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "5dc215b5-592e-4a8f-a5ad-2d86b2713269",
@@ -103364,7 +103873,7 @@
     {
       "id": "c8ec0350-26fd-473d-aae7-76fda5da90ad",
       "part-of-speech": "noun",
-      "english": "cigarette butt; cigarette",
+      "english": "cigarette butt, cigarette",
       "german": "Kippe",
       "gender": "feminine",
       "plural": "Kippen",
@@ -104679,7 +105188,19 @@
     {
       "id": "0fd8addd-3a46-4b7a-a70d-020fc457d1a9",
       "part-of-speech": "noun",
-      "english": "tomcat; hangover",
+      "english": "tomcat",
+      "german": "Kater",
+      "gender": "masculine",
+      "plural": "Kater",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8568b95c-4d52-4663-9353-7e113702d770",
+      "part-of-speech": "noun",
+      "english": "hangover",
       "german": "Kater",
       "gender": "masculine",
       "plural": "Kater",
@@ -106223,7 +106744,7 @@
     {
       "id": "17629d6f-8b72-41b7-972a-3b177859d235",
       "part-of-speech": "noun",
-      "english": "brigand",
+      "english": "robber",
       "german": "Räuber",
       "gender": "masculine",
       "plural": "Räuber",
@@ -106973,7 +107494,7 @@
     {
       "id": "78d5e34e-8472-4ab2-a7a3-b59fc5eae8b7",
       "part-of-speech": "verb",
-      "english": "answer something in the affirmative",
+      "english": "say yes to",
       "german": "bejahen",
       "cefr": "C2",
       "register": [
@@ -111638,7 +112159,20 @@
     {
       "id": "ad13d40c-3912-4f7b-87a1-d8a7ff848f1a",
       "part-of-speech": "verb",
-      "english": "gamble; play (video games)",
+      "english": "gamble",
+      "german": "zocken",
+      "cefr": "C2",
+      "register": [
+        "umgangssprachlich",
+        "salopp",
+        "derb",
+        "vulgär"
+      ]
+    },
+    {
+      "id": "0578eeab-50ef-468f-86fb-09128a13ad26",
+      "part-of-speech": "verb",
+      "english": "play (video games)",
       "german": "zocken",
       "cefr": "C2",
       "register": [
@@ -112244,7 +112778,7 @@
     {
       "id": "ad53fc5e-f232-42d1-a29b-102416177d3f",
       "part-of-speech": "noun",
-      "english": "nominalization of andere: the other / different one",
+      "english": "the other one",
       "german": "Anderer",
       "cefr": "A2",
       "plural": "Andere",
@@ -112319,7 +112853,7 @@
     {
       "id": "aaaf0bc6-0055-495f-afe4-d391ce1166eb",
       "part-of-speech": "adverb",
-      "english": "even, actually, in fact",
+      "english": "even",
       "german": "sogar",
       "cefr": "A2",
       "register": [
@@ -112419,7 +112953,7 @@
     {
       "id": "99934772-18be-48d8-a48e-3330320f43d5",
       "part-of-speech": "adverb",
-      "english": "in turn, then again, on the other hand, to the contrary",
+      "english": "in turn, on the other hand",
       "german": "wiederum",
       "cefr": "C1",
       "register": [
@@ -112605,7 +113139,7 @@
     {
       "id": "86b80d14-c72d-419d-a94a-979221423806",
       "part-of-speech": "noun",
-      "english": "one, item, piece, unit(of something countable; often untranslated in English)",
+      "english": "piece",
       "german": "Stück",
       "cefr": "A2",
       "plural": "Stücke",
@@ -112695,7 +113229,7 @@
     {
       "id": "fe1cc115-117d-4b81-9b9a-f494afc2a1ee",
       "part-of-speech": "noun",
-      "english": "pressure; stress",
+      "english": "urge, drive",
       "german": "Drang",
       "cefr": "C1",
       "plural": "Dränge",
@@ -112778,7 +113312,7 @@
     {
       "id": "64cf7427-b890-4769-b44e-a56de641c11c",
       "part-of-speech": "noun",
-      "english": "execution (act of putting to death)",
+      "english": "execution",
       "german": "Hinrichtung",
       "cefr": "B2",
       "gender": "feminine",
@@ -113027,7 +113561,7 @@
     {
       "id": "7c46d104-8838-449a-8513-bb2b797a589f",
       "part-of-speech": "noun",
-      "english": "nominalization of neues: something new",
+      "english": "something new",
       "german": "Neues",
       "cefr": "A2",
       "register": [
@@ -113037,7 +113571,7 @@
     {
       "id": "4ac939ce-a56d-4435-b41a-84286e0d0277",
       "part-of-speech": "noun",
-      "english": "persuasiveness, persuasive power, power of persuasion, convincingness",
+      "english": "persuasiveness",
       "german": "Überzeugungskraft",
       "cefr": "C2",
       "register": [
@@ -113111,7 +113645,7 @@
     {
       "id": "ced1e99d-0cd5-4ea2-900e-f6353cbc0d1d",
       "part-of-speech": "noun",
-      "english": "nominalization of groß: something big",
+      "english": "something big",
       "german": "Großes",
       "cefr": "A2",
       "register": [
@@ -113131,11 +113665,10 @@
     {
       "id": "7aa26089-66a3-4363-8692-3251caeece09",
       "part-of-speech": "noun",
-      "english": "The Messiah / messiah.",
+      "english": "Messiah",
       "german": "Messias",
       "cefr": "C1",
       "plural": "Messiasse",
-      "context": "Jesus Christ, Jesus the Messiah, Jesus the Christ",
       "register": [
         "All"
       ]
@@ -113163,7 +113696,7 @@
     {
       "id": "2219c3e3-8d76-4a7d-9ff9-2469cfc4b53a",
       "part-of-speech": "noun",
-      "english": "nominalization of schön: something beautiful",
+      "english": "something beautiful",
       "german": "Schönes",
       "cefr": "A2",
       "register": [
@@ -113285,7 +113818,17 @@
     {
       "id": "081f3513-8d04-416b-9e40-1cde59ff882c",
       "part-of-speech": "adverb",
-      "english": "with it; at the same time",
+      "english": "with it",
+      "german": "dabei",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "14896dc6-58fa-43e7-8902-04e3dac4ebfe",
+      "part-of-speech": "adverb",
+      "english": "at the same time",
       "german": "dabei",
       "cefr": "B1",
       "register": [
@@ -113321,7 +113864,7 @@
     {
       "id": "c3dc0423-9d36-4c7b-bb77-a39883a382f9",
       "part-of-speech": "noun",
-      "english": "filming (of documents etc)",
+      "english": "film adaptation",
       "german": "Verfilmung",
       "cefr": "C2",
       "gender": "feminine",
@@ -113651,10 +114194,20 @@
     {
       "id": "052bc605-4be9-43a9-ae2f-37db18a8e64d",
       "part-of-speech": "adverb",
-      "english": "Introduces a comitative sentence, denoting a simultaneous event with the main clause. It frequently corresponds to English present participles in adverbial use.",
+      "english": "whereby, in doing so",
       "german": "wobei",
       "cefr": "B2",
-      "context": "-ing",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "461162fd-c5ff-4cde-818c-c44261ad1e27",
+      "part-of-speech": "adverb",
+      "english": "though, mind you",
+      "german": "wobei",
+      "cefr": "B2",
+      "context": "adding a qualification",
       "register": [
         "All"
       ]
@@ -113750,10 +114303,9 @@
     {
       "id": "383ecbd3-70e6-4db0-991e-a653b1dc72c5",
       "part-of-speech": "verb",
-      "english": "to wed; to marry",
+      "english": "marry off",
       "german": "verheiraten",
       "cefr": "C2",
-      "context": "officially join two people in marriage",
       "register": [
         "All"
       ]
@@ -113785,7 +114337,7 @@
     {
       "id": "3f2a02e5-b989-4b43-8f08-08914b0d3250",
       "part-of-speech": "noun",
-      "english": "reader (someone who reads aloud for others)",
+      "english": "reader (aloud)",
       "german": "Vorleser",
       "cefr": "C2",
       "gender": "masculine",
@@ -113820,8 +114372,19 @@
     {
       "id": "46bd3196-e19a-4d38-9e84-216aad348c3b",
       "part-of-speech": "verb",
-      "english": "snap",
+      "english": "click, snap",
       "german": "schnalzen",
+      "cefr": "B2",
+      "context": "mit der Zunge, mit den Fingern",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3f898c19-97ea-48fa-b363-896365ca6008",
+      "part-of-speech": "verb",
+      "english": "snap (one's fingers)",
+      "german": "schnipsen",
       "cefr": "B2",
       "register": [
         "All"
@@ -113830,7 +114393,7 @@
     {
       "id": "b712a1ce-2463-4936-af22-b5d25865b54f",
       "part-of-speech": "verb",
-      "english": "knock something off something else",
+      "english": "tear down, rip off",
       "german": "herunterreißen",
       "cefr": "B1",
       "register": [
@@ -114287,17 +114850,29 @@
     {
       "id": "961232c4-fca9-4a5e-a344-92fe61b5eb6e",
       "part-of-speech": "noun",
-      "english": "crap, darn; manure",
+      "english": "crap, darn",
       "german": "Mist",
       "gender": "masculine",
-      "countability": "mass",
       "cefr": "B1",
       "register": [
         "umgangssprachlich",
         "salopp",
         "derb",
         "vulgär"
-      ]
+      ],
+      "countability": "mass"
+    },
+    {
+      "id": "9f22c74f-c6db-4b6c-8428-6fa636517f2f",
+      "part-of-speech": "noun",
+      "english": "manure",
+      "german": "Mist",
+      "gender": "masculine",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ],
+      "countability": "mass"
     },
     {
       "id": "7cf2fe42-85d8-495e-9cda-37a74e641095",
@@ -114904,7 +115479,7 @@
     {
       "id": "996c189d-f2b8-4699-a8b4-3ba5ce58df5d",
       "part-of-speech": "noun",
-      "english": "men's restroom (colloquial)",
+      "english": "men's room",
       "german": "Männerklo",
       "gender": "neuter",
       "plural": "Männerklos",
@@ -115238,7 +115813,17 @@
     {
       "id": "99435dbb-81e5-4782-9036-4eeea993d962",
       "part-of-speech": "verb",
-      "english": "switch on/off; snap a photo",
+      "english": "switch on/off",
+      "german": "knipsen",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "28c17c78-8c43-4605-8674-a4994622ccd3",
+      "part-of-speech": "verb",
+      "english": "snap (a photo)",
       "german": "knipsen",
       "cefr": "B2",
       "register": [
@@ -115617,10 +116202,20 @@
     {
       "id": "19e0502d-7b3b-423f-ab75-32d0222b7973",
       "part-of-speech": "verb",
-      "english": "hold out; counter, object",
+      "english": "hold out",
       "german": "entgegenhalten",
       "cefr": "B2",
       "context": "towards someone",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "65bec263-e454-4ded-acd0-363b57397cc9",
+      "part-of-speech": "verb",
+      "english": "counter, object",
+      "german": "entgegenhalten",
+      "cefr": "B2",
       "register": [
         "All"
       ]
@@ -117364,7 +117959,17 @@
     {
       "id": "a307569c-bc29-4b48-9145-506300787d5e",
       "part-of-speech": "adverb",
-      "english": "about it; over it, above it",
+      "english": "about it",
+      "german": "darüber",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "eb1e7118-6330-40b6-bf8d-8cb1b9bbca3f",
+      "part-of-speech": "adverb",
+      "english": "over it, above it",
       "german": "darüber",
       "cefr": "A2",
       "register": [
@@ -117460,7 +118065,7 @@
     {
       "id": "6b511077-ac91-45ff-b77f-9e567898b470",
       "part-of-speech": "noun",
-      "english": "relative, family member (female); (plural) relatives, next of kin",
+      "english": "relative, family member (female)",
       "german": "Angehörige",
       "gender": "feminine",
       "plural": "Angehörigen",
@@ -117541,10 +118146,32 @@
     {
       "id": "54a96e3a-bb00-4ee8-9988-d4797b12a14d",
       "part-of-speech": "adverb",
-      "english": "at all; even",
+      "english": "at all",
       "german": "gar",
       "cefr": "B1",
-      "context": "gar nicht / gar nichts: not at all / nothing at all",
+      "context": "gar nicht, gar nichts",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "12e4c686-f0a7-4e93-b06c-745d8ccd2bd5",
+      "part-of-speech": "adverb",
+      "english": "even",
+      "german": "gar",
+      "cefr": "B2",
+      "context": "oder gar",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4f022be4-95cf-483e-9be2-1f057aba2d05",
+      "part-of-speech": "adjective",
+      "english": "cooked, done",
+      "german": "gar",
+      "cefr": "B1",
+      "context": "food",
       "register": [
         "All"
       ]
@@ -117622,7 +118249,17 @@
     {
       "id": "ab3d7c4c-d294-44de-94c4-93560f8e5c02",
       "part-of-speech": "adverb",
-      "english": "rather; sooner, earlier",
+      "english": "rather",
+      "german": "eher",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c0858eee-becd-4eef-a9ad-998fe593c493",
+      "part-of-speech": "adverb",
+      "english": "sooner, earlier",
       "german": "eher",
       "cefr": "B1",
       "register": [
@@ -117642,7 +118279,17 @@
     {
       "id": "3bc9cf11-7434-479a-a185-cfb0647804cd",
       "part-of-speech": "adverb",
-      "english": "above, at the top; upstairs",
+      "english": "above, at the top",
+      "german": "oben",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9b1698d9-fc95-4734-a0ef-01b1660c09f9",
+      "part-of-speech": "adverb",
+      "english": "upstairs",
       "german": "oben",
       "cefr": "A2",
       "register": [
@@ -117652,7 +118299,17 @@
     {
       "id": "d9f22f39-56d3-4038-9f66-e3f6e9123286",
       "part-of-speech": "adverb",
-      "english": "below, at the bottom; downstairs",
+      "english": "below, at the bottom",
+      "german": "unten",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "cea5632e-67cb-461c-b0d4-6df74b3ba04d",
+      "part-of-speech": "adverb",
+      "english": "downstairs",
       "german": "unten",
       "cefr": "A2",
       "register": [
@@ -117662,10 +118319,20 @@
     {
       "id": "4d5e4fe1-5ea0-49a1-9731-94b0cadf940c",
       "part-of-speech": "adverb",
-      "english": "on top of each other; to/on each other",
+      "english": "on top of each other",
       "german": "aufeinander",
       "cefr": "B2",
-      "context": "aufeinander abgestimmt: coordinated, matched",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "69e8fd6c-889d-4630-a1e8-977820f79684",
+      "part-of-speech": "adverb",
+      "english": "each other",
+      "german": "aufeinander",
+      "cefr": "B2",
+      "context": "aufeinander warten: to wait for each other",
       "register": [
         "All"
       ]
@@ -118233,10 +118900,20 @@
     {
       "id": "4337e86d-7917-401d-a0d3-77810e154666",
       "part-of-speech": "verb",
-      "english": "vote; coordinate, match",
+      "english": "vote",
       "german": "abstimmen",
       "cefr": "B2",
-      "context": "auf etwas abstimmen: to match/coordinate with something",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7db6e924-a95d-4ec7-b614-218e8379b498",
+      "part-of-speech": "verb",
+      "english": "coordinate, match",
+      "german": "abstimmen",
+      "cefr": "B2",
+      "context": "auf etwas abstimmen",
       "register": [
         "All"
       ]
@@ -118302,7 +118979,19 @@
     {
       "id": "51ee42e7-09e5-4334-9fc7-228eb10149f0",
       "part-of-speech": "noun",
-      "english": "defence lawyer (female); defender (female)",
+      "english": "defense attorney (female)",
+      "german": "Verteidigerin",
+      "gender": "feminine",
+      "plural": "Verteidigerinnen",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6f66b1bd-3926-4338-9186-a421887f4150",
+      "part-of-speech": "noun",
+      "english": "defender (female)",
       "german": "Verteidigerin",
       "gender": "feminine",
       "plural": "Verteidigerinnen",
@@ -118398,10 +119087,20 @@
     {
       "id": "c75897d6-5e23-4f57-9493-2431d1ce564c",
       "part-of-speech": "adjective",
-      "english": "close-meshed; close, tight",
+      "english": "close-meshed",
       "german": "engmaschig",
       "cefr": "C2",
-      "context": "e.g. monitoring",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2ac8bf8e-171f-4420-bd21-799fd28c1ec6",
+      "part-of-speech": "adjective",
+      "english": "close, tight",
+      "german": "engmaschig",
+      "cefr": "C2",
+      "context": "monitoring",
       "register": [
         "All"
       ]
@@ -118450,7 +119149,17 @@
     {
       "id": "45218bdf-89ac-4da8-b4a8-4b26a758dee9",
       "part-of-speech": "verb",
-      "english": "follow up, press one's point; pursue",
+      "english": "follow up, press one's point",
+      "german": "nachsetzen",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b97c1128-622c-4b27-9be7-89564272209d",
+      "part-of-speech": "verb",
+      "english": "pursue",
       "german": "nachsetzen",
       "cefr": "C2",
       "register": [
@@ -118701,9 +119410,21 @@
     {
       "id": "591733fb-d38d-4331-a82b-3cadec8194fe",
       "part-of-speech": "verb",
-      "english": "frighten, scare; be startled",
+      "english": "frighten, scare",
       "german": "erschrecken",
       "cefr": "B1",
+      "context": "jemanden; erschreckte, hat erschreckt",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "af526274-e7b8-43ef-bc95-630f5a1c03a4",
+      "part-of-speech": "verb",
+      "english": "be startled",
+      "german": "erschrecken",
+      "cefr": "B1",
+      "context": "erschrak, ist erschrocken",
       "register": [
         "All"
       ]
@@ -118793,10 +119514,20 @@
     {
       "id": "68fc26db-4b09-4b67-abc8-d1e1826fb738",
       "part-of-speech": "verb",
-      "english": "catch; cushion, absorb",
+      "english": "catch",
       "german": "auffangen",
       "cefr": "C1",
-      "context": "e.g. emotions",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "09dcfc16-1a1e-4057-88fc-bbd89f557217",
+      "part-of-speech": "verb",
+      "english": "cushion, absorb",
+      "german": "auffangen",
+      "cefr": "C1",
+      "context": "a blow, emotions",
       "register": [
         "All"
       ]
@@ -118814,10 +119545,21 @@
     {
       "id": "cef08564-4e14-46e6-b0a9-d0c4c8f9b402",
       "part-of-speech": "adverb",
-      "english": "even; (one)self",
+      "english": "(one)self",
       "german": "selbst",
       "cefr": "A2",
-      "context": "selbst wenn: even if; ich selbst: I myself",
+      "context": "ich selbst: I myself",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2c0d06fe-68cb-4d21-8f38-569706229dd0",
+      "part-of-speech": "adverb",
+      "english": "even",
+      "german": "selbst",
+      "cefr": "A2",
+      "context": "selbst wenn: even if",
       "register": [
         "All"
       ]
@@ -119206,7 +119948,7 @@
     {
       "id": "feb6a95d-abfc-4846-8c93-4a2d70c2a724",
       "part-of-speech": "adverb",
-      "english": "so, therefore; well",
+      "english": "so, therefore",
       "german": "also",
       "cefr": "A1",
       "context": "not 'also' in the English sense — that's auch",
@@ -119214,6 +119956,17 @@
         "All"
       ],
       "image": "so"
+    },
+    {
+      "id": "1a1420b1-4a86-4ffb-b7c8-9ac7eb799ea8",
+      "part-of-speech": "adverb",
+      "english": "well",
+      "german": "also",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "well-then"
     },
     {
       "id": "ff038b3b-6152-4170-93d1-c8e924c20367",
@@ -119251,7 +120004,17 @@
     {
       "id": "aa43dada-2f0c-4462-87cd-ed3e017efe96",
       "part-of-speech": "adverb",
-      "english": "against it; by contrast, on the other hand",
+      "english": "against it",
+      "german": "dagegen",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "89f54a6b-1ae4-497f-a71c-c2c64bf1ae32",
+      "part-of-speech": "adverb",
+      "english": "by contrast, on the other hand",
       "german": "dagegen",
       "cefr": "B1",
       "register": [
@@ -119628,7 +120391,7 @@
     {
       "id": "3bb70305-7377-46e3-a25b-e485ae3c7c5d",
       "part-of-speech": "adverb",
-      "english": "long since, for a long time",
+      "english": "long since, long ago",
       "german": "längst",
       "cefr": "B2",
       "register": [
@@ -119649,7 +120412,7 @@
     {
       "id": "499aeacd-26aa-4d14-9ff1-8e2da9d5114f",
       "part-of-speech": "adjective",
-      "english": "wrong; the wrong way round",
+      "english": "wrong, the wrong way round",
       "german": "verkehrt",
       "cefr": "B2",
       "register": [
@@ -119659,10 +120422,20 @@
     {
       "id": "c35f69c0-94e6-4501-b6e8-cac8582ca36d",
       "part-of-speech": "adjective",
-      "english": "flowing; fluent",
+      "english": "fluent, fluently",
       "german": "fließend",
       "cefr": "B1",
       "context": "fließend Deutsch sprechen: to speak German fluently",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "75c028ae-2ca3-4fcd-91c6-a002f997d7d1",
+      "part-of-speech": "adjective",
+      "english": "flowing",
+      "german": "fließend",
+      "cefr": "B1",
       "register": [
         "All"
       ]
@@ -119710,10 +120483,21 @@
     {
       "id": "3de58b60-9445-4c1f-8787-66595d197f03",
       "part-of-speech": "verb",
-      "english": "apply; serve",
+      "english": "apply",
       "german": "auftragen",
       "cefr": "B2",
-      "context": "of clothing, dick auftragen: to look bulky; e.g. cream, make-up",
+      "context": "cream, make-up",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6416df59-9942-432e-9a03-9f464472e453",
+      "part-of-speech": "verb",
+      "english": "serve",
+      "german": "auftragen",
+      "cefr": "B2",
+      "context": "food",
       "register": [
         "All"
       ]
@@ -119742,7 +120526,7 @@
     {
       "id": "2664b8fe-e6f7-41b8-ad73-27b2bb809cce",
       "part-of-speech": "noun",
-      "english": "tip, point; top, peak",
+      "english": "tip, point, top, peak",
       "german": "Spitze",
       "gender": "feminine",
       "plural": "Spitzen",
@@ -119792,7 +120576,19 @@
     {
       "id": "436cee4b-455f-4150-972e-f4659f9be7f7",
       "part-of-speech": "noun",
-      "english": "ankle; knuckle",
+      "english": "ankle",
+      "german": "Knöchel",
+      "gender": "masculine",
+      "plural": "Knöchel",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8c421ed4-da28-49bb-8604-18bdeaef48f2",
+      "part-of-speech": "noun",
+      "english": "knuckle",
       "german": "Knöchel",
       "gender": "masculine",
       "plural": "Knöchel",
@@ -119853,7 +120649,19 @@
     {
       "id": "9836d69d-b17c-455f-a941-e59c98c84f87",
       "part-of-speech": "noun",
-      "english": "ballet flat; ballerina",
+      "english": "ballet flat",
+      "german": "Ballerina",
+      "gender": "feminine",
+      "plural": "Ballerinas",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "37f782c8-d96d-4132-b61f-4a23c25a2b27",
+      "part-of-speech": "noun",
+      "english": "ballerina",
       "german": "Ballerina",
       "gender": "feminine",
       "plural": "Ballerinas",
@@ -120160,7 +120968,7 @@
     {
       "id": "5f6ad324-932c-444e-acf6-5f778ab14a92",
       "part-of-speech": "preposition",
-      "english": "until; up to, as far as",
+      "english": "until",
       "german": "bis",
       "cefr": "A1",
       "context": "+ accusative; often bis zu (+ dative)",
@@ -120168,6 +120976,17 @@
         "All"
       ],
       "image": "until"
+    },
+    {
+      "id": "6b8d56da-7d8e-4041-9237-21ae00bd957e",
+      "part-of-speech": "preposition",
+      "english": "up to, as far as",
+      "german": "bis",
+      "cefr": "A2",
+      "context": "+ accusative; often bis zu (+ dative)",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "ad0998d3-2818-4ff7-8c0d-37abf5805ab1",
@@ -120217,9 +121036,20 @@
     {
       "id": "1a271dbd-211c-4a6e-9d50-69109a518423",
       "part-of-speech": "preposition",
-      "english": "opposite; towards, in relation to",
+      "english": "opposite",
       "german": "gegenüber",
       "cefr": "B1",
+      "context": "+ dative; often placed after its noun",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4fcd5110-785d-439a-af8f-596419df3474",
+      "part-of-speech": "preposition",
+      "english": "towards, in relation to",
+      "german": "gegenüber",
+      "cefr": "B2",
       "context": "+ dative; often placed after its noun",
       "register": [
         "All"
@@ -120261,7 +121091,7 @@
     {
       "id": "1c7d832d-fd2e-433c-862e-974c7d60ee61",
       "part-of-speech": "preposition",
-      "english": "in, inside; into",
+      "english": "in, inside, into",
       "german": "in",
       "cefr": "A1",
       "context": "+ dative (location) or accusative (movement)",
@@ -120273,7 +121103,7 @@
     {
       "id": "e1263db7-e68a-48dd-bbef-109070452c9c",
       "part-of-speech": "preposition",
-      "english": "at, on; to",
+      "english": "at, on, to",
       "german": "an",
       "cefr": "A1",
       "context": "+ dative (location) or accusative (movement); vertical surface",
@@ -120285,7 +121115,7 @@
     {
       "id": "5d4e0540-6178-4772-9698-2822fc35994d",
       "part-of-speech": "preposition",
-      "english": "on; onto",
+      "english": "on, onto",
       "german": "auf",
       "cefr": "A1",
       "context": "+ dative (location) or accusative (movement); top of",
@@ -120297,7 +121127,7 @@
     {
       "id": "304fa367-68dd-4865-8579-573f2b903b91",
       "part-of-speech": "preposition",
-      "english": "over, above; about",
+      "english": "over, above",
       "german": "über",
       "cefr": "A1",
       "context": "+ dative (location) or accusative (movement)",
@@ -120307,9 +121137,21 @@
       "image": "above"
     },
     {
+      "id": "c45744dc-d368-4fe8-a9bd-04484020c4b0",
+      "part-of-speech": "preposition",
+      "english": "about",
+      "german": "über",
+      "cefr": "A1",
+      "context": "+ accusative",
+      "register": [
+        "All"
+      ],
+      "image": "about"
+    },
+    {
       "id": "554ed5be-b586-462b-aa29-845c8ee46861",
       "part-of-speech": "preposition",
-      "english": "under, below; among",
+      "english": "under, below",
       "german": "unter",
       "cefr": "A1",
       "context": "+ dative (location) or accusative (movement)",
@@ -120319,16 +121161,51 @@
       "image": "under"
     },
     {
+      "id": "9ea04a27-3f52-4ba3-b077-a0803cc33be7",
+      "part-of-speech": "preposition",
+      "english": "among",
+      "german": "unter",
+      "cefr": "A2",
+      "context": "+ dative",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "4ed03494-47b2-4778-8170-e908930f84f9",
       "part-of-speech": "preposition",
-      "english": "in front of; before; ago",
+      "english": "in front of",
       "german": "vor",
       "cefr": "A1",
-      "context": "+ dative (location) or accusative (movement); vor + dative = ago",
+      "context": "+ dative (location) or accusative (movement)",
       "register": [
         "All"
       ],
       "image": "in-front-of"
+    },
+    {
+      "id": "1d2d4307-33b0-4094-9c3f-40c8fba054f8",
+      "part-of-speech": "preposition",
+      "english": "before",
+      "german": "vor",
+      "cefr": "A1",
+      "context": "+ dative",
+      "register": [
+        "All"
+      ],
+      "image": "before"
+    },
+    {
+      "id": "90536a93-1323-4abd-b604-989316aa3622",
+      "part-of-speech": "preposition",
+      "english": "ago",
+      "german": "vor",
+      "cefr": "A1",
+      "context": "+ dative",
+      "register": [
+        "All"
+      ],
+      "image": "ago"
     },
     {
       "id": "9f963c63-12d7-4d40-bcb6-34e2c1c8d375",
@@ -120369,7 +121246,7 @@
     {
       "id": "7ff418bf-04db-4843-9bd0-b8ad27c92a66",
       "part-of-speech": "preposition",
-      "english": "at, near; with",
+      "english": "at, near, with",
       "german": "bei",
       "cefr": "A1",
       "context": "+ dative; someone's place",
@@ -120381,7 +121258,7 @@
     {
       "id": "4df545e4-20ca-4370-80a6-aca93ca1e30c",
       "part-of-speech": "preposition",
-      "english": "with; by",
+      "english": "with, by",
       "german": "mit",
       "cefr": "A1",
       "context": "+ dative; transport",
@@ -120393,7 +121270,7 @@
     {
       "id": "a1d9500f-fa69-4ef2-acf2-be8e2d19d664",
       "part-of-speech": "preposition",
-      "english": "to; after; according to",
+      "english": "to",
       "german": "nach",
       "cefr": "A1",
       "context": "+ dative; cities, countries",
@@ -120401,6 +121278,29 @@
         "All"
       ],
       "image": "to-there"
+    },
+    {
+      "id": "a5642fe1-041b-4f55-ba25-11636efb2ed8",
+      "part-of-speech": "preposition",
+      "english": "after",
+      "german": "nach",
+      "cefr": "A1",
+      "context": "+ dative",
+      "register": [
+        "All"
+      ],
+      "image": "after"
+    },
+    {
+      "id": "2793302c-aef0-4c19-9498-d19dc875729a",
+      "part-of-speech": "preposition",
+      "english": "according to",
+      "german": "nach",
+      "cefr": "A2",
+      "context": "+ dative; often after its noun",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "3ab87238-3aa7-4733-9a44-b462837be5ab",
@@ -120416,7 +121316,7 @@
     {
       "id": "9ee2f8dc-76de-467d-ac30-f20407377dd7",
       "part-of-speech": "preposition",
-      "english": "from; of; by",
+      "english": "from",
       "german": "von",
       "cefr": "A1",
       "context": "+ dative",
@@ -120424,6 +121324,28 @@
         "All"
       ],
       "image": "from-there"
+    },
+    {
+      "id": "b5cf2043-9156-4397-af6b-c6e2b500a384",
+      "part-of-speech": "preposition",
+      "english": "of",
+      "german": "von",
+      "cefr": "A2",
+      "context": "+ dative",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a65f9b66-c0a2-4650-953a-cf39cff141c5",
+      "part-of-speech": "preposition",
+      "english": "by",
+      "german": "von",
+      "cefr": "A2",
+      "context": "+ dative; passive",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "c4a557ae-adc7-4fab-941b-5d99cb1fe8f8",
@@ -120552,9 +121474,20 @@
     {
       "id": "1c932cfe-aab8-403a-a93c-52c5ae855811",
       "part-of-speech": "preposition",
-      "english": "through; by",
+      "english": "through",
       "german": "durch",
       "cefr": "A2",
+      "context": "+ accusative; means of",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b9997a84-d33f-48d4-99e3-426b4dd53cfa",
+      "part-of-speech": "preposition",
+      "english": "by (means of)",
+      "german": "durch",
+      "cefr": "B1",
       "context": "+ accusative; means of",
       "register": [
         "All"
@@ -120575,14 +121508,25 @@
     {
       "id": "b93d7e0b-eb47-4669-970e-cdfea7b91fb9",
       "part-of-speech": "preposition",
-      "english": "against; around",
+      "english": "against",
       "german": "gegen",
       "cefr": "A2",
-      "context": "+ accusative; time",
+      "context": "+ accusative",
       "register": [
         "All"
       ],
       "image": "against"
+    },
+    {
+      "id": "329096ce-3cbb-4f8d-a1c3-fc63232a022c",
+      "part-of-speech": "preposition",
+      "english": "around (a time)",
+      "german": "gegen",
+      "cefr": "A2",
+      "context": "+ accusative",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "68cf0354-5e0e-41c1-a3f4-fd3eef6ba711",
@@ -120599,13 +121543,25 @@
     {
       "id": "b9725c22-a289-4ed6-981d-a3d3261d3eed",
       "part-of-speech": "preposition",
-      "english": "around; at",
+      "english": "around",
+      "german": "um",
+      "cefr": "A1",
+      "context": "+ accusative",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ebdb0700-fcfb-4e20-8344-efc04dbf3d8f",
+      "part-of-speech": "preposition",
+      "english": "at (a time)",
       "german": "um",
       "cefr": "A1",
       "context": "+ accusative; clock time",
       "register": [
         "All"
-      ]
+      ],
+      "image": "at-time"
     },
     {
       "id": "adb52634-c0da-4ffd-bc03-fc0416ab0bc9",
@@ -120633,9 +121589,20 @@
     {
       "id": "18165077-6013-4311-8ceb-6a12faa27f35",
       "part-of-speech": "preposition",
-      "english": "except for; down to",
+      "english": "except for",
       "german": "bis auf",
       "cefr": "B2",
+      "context": "+ accusative",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "354bc4b7-556c-43e2-b31b-043451661b5e",
+      "part-of-speech": "preposition",
+      "english": "down to",
+      "german": "bis auf",
+      "cefr": "C1",
       "context": "+ accusative",
       "register": [
         "All"
@@ -120655,7 +121622,7 @@
     {
       "id": "00faa84f-eefb-451a-ba08-d5ee0fc56d31",
       "part-of-speech": "preposition",
-      "english": "by, via; per",
+      "english": "by, via, per",
       "german": "per",
       "cefr": "B2",
       "context": "usually no article (per E-Mail)",
@@ -121132,7 +122099,7 @@
     {
       "id": "2df917ce-84a5-477b-a836-a3ad8fdfc0b2",
       "part-of-speech": "conjunction",
-      "english": "as well as; as soon as",
+      "english": "as well as",
       "german": "sowie",
       "cefr": "B2",
       "context": "no change in word order (as well as)",
@@ -121141,11 +122108,32 @@
       ]
     },
     {
+      "id": "f05a7f48-e2f3-4956-9ae1-60045330116e",
+      "part-of-speech": "conjunction",
+      "english": "as soon as",
+      "german": "sowie",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "50ac2ca1-cfe1-4bd2-8efd-ab202131de36",
       "part-of-speech": "conjunction",
-      "english": "or; respectively",
+      "english": "or (rather)",
       "german": "beziehungsweise",
       "cefr": "B2",
+      "context": "no change in word order; abbreviated bzw.",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "081bddd9-24dc-42db-bd52-64690190bc32",
+      "part-of-speech": "conjunction",
+      "english": "respectively",
+      "german": "beziehungsweise",
+      "cefr": "C1",
       "context": "no change in word order; abbreviated bzw.",
       "register": [
         "All"
@@ -121178,7 +122166,7 @@
     {
       "id": "1a96069a-59b1-4af5-b2b1-69fc8cfe52ad",
       "part-of-speech": "conjunction",
-      "english": "if; when, whenever",
+      "english": "if",
       "german": "wenn",
       "cefr": "A1",
       "context": "verb goes to the end of the clause",
@@ -121188,28 +122176,74 @@
       "image": "if"
     },
     {
-      "id": "8cfedb37-939a-4952-b791-4f180404d4d2",
+      "id": "290c532d-df6f-48ab-9fc1-b3c0def3bd05",
       "part-of-speech": "conjunction",
-      "english": "when; than; as",
-      "german": "als",
+      "english": "when, whenever",
+      "german": "wenn",
       "cefr": "A1",
-      "context": "verb goes to the end of the clause (when); after a comparative: than; single event in the past",
+      "context": "verb goes to the end of the clause",
       "register": [
         "All"
       ],
       "image": "when-conj"
     },
     {
+      "id": "8cfedb37-939a-4952-b791-4f180404d4d2",
+      "part-of-speech": "conjunction",
+      "english": "when",
+      "german": "als",
+      "cefr": "A1",
+      "context": "verb goes to the end of the clause; single event in the past",
+      "register": [
+        "All"
+      ],
+      "image": "when-conj"
+    },
+    {
+      "id": "249bbd7f-6527-4651-9bfa-566a98a2439e",
+      "part-of-speech": "conjunction",
+      "english": "than",
+      "german": "als",
+      "cefr": "A1",
+      "context": "after a comparative",
+      "register": [
+        "All"
+      ],
+      "image": "than"
+    },
+    {
+      "id": "57fbc54c-c790-42b1-b43d-e1ff71cbeb7a",
+      "part-of-speech": "conjunction",
+      "english": "as",
+      "german": "als",
+      "cefr": "A2",
+      "context": "als Lehrer: as a teacher",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "06903d8b-e574-47e5-82b6-03a112361b93",
       "part-of-speech": "conjunction",
-      "english": "as, like; how",
+      "english": "how",
       "german": "wie",
       "cefr": "A1",
-      "context": "comparison: so groß wie (as big as)",
       "register": [
         "All"
       ],
       "image": "how"
+    },
+    {
+      "id": "4bff9582-a1a6-49dc-8a9f-efc950a22c9b",
+      "part-of-speech": "conjunction",
+      "english": "as, like",
+      "german": "wie",
+      "cefr": "A1",
+      "context": "so groß wie: as big as",
+      "register": [
+        "All"
+      ],
+      "image": "like-as"
     },
     {
       "id": "2dcacdfd-8e49-4319-80da-9141d7f81a32",
@@ -121642,14 +122676,26 @@
     {
       "id": "4aa11005-8e3f-4512-b1c7-27a400ea6a29",
       "part-of-speech": "noun",
-      "english": "carrion; beast, swine",
+      "english": "carrion",
       "german": "Aas",
       "gender": "neuter",
       "plural": "Aase",
       "cefr": "C2",
-      "context": "insult plural: Äser",
       "register": [
         "All"
+      ]
+    },
+    {
+      "id": "66a76541-65e3-49d1-af3b-eea3bb68089c",
+      "part-of-speech": "noun",
+      "english": "beast, swine",
+      "german": "Aas",
+      "gender": "neuter",
+      "plural": "Aase",
+      "cefr": "C2",
+      "context": "insult; plural Äser",
+      "register": [
+        "umgangssprachlich"
       ]
     },
     {
@@ -121669,7 +122715,17 @@
     {
       "id": "eed248e6-7345-4c33-95b3-324ccd1bba57",
       "part-of-speech": "verb",
-      "english": "secrete; isolate, separate",
+      "english": "secrete",
+      "german": "absondern",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "518bbd90-ce40-4393-93ad-c98d0211a0fb",
+      "part-of-speech": "verb",
+      "english": "isolate, separate",
       "german": "absondern",
       "cefr": "C2",
       "context": "sich absondern: keep oneself apart",
@@ -121680,10 +122736,30 @@
     {
       "id": "73af28aa-7e6d-4b73-a34f-28eac21d9ac5",
       "part-of-speech": "verb",
-      "english": "repel; push off; sell off",
+      "english": "repel",
       "german": "abstoßen",
       "cefr": "C1",
       "context": "also figuratively: das stößt mich ab, that repels me",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3f94b6f8-60b1-4938-b495-ace1221be1b8",
+      "part-of-speech": "verb",
+      "english": "push off",
+      "german": "abstoßen",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "516b45ff-0f27-4430-9647-b98f5012a4f3",
+      "part-of-speech": "verb",
+      "english": "sell off",
+      "german": "abstoßen",
+      "cefr": "C1",
       "register": [
         "All"
       ]
@@ -121713,7 +122789,7 @@
     {
       "id": "83eaa1e7-e78c-4e0a-bded-42bcf75c8ce7",
       "part-of-speech": "verb",
-      "english": "ostracize, outlaw; condemn",
+      "english": "ostracize, outlaw, condemn",
       "german": "ächten",
       "cefr": "C2",
       "register": [
@@ -121802,7 +122878,17 @@
     {
       "id": "a3dd4775-d2cc-4a9e-90e1-5dc5b7562b3b",
       "part-of-speech": "adverb",
-      "english": "at most; if need be",
+      "english": "at most",
+      "german": "allenfalls",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1d9e3f3b-a512-49a6-83e2-fc86b8e06d67",
+      "part-of-speech": "adverb",
+      "english": "if need be",
       "german": "allenfalls",
       "cefr": "C1",
       "register": [
@@ -122122,10 +123208,21 @@
     {
       "id": "7a2214f2-ff9c-4cf2-9774-ec7ea582561e",
       "part-of-speech": "adjective",
-      "english": "bad, severe; very",
+      "english": "bad, severe",
       "german": "arg",
       "cefr": "C1",
-      "context": "im Argen liegen: be in a bad way; regional",
+      "context": "im Argen liegen: be in a bad way",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2a05f8d1-f9a0-4984-bd36-3acc2184370d",
+      "part-of-speech": "adjective",
+      "english": "very",
+      "german": "arg",
+      "cefr": "C1",
+      "context": "regional",
       "register": [
         "All"
       ]
@@ -122177,12 +123274,24 @@
     {
       "id": "10ca3f74-55f8-4d98-a7ad-2e20eae1a21d",
       "part-of-speech": "noun",
-      "english": "fitting; instrument",
+      "english": "fitting, faucet",
       "german": "Armatur",
       "gender": "feminine",
       "plural": "Armaturen",
       "cefr": "C2",
-      "context": "faucet, valve",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "078f8d2c-0b9d-4919-b147-dc475b3177d2",
+      "part-of-speech": "noun",
+      "english": "instrument",
+      "german": "Armatur",
+      "gender": "feminine",
+      "plural": "Armaturen",
+      "cefr": "C2",
+      "context": "on a dashboard",
       "register": [
         "All"
       ]
@@ -122268,7 +123377,7 @@
     {
       "id": "cfb6a246-9fd9-4ca1-b7a2-96d1f04235b3",
       "part-of-speech": "verb",
-      "english": "etch; corrode",
+      "english": "etch, corrode",
       "german": "ätzen",
       "cefr": "C2",
       "context": "also colloquial: be nasty, sneer",
@@ -122289,7 +123398,7 @@
     {
       "id": "e1760387-1b37-4089-8435-34e235e869d3",
       "part-of-speech": "verb",
-      "english": "part, separate; diverge",
+      "english": "part, separate, diverge",
       "german": "auseinandergehen",
       "cefr": "C1",
       "context": "formerly written auseinander gehen; opinions: die Meinungen gehen auseinander",
@@ -122311,7 +123420,7 @@
     {
       "id": "59496a08-9267-47b7-8c5c-38066b37f28f",
       "part-of-speech": "noun",
-      "english": "exterior; appearance",
+      "english": "exterior, appearance",
       "german": "Äußere",
       "gender": "neuter",
       "cefr": "C1",
@@ -122615,7 +123724,7 @@
     {
       "id": "4715a598-5868-466c-8517-67cffe64cfbf",
       "part-of-speech": "adverb",
-      "english": "still; yet",
+      "english": "still, yet",
       "german": "noch",
       "cefr": "A1",
       "register": [
@@ -122960,13 +124069,24 @@
     {
       "id": "9a25ed5d-d179-4ab0-9c99-d56b65c27df5",
       "part-of-speech": "interjection",
-      "english": "here you go; you're welcome",
+      "english": "here you go",
       "german": "bitte schön",
       "cefr": "A1",
       "register": [
         "All"
       ],
       "image": "here-you-go"
+    },
+    {
+      "id": "a117ff71-3ed6-446a-818d-247b9245fa63",
+      "part-of-speech": "interjection",
+      "english": "you're welcome",
+      "german": "bitte schön",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "youre-welcome"
     },
     {
       "id": "81e2b78f-6fdc-4190-90b0-860f80b97e5a",
@@ -123213,7 +124333,7 @@
     {
       "id": "89719f4c-44fd-4707-a82e-5d5e0d99724d",
       "part-of-speech": "pronoun",
-      "english": "all; everyone",
+      "english": "all, everyone",
       "german": "alle",
       "cefr": "A1",
       "register": [
@@ -123260,7 +124380,7 @@
     {
       "id": "b537c6d7-9309-4231-9549-d739b95482c1",
       "part-of-speech": "adjective",
-      "english": "her; their",
+      "english": "their",
       "german": "ihr",
       "cefr": "A1",
       "context": "ihr, ihre",
@@ -123268,6 +124388,18 @@
         "All"
       ],
       "image": "their"
+    },
+    {
+      "id": "a49df691-56cc-4daf-a153-22cf8bf5dc6e",
+      "part-of-speech": "adjective",
+      "english": "her",
+      "german": "ihr",
+      "cefr": "A1",
+      "context": "ihr, ihre",
+      "register": [
+        "All"
+      ],
+      "image": "his-her"
     },
     {
       "id": "c295ff0f-d8b2-409b-8ebc-484f90fbfba6",
@@ -123515,6 +124647,393 @@
         "All"
       ],
       "image": "youre-welcome"
+    },
+    {
+      "id": "9355095d-8a54-4cdb-a7da-42b2dc192853",
+      "part-of-speech": "verb",
+      "english": "dig (with an excavator)",
+      "german": "baggern",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "31576fcd-5f97-4efc-b134-c5fe91abc594",
+      "part-of-speech": "noun",
+      "english": "stretcher",
+      "german": "Bahre",
+      "gender": "feminine",
+      "plural": "Bahren",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "32203827-30f2-4a97-a4c8-12bd2b88df66",
+      "part-of-speech": "verb",
+      "english": "lay out (a body), lay in state",
+      "german": "aufbahren",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2c426412-5b45-46cf-91a4-326b38070d1c",
+      "part-of-speech": "adverb",
+      "english": "almost",
+      "german": "bald",
+      "cefr": "C2",
+      "register": [
+        "umgangssprachlich"
+      ]
+    },
+    {
+      "id": "638856da-a812-4f33-ad6f-77bd3a52e012",
+      "part-of-speech": "noun",
+      "english": "brat",
+      "german": "Balg",
+      "gender": "masculine",
+      "plural": "Bälger",
+      "cefr": "C2",
+      "context": "child",
+      "register": [
+        "umgangssprachlich"
+      ]
+    },
+    {
+      "id": "091fc5b3-a935-4026-9f35-1bc4b92a8df2",
+      "part-of-speech": "verb",
+      "english": "scuffle, roughhouse",
+      "german": "sich balgen",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ff2f7144-b9cc-4d8c-b1d4-84346c865876",
+      "part-of-speech": "noun",
+      "english": "balm",
+      "german": "Balsam",
+      "gender": "masculine",
+      "plural": "Balsame",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9b256c5d-2a44-4508-99d4-c62484bfbef2",
+      "part-of-speech": "verb",
+      "english": "perform a courtship display",
+      "german": "balzen",
+      "cefr": "C2",
+      "context": "birds",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dc2947f3-3ac6-40a0-83ad-b433c41e62a2",
+      "part-of-speech": "noun",
+      "english": "the jitters",
+      "german": "Bammel",
+      "gender": "masculine",
+      "cefr": "C2",
+      "context": "Bammel haben: to be scared",
+      "register": [
+        "umgangssprachlich"
+      ]
+    },
+    {
+      "id": "707bf7c9-ed31-48ae-80a7-ad45b3c01de2",
+      "part-of-speech": "noun",
+      "english": "philistine",
+      "german": "Banause",
+      "gender": "masculine",
+      "plural": "Banausen",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "036783c6-910c-4859-9f93-4b4c3a92dd34",
+      "part-of-speech": "verb",
+      "english": "tame, control",
+      "german": "bändigen",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c0f1a126-945a-4b11-99aa-69a9c891d8ef",
+      "part-of-speech": "adjective",
+      "english": "anxious, afraid",
+      "german": "bang",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9a1f0137-4743-4c73-8b76-9316553ee082",
+      "part-of-speech": "adjective",
+      "english": "anxious, afraid",
+      "german": "bange",
+      "cefr": "C2",
+      "context": "mir ist bange: I’m afraid",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dc5f3cf8-4e59-4d21-9294-3d534a7c6c27",
+      "part-of-speech": "verb",
+      "english": "fear, worry",
+      "german": "bangen",
+      "cefr": "C2",
+      "context": "um jemanden bangen: to fear for someone",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "89022595-4cc0-4b59-8382-f82e5c9d0adf",
+      "part-of-speech": "verb",
+      "english": "spellbind, captivate",
+      "german": "bannen",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "96aef9e8-ea9f-4d8f-85d7-20ea4ebf491b",
+      "part-of-speech": "verb",
+      "english": "ward off, avert",
+      "german": "bannen",
+      "cefr": "C2",
+      "context": "a danger",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b70c3464-6e3f-4a5c-a0c4-126913281260",
+      "part-of-speech": "noun",
+      "english": "hut, shack",
+      "german": "Baracke",
+      "gender": "feminine",
+      "plural": "Baracken",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c9161885-4333-44c8-a076-46dea8eeb824",
+      "part-of-speech": "adjective",
+      "english": "grumpy, gruff",
+      "german": "bärbeißig",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dea7774a-9f2e-4873-9b69-3414158e6d15",
+      "part-of-speech": "adjective",
+      "english": "merciful, compassionate",
+      "german": "barmherzig",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2f0b56f6-e207-4048-8864-2125e522d8a3",
+      "part-of-speech": "noun",
+      "english": "bar, ingot",
+      "german": "Barren",
+      "gender": "masculine",
+      "plural": "Barren",
+      "cefr": "C2",
+      "context": "gold, silver",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f69a971f-b907-4f75-8953-a66ca83dfb5d",
+      "part-of-speech": "noun",
+      "english": "parallel bars",
+      "german": "Barren",
+      "gender": "masculine",
+      "plural": "Barren",
+      "cefr": "C2",
+      "context": "gymnastics",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "9cc79d88-295e-453b-b9b2-64771e42c655",
+      "part-of-speech": "adjective",
+      "english": "curt, brusque",
+      "german": "barsch",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6dfab0cf-67be-46fc-be6e-db7a8b8e6977",
+      "part-of-speech": "noun",
+      "english": "raffia, bast",
+      "german": "Bast",
+      "gender": "masculine",
+      "plural": "Baste",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0ab7882d-e5cb-4df8-afd0-6fddc7375b87",
+      "part-of-speech": "noun",
+      "english": "lump, chunk",
+      "german": "Batzen",
+      "gender": "masculine",
+      "plural": "Batzen",
+      "cefr": "C2",
+      "register": [
+        "umgangssprachlich"
+      ]
+    },
+    {
+      "id": "12a70851-c832-41f5-b158-1e861f27736e",
+      "part-of-speech": "adjective",
+      "english": "bulbous, potbellied",
+      "german": "bauchig",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "abd979a3-8ba7-49ad-8ec9-3e1d7a87364e",
+      "part-of-speech": "adjective",
+      "english": "structural",
+      "german": "baulich",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a517734b-d093-427d-becd-3e426ee277a6",
+      "part-of-speech": "noun",
+      "english": "linden (tree)",
+      "german": "Linde",
+      "gender": "feminine",
+      "plural": "Linden",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "23c77dad-3384-4637-905a-8c1a001a10dd",
+      "part-of-speech": "noun",
+      "english": "poplar",
+      "german": "Pappel",
+      "gender": "feminine",
+      "plural": "Pappeln",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3fcca830-c7b8-41fa-b60e-dae81ee63c3f",
+      "part-of-speech": "noun",
+      "english": "willow",
+      "german": "Weide",
+      "gender": "feminine",
+      "plural": "Weiden",
+      "cefr": "C1",
+      "context": "tree",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ea331365-15aa-4f56-9202-00268e4c26fe",
+      "part-of-speech": "verb",
+      "english": "rear up",
+      "german": "sich bäumen",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a0f91966-eeee-448d-8859-1aa39ec7ceb7",
+      "part-of-speech": "noun",
+      "english": "wad, pad",
+      "german": "Bausch",
+      "gender": "masculine",
+      "plural": "Bäusche",
+      "cefr": "C2",
+      "context": "of cotton, cloth",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "42692777-00d9-4aca-b3c7-ddc97b270346",
+      "part-of-speech": "adjective",
+      "english": "deliberate, unhurried",
+      "german": "bedächtig",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "bfa7daeb-3b8b-4e08-8ba8-c2f352aefdff",
+      "part-of-speech": "adjective",
+      "english": "regrettable, unfortunate",
+      "german": "bedauerlich",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "1c959290-a399-4ff8-a1de-369f411c135b",
+      "part-of-speech": "adverb",
+      "english": "regrettably, unfortunately",
+      "german": "bedauerlicherweise",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "33a37e98-34b8-43c3-a156-d17b010b2dac",
+      "part-of-speech": "adjective",
+      "english": "pitiable",
+      "german": "bedauernswert",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ]
     }
   ]
 }

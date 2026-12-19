@@ -1,5 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path class="pic-accent" d="M48 88V44c0-8-2-16-6-24-2-4-8-2-7 3l3 22-6 30c-1 6 4 13 16 13z" stroke-width="2"/>
-  <path class="pic-accent" d="M52 88V44c0-8 2-16 6-24 2-4 8-2 7 3l-3 22 6 30c1 6-4 13-16 13z" stroke-width="2"/>
-  <path d="M24 20l6 5M18 36h7M76 20l-6 5M82 36h-7" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path class="pic-accent-soft" style="stroke:none" d="M50 18C50 13 47 10 44 11C40 12 39 18 39 28L39 62L50 66Z"/>
+  <path class="pic-accent-soft" style="stroke:none" d="M50 18C50 13 53 10 56 11C60 12 61 18 61 28L61 62L50 66Z"/>
+  <path d="M50 18C50 13 47 10 44 11C40 12 39 18 39 28V61L14 84c-3 3-2 8 2 10 3 1 5 1 7-1L46 71L50 66Z"/>
+  <path d="M50 18C50 13 53 10 56 11C60 12 61 18 61 28V61L86 84c3 3 2 8-2 10-3 1-5 1-7-1L54 71L50 66Z"/>
+  <path d="M41 23c2 0 4 1 5 2.5M59 23c-2 0-4 1-5 2.5" stroke-width="2"/>
+  <path d="M49 63c-4-2-5-8-4-14 0-3 2-5 4-5M51 63c4-2 5-8 4-14 0-3-2-5-4-5"/>
+  <path d="M22 18l6 5M16 34h7M78 18l-6 5M84 34h-7"/>
 </svg>

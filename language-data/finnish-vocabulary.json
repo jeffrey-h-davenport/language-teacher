@@ -702,9 +702,11 @@
     {
       "id": "b4354ee9-4403-4e73-80ab-94bf1bb1d002",
       "part-of-speech": "inflection",
-      "english": "yes/no question particle: attached to the focused word to turn a statement into a question (e.g., tuletko? = are you coming?)",
+      "english": "yes/no question",
       "finnish": "-ko/-kö",
       "cefr": "A1",
+      "notes": "tuletko? (are you coming?)",
+      "grammar": "goes on the word being asked about",
       "register": [
         "All"
       ]

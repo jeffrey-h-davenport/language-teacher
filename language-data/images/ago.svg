@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 78h82" stroke-width="3"/>
+  <circle class="pic-accent" cx="22" cy="78" r="5"/>
+  <g><circle cx="82" cy="40" r="6"/><path d="M82 46v18M82 64l-5 14M82 64l5 14M82 52l-7 6M82 52l7 6"/></g>
+  <path class="pic-accent-line" d="M74 60C64 28 36 28 25 66M25 66l-5-9M25 66l9-5" stroke-width="3.5"/>
+  <circle cx="48" cy="16" r="9" stroke-width="2.5"/><path d="M48 16V11M48 16l-4 2" stroke-width="2"/>
+</svg>

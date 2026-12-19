@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 76h88M88 70l6 6-6 6" stroke-width="3"/>
+  <path d="M20 70v12M36 70v12M68 70v12" stroke-width="2.5"/>
+  <circle class="pic-accent" cx="52" cy="76" r="6"/>
+  <path class="pic-accent-line" d="M52 50v14M46 58l6 6 6-6" stroke-width="3.5"/>
+  <circle cx="52" cy="26" r="16"/>
+  <path d="M52 26V16M52 26h8" stroke-width="3"/>
+</svg>

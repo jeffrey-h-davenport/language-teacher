@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path class="pic-accent-line" d="M30 26c6-6 12-6 20 0s14 6 20 0M30 42c6-6 12-6 20 0s14 6 20 0" stroke-width="5"/>
+  <rect x="10" y="64" width="80" height="18" rx="2"/>
+  <path d="M20 64v8M30 64v5M40 64v8M50 64v5M60 64v8M70 64v5M80 64v8" stroke-width="2.5"/>
+  <rect class="pic-accent-soft" x="40" y="58" width="20" height="30" rx="3" stroke-width="2.5"/>
+</svg>

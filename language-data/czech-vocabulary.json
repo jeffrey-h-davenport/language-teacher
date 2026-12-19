@@ -12,7 +12,7 @@
     {
       "id": "8a63b29a-4794-4056-b664-5259489d8150",
       "part-of-speech": "adverb",
-      "english": "so; like that",
+      "english": "so",
       "czech": "tak",
       "ipa": "[ˈtak]",
       "cefr": "A1",
@@ -20,6 +20,18 @@
         "All"
       ],
       "image": "so"
+    },
+    {
+      "id": "53eb742e-43fd-4d10-a98c-e2d1076d0248",
+      "part-of-speech": "adverb",
+      "english": "like that, that way",
+      "czech": "tak",
+      "ipa": "[ˈtak]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "like-that"
     },
     {
       "id": "42dc43b5-89f1-4992-9eed-adb520c49fc6",
@@ -116,7 +128,7 @@
     {
       "id": "90f5a21b-9c8c-4fc5-8157-207923b61f67",
       "part-of-speech": "adverb",
-      "english": "how; as, like",
+      "english": "how",
       "czech": "jak",
       "ipa": "[ˈjak]",
       "cefr": "A1",
@@ -124,6 +136,18 @@
         "All"
       ],
       "image": "how"
+    },
+    {
+      "id": "7da9a818-c440-42d1-bffd-3b6f1c10f2fa",
+      "part-of-speech": "adverb",
+      "english": "as, like",
+      "czech": "jak",
+      "ipa": "[ˈjak]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "like-as"
     },
     {
       "id": "444aac76-4a4b-40b6-83a8-6c5ac0558093",
@@ -201,7 +225,7 @@
     {
       "id": "7503fee6-7772-447f-919b-847956891eb5",
       "part-of-speech": "adverb",
-      "english": "well; OK",
+      "english": "well, OK",
       "czech": "dobře",
       "ipa": "[ˈdobr̝ɛ]",
       "cefr": "A1",
@@ -238,7 +262,7 @@
     {
       "id": "92f45be5-8290-46e1-af98-97b547eba802",
       "part-of-speech": "interjection",
-      "english": "well; yeah",
+      "english": "well, yeah",
       "czech": "no",
       "ipa": "[ˈno]",
       "cefr": "A1",
@@ -511,7 +535,7 @@
     {
       "id": "3651db0f-6095-4aa8-aced-9c6333ba4605",
       "part-of-speech": "adverb",
-      "english": "very, a lot; too (much)",
+      "english": "very, a lot, too (much)",
       "czech": "moc",
       "ipa": "[ˈmot͡s]",
       "cefr": "A1",
@@ -864,7 +888,7 @@
     {
       "id": "07ebee59-4727-424b-af3b-6f47f82dde9e",
       "part-of-speech": "adverb",
-      "english": "really; indeed",
+      "english": "really, indeed",
       "czech": "opravdu",
       "ipa": "[ˈopravdu]",
       "cefr": "A1",
@@ -877,7 +901,7 @@
     {
       "id": "3327e40f-ae2f-4a37-8e9d-ab2da6bfd36c",
       "part-of-speech": "adverb",
-      "english": "probably; about",
+      "english": "probably",
       "czech": "asi",
       "ipa": "[ˈasɪ]",
       "cefr": "A1",
@@ -885,6 +909,18 @@
         "All"
       ],
       "image": "probably"
+    },
+    {
+      "id": "65efbffd-8609-4ec7-8a15-7c8e0df3aec2",
+      "part-of-speech": "adverb",
+      "english": "about, approximately",
+      "czech": "asi",
+      "ipa": "[ˈasɪ]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "approximately"
     },
     {
       "id": "fcc16831-a6c5-4fd6-8120-2313e7065554",
@@ -2111,7 +2147,7 @@
     {
       "id": "84d7e62b-eaeb-433e-a7cb-8748ae85f574",
       "part-of-speech": "noun",
-      "english": "a couple, a few; pair",
+      "english": "pair",
       "czech": "pár",
       "gender": "masculine",
       "plural": "páry",
@@ -2125,82 +2161,94 @@
           "grammar": "nominative pl",
           "form": "páry",
           "ipa": "[ˈpaːrɪ]",
-          "english": "pairs, couple"
+          "english": "pairs"
         },
         {
           "grammar": "genitive sg",
           "form": "páru",
           "ipa": "[ˈpaːru]",
-          "english": "of the pair, couple"
+          "english": "of the pair"
         },
         {
           "grammar": "genitive pl",
           "form": "párů",
           "ipa": "[ˈpaːruː]",
-          "english": "of the pairs, couple"
+          "english": "of the pairs"
         },
         {
           "grammar": "dative sg",
           "form": "páru",
           "ipa": "[ˈpaːru]",
-          "english": "to the pair, couple"
+          "english": "to the pair"
         },
         {
           "grammar": "dative pl",
           "form": "párům",
           "ipa": "[ˈpaːruːm]",
-          "english": "to the air, couple"
+          "english": "to the pairs"
         },
         {
           "grammar": "accusative sg",
           "form": "pár",
           "ipa": "[ˈpaːr]",
-          "english": "(have the) pair, couple"
+          "english": "(have the) pair"
         },
         {
           "grammar": "accusative pl",
           "form": "páry",
           "ipa": "[ˈpaːrɪ]",
-          "english": "(have the) pairs, couple"
+          "english": "(have the) pairs"
         },
         {
           "grammar": "vocative sg",
           "form": "páre",
           "ipa": "[ˈpaːrɛ]",
-          "english": "pair, couple!"
+          "english": "pair!"
         },
         {
           "grammar": "vocative pl",
           "form": "páry",
           "ipa": "[ˈpaːrɪ]",
-          "english": "couples!"
+          "english": "pairs!"
         },
         {
           "grammar": "locative sg",
           "form": "páru",
           "ipa": "[ˈpaːru]",
-          "english": "about the pair, couple"
+          "english": "about the pair"
         },
         {
           "grammar": "locative pl",
           "form": "párech",
           "ipa": "[ˈpaːrɛx]",
-          "english": "about the pairs, couple"
+          "english": "about the pairs"
         },
         {
           "grammar": "instrumental sg",
           "form": "párem",
           "ipa": "[ˈpaːrɛm]",
-          "english": "with the pair, couple"
+          "english": "with the pair"
         },
         {
           "grammar": "instrumental pl",
           "form": "páry",
           "ipa": "[ˈpaːrɪ]",
-          "english": "with the air, couple"
+          "english": "with the pairs"
         }
       ],
       "image": "pair"
+    },
+    {
+      "id": "85bf31fa-b423-403e-a3ad-cf404bdf172a",
+      "part-of-speech": "pronoun",
+      "english": "a few, a couple",
+      "czech": "pár",
+      "ipa": "[ˈpaːr]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "few"
     },
     {
       "id": "27a7dbf1-7f23-4f9d-8894-d18d92e52d9a",
@@ -2217,7 +2265,7 @@
     {
       "id": "907dea89-bb87-4692-9c16-500c2855f57e",
       "part-of-speech": "adverb",
-      "english": "sure, of course; clearly",
+      "english": "sure, of course",
       "czech": "jasně",
       "ipa": "[ˈjasɲɛ]",
       "cefr": "A1",
@@ -2225,6 +2273,18 @@
         "All"
       ],
       "image": "sure"
+    },
+    {
+      "id": "918de0e6-e432-4d82-b64c-17a0b279a04e",
+      "part-of-speech": "adverb",
+      "english": "clearly",
+      "czech": "jasně",
+      "ipa": "[ˈjasɲɛ]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "image": "clear"
     },
     {
       "id": "b2b3ddb2-f6f9-4c3b-8fb5-4d4cbd580418",
@@ -3635,7 +3695,7 @@
     {
       "id": "b97eaef6-0c79-4a6a-af4c-8576d8330154",
       "part-of-speech": "adverb",
-      "english": "anyway; the same, equally",
+      "english": "anyway",
       "czech": "stejně",
       "ipa": "[ˈstɛjɲɛ]",
       "cefr": "A1",
@@ -3643,6 +3703,18 @@
         "All"
       ],
       "image": "anyway"
+    },
+    {
+      "id": "b8cb98bb-fc12-445b-be60-8bad31151c3e",
+      "part-of-speech": "adverb",
+      "english": "the same, equally",
+      "czech": "stejně",
+      "ipa": "[ˈstɛjɲɛ]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "image": "same"
     },
     {
       "id": "3130a18a-bf44-4b4a-aefc-f4f99483a2c2",
@@ -3659,7 +3731,7 @@
     {
       "id": "dd4ca733-483b-4c98-9a76-42918ae254d7",
       "part-of-speech": "adverb",
-      "english": "further, farther; come in!",
+      "english": "further, farther",
       "czech": "dál",
       "ipa": "[ˈdaːl]",
       "cefr": "A1",
@@ -3667,6 +3739,18 @@
         "All"
       ],
       "image": "further"
+    },
+    {
+      "id": "c4fe232d-47a8-4efe-a754-6c2cce143912",
+      "part-of-speech": "interjection",
+      "english": "come in!",
+      "czech": "dál",
+      "ipa": "[ˈdaːl]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "come-in"
     },
     {
       "id": "590c4e9a-06ec-4ed8-821c-6543b538c94a",
@@ -5369,7 +5453,7 @@
     {
       "id": "9171f0ea-b57b-44e4-86c2-9810c000e231",
       "part-of-speech": "preposition",
-      "english": "according to; along",
+      "english": "according to",
       "czech": "podle",
       "ipa": "[ˈpodlɛ]",
       "cefr": "A1",
@@ -5378,6 +5462,18 @@
         "All"
       ],
       "image": "according-to"
+    },
+    {
+      "id": "e73405c7-a89a-42e0-8773-f7a2bb9daa93",
+      "part-of-speech": "preposition",
+      "english": "along",
+      "czech": "podle",
+      "ipa": "[ˈpodlɛ]",
+      "cefr": "B1",
+      "context": "+ genitive",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "8113c986-051c-4510-9c26-42d5e102891e",
@@ -5905,15 +6001,39 @@
     {
       "id": "13d40a26-e272-4af0-bc8f-25071667d6ab",
       "part-of-speech": "adverb",
-      "english": "maybe; for example; needed",
+      "english": "maybe",
       "czech": "třeba",
       "ipa": "[ˈtr̝̊ɛba]",
       "cefr": "A1",
-      "context": "je třeba: it is necessary",
       "register": [
         "All"
       ],
       "image": "maybe"
+    },
+    {
+      "id": "e301b358-26b8-4f16-bfa8-48cc1d848b34",
+      "part-of-speech": "adverb",
+      "english": "for example",
+      "czech": "třeba",
+      "ipa": "[ˈtr̝̊ɛba]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "example"
+    },
+    {
+      "id": "5ff3d95f-158c-42dc-a8ad-824ff5c3bf78",
+      "part-of-speech": "adverb",
+      "english": "necessary",
+      "czech": "třeba",
+      "ipa": "[ˈtr̝̊ɛba]",
+      "cefr": "A1",
+      "context": "je třeba",
+      "register": [
+        "All"
+      ],
+      "image": "need"
     },
     {
       "id": "d6b3fe89-c9d8-46b0-917f-280f68624948",
@@ -7016,7 +7136,7 @@
     {
       "id": "ec40f6ce-3ae7-4f6b-b343-adbdd9fb246b",
       "part-of-speech": "preposition",
-      "english": "against; opposite",
+      "english": "against",
       "czech": "proti",
       "ipa": "[ˈprocɪ]",
       "cefr": "A1",
@@ -7025,6 +7145,18 @@
         "All"
       ],
       "image": "against"
+    },
+    {
+      "id": "b5394323-b247-42ed-b4ec-5cd1677da910",
+      "part-of-speech": "preposition",
+      "english": "opposite, across from",
+      "czech": "proti",
+      "ipa": "[ˈprocɪ]",
+      "cefr": "B1",
+      "context": "+ dative",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "f544d806-912e-46d2-8edc-9d0f472fd07e",
@@ -7549,7 +7681,7 @@
     {
       "id": "ebaa0fc9-b26e-46c5-8432-9460d6896615",
       "part-of-speech": "noun",
-      "english": "luck; happiness",
+      "english": "luck, happiness",
       "czech": "štěstí",
       "gender": "neuter",
       "plural": "štěstí",
@@ -7959,7 +8091,7 @@
     {
       "id": "a2509186-9bd6-47c2-af15-255b3f2f86d8",
       "part-of-speech": "verb",
-      "english": "to leave; to let",
+      "english": "to leave (behind)",
       "czech": "nechat",
       "ipa": "[ˈnɛxat]",
       "cefr": "A1",
@@ -8083,6 +8215,134 @@
         }
       ],
       "image": "leave-behind"
+    },
+    {
+      "id": "a779ed70-fe8b-4f67-a20c-eddc8d955019",
+      "part-of-speech": "verb",
+      "english": "to let",
+      "czech": "nechat",
+      "ipa": "[ˈnɛxat]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "past 1sg",
+          "form": "jsem nechal(a)",
+          "ipa": "[ˈsɛm ˈnɛxal(a)]",
+          "english": "I let"
+        },
+        {
+          "grammar": "past 2sg",
+          "form": "jsi nechal(a)",
+          "ipa": "[ˈsɪ ˈnɛxal(a)]",
+          "english": "you let"
+        },
+        {
+          "grammar": "past 3sg masc.",
+          "form": "nechal",
+          "ipa": "[ˈnɛxal]",
+          "english": "he let"
+        },
+        {
+          "grammar": "past 3sg fem.",
+          "form": "nechala",
+          "ipa": "[ˈnɛxala]",
+          "english": "she let"
+        },
+        {
+          "grammar": "past 3sg neut.",
+          "form": "nechalo",
+          "ipa": "[ˈnɛxalo]",
+          "english": "it let"
+        },
+        {
+          "grammar": "past 1pl masc.",
+          "form": "jsme nechali",
+          "ipa": "[ˈsmɛ ˈnɛxalɪ]",
+          "english": "we let (masc.)"
+        },
+        {
+          "grammar": "past 1pl fem.",
+          "form": "jsme nechaly",
+          "ipa": "[ˈsmɛ ˈnɛxalɪ]",
+          "english": "we let (fem.)"
+        },
+        {
+          "grammar": "past 2pl masc.",
+          "form": "jste nechali",
+          "ipa": "[ˈstɛ ˈnɛxalɪ]",
+          "english": "you all let (masc.)"
+        },
+        {
+          "grammar": "past 2pl fem.",
+          "form": "jste nechaly",
+          "ipa": "[ˈstɛ ˈnɛxalɪ]",
+          "english": "you all let (fem.)"
+        },
+        {
+          "grammar": "past 3pl masc.",
+          "form": "nechali",
+          "ipa": "[ˈnɛxalɪ]",
+          "english": "they let (masc.)"
+        },
+        {
+          "grammar": "past 3pl fem.",
+          "form": "nechaly",
+          "ipa": "[ˈnɛxalɪ]",
+          "english": "they let (fem.)"
+        },
+        {
+          "grammar": "cond. 1sg",
+          "form": "bych nechal(a)",
+          "ipa": "[ˈbɪx ˈnɛxal(a)]",
+          "english": "I would let"
+        },
+        {
+          "grammar": "cond. 2sg",
+          "form": "bys nechal(a)",
+          "ipa": "[ˈbɪs ˈnɛxal(a)]",
+          "english": "you would let"
+        },
+        {
+          "grammar": "cond. 3sg masc.",
+          "form": "by nechal",
+          "ipa": "[ˈbɪ ˈnɛxal]",
+          "english": "he would let"
+        },
+        {
+          "grammar": "cond. 3sg fem.",
+          "form": "by nechala",
+          "ipa": "[ˈbɪ ˈnɛxala]",
+          "english": "she would let"
+        },
+        {
+          "grammar": "cond. 3sg neut.",
+          "form": "by nechalo",
+          "ipa": "[ˈbɪ ˈnɛxalo]",
+          "english": "it would let"
+        },
+        {
+          "grammar": "cond. 1pl",
+          "form": "bychom nechali",
+          "ipa": "[ˈbɪxom ˈnɛxalɪ]",
+          "english": "we would let"
+        },
+        {
+          "grammar": "cond. 2pl",
+          "form": "byste nechali",
+          "ipa": "[ˈbɪstɛ ˈnɛxalɪ]",
+          "english": "you all would let"
+        },
+        {
+          "grammar": "cond. 3pl",
+          "form": "by nechali",
+          "ipa": "[ˈbɪ ˈnɛxalɪ]",
+          "english": "they would let"
+        }
+      ],
+      "image": "allow"
     },
     {
       "id": "0347a671-fcd1-46ac-9f99-215e204521e4",
@@ -8322,7 +8582,7 @@
     {
       "id": "35a6e1af-dcc6-4424-96b2-d67f5a14acf0",
       "part-of-speech": "adverb",
-      "english": "after all; but surely",
+      "english": "after all, but surely",
       "czech": "přece",
       "ipa": "[ˈpr̝̊ɛt͡sɛ]",
       "cefr": "A1",
@@ -9272,7 +9532,7 @@
     {
       "id": "1920e4c1-51a1-460a-bdd8-4c802b12c444",
       "part-of-speech": "adverb",
-      "english": "otherwise; differently",
+      "english": "otherwise",
       "czech": "jinak",
       "ipa": "[ˈjɪnak]",
       "cefr": "A1",
@@ -9280,6 +9540,18 @@
         "All"
       ],
       "image": "otherwise"
+    },
+    {
+      "id": "4dce2964-515c-4b0b-9e0a-cc122a05f13e",
+      "part-of-speech": "adverb",
+      "english": "differently",
+      "czech": "jinak",
+      "ipa": "[ˈjɪnak]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "different"
     },
     {
       "id": "5dfce636-def7-4379-a57d-b16e2f31c35b",
@@ -10607,6 +10879,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -10651,13 +10924,12 @@
           "english": "with the doors"
         }
       ],
-      "countability": "plural-only",
       "image": "door"
     },
     {
       "id": "7315d718-803b-4afd-9340-146c5702c566",
       "part-of-speech": "adverb",
-      "english": "soon; early",
+      "english": "soon",
       "czech": "brzy",
       "ipa": "[ˈbr̩zɪ]",
       "cefr": "A1",
@@ -10665,6 +10937,18 @@
         "All"
       ],
       "image": "soon"
+    },
+    {
+      "id": "ff874ddd-aaa6-42cd-a7c3-ee9e914606e1",
+      "part-of-speech": "adverb",
+      "english": "early",
+      "czech": "brzy",
+      "ipa": "[ˈbr̩zɪ]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "early"
     },
     {
       "id": "cae7eb4a-91bf-4168-a9ae-2715027511f8",
@@ -14701,7 +14985,7 @@
     {
       "id": "a6eaa933-0b71-4600-8591-1be00723f4e7",
       "part-of-speech": "noun",
-      "english": "clock; hours",
+      "english": "clock",
       "czech": "hodiny",
       "gender": "feminine",
       "plural": "hodiny",
@@ -15189,7 +15473,7 @@
     {
       "id": "86937188-370a-4cbf-8351-038b66116f17",
       "part-of-speech": "noun",
-      "english": "country; land; earth",
+      "english": "country",
       "czech": "země",
       "gender": "feminine",
       "plural": "země",
@@ -15203,82 +15487,227 @@
           "grammar": "nominative pl",
           "form": "země",
           "ipa": "[ˈzɛmɲɛ]",
-          "english": "countries, lands"
+          "english": "countries"
         },
         {
           "grammar": "genitive sg",
           "form": "země",
           "ipa": "[ˈzɛmɲɛ]",
-          "english": "of the country; land; earth"
+          "english": "of the country"
         },
         {
           "grammar": "genitive pl",
           "form": "zemí",
           "ipa": "[ˈzɛmiː]",
-          "english": "of the countries, lands"
+          "english": "of the countries"
         },
         {
           "grammar": "dative sg",
           "form": "zemi",
           "ipa": "[ˈzɛmɪ]",
-          "english": "to the country; land; earth"
+          "english": "to the country"
         },
         {
           "grammar": "dative pl",
           "form": "zemím",
           "ipa": "[ˈzɛmiːm]",
-          "english": "to the countries, lands"
+          "english": "to the countries"
         },
         {
           "grammar": "accusative sg",
           "form": "zemi",
           "ipa": "[ˈzɛmɪ]",
-          "english": "(have the) country; land; earth"
+          "english": "(have the) country"
         },
         {
           "grammar": "accusative pl",
           "form": "země",
           "ipa": "[ˈzɛmɲɛ]",
-          "english": "(have the) countries, lands"
+          "english": "(have the) countries"
         },
         {
           "grammar": "vocative sg",
           "form": "země",
           "ipa": "[ˈzɛmɲɛ]",
-          "english": "country; land; earth!"
+          "english": "country!"
         },
         {
           "grammar": "vocative pl",
           "form": "země",
           "ipa": "[ˈzɛmɲɛ]",
-          "english": "countries, lands!"
+          "english": "countries!"
         },
         {
           "grammar": "locative sg",
           "form": "zemi",
           "ipa": "[ˈzɛmɪ]",
-          "english": "about the country; land; earth"
+          "english": "about the country"
         },
         {
           "grammar": "locative pl",
           "form": "zemích",
           "ipa": "[ˈzɛmiːx]",
-          "english": "about the countries, lands"
+          "english": "about the countries"
         },
         {
           "grammar": "instrumental sg",
           "form": "zemí",
           "ipa": "[ˈzɛmiː]",
-          "english": "with the country; land; earth"
+          "english": "with the country"
         },
         {
           "grammar": "instrumental pl",
           "form": "zeměmi",
           "ipa": "[ˈzɛmɲɛmɪ]",
-          "english": "with the countries, lands"
+          "english": "with the countries"
         }
       ],
       "image": "country"
+    },
+    {
+      "id": "f11e9182-1dfa-4e98-9e71-f8d845113be4",
+      "part-of-speech": "noun",
+      "english": "Earth",
+      "czech": "země",
+      "gender": "feminine",
+      "plural": "země",
+      "ipa": "[ˈzɛmɲɛ]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "genitive sg",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "of the Earth"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "zemi",
+          "ipa": "[ˈzɛmɪ]",
+          "english": "to the Earth"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "zemi",
+          "ipa": "[ˈzɛmɪ]",
+          "english": "(have the) Earth"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "Earth!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "zemi",
+          "ipa": "[ˈzɛmɪ]",
+          "english": "about the Earth"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "zemí",
+          "ipa": "[ˈzɛmiː]",
+          "english": "with the Earth"
+        }
+      ],
+      "image": "world"
+    },
+    {
+      "id": "cf9c9109-c57c-49ee-9dad-0a038e33ecdd",
+      "part-of-speech": "noun",
+      "english": "ground, land",
+      "czech": "země",
+      "gender": "feminine",
+      "plural": "země",
+      "ipa": "[ˈzɛmɲɛ]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "grounds"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "of the ground"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "zemí",
+          "ipa": "[ˈzɛmiː]",
+          "english": "of the grounds"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "zemi",
+          "ipa": "[ˈzɛmɪ]",
+          "english": "to the ground"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "zemím",
+          "ipa": "[ˈzɛmiːm]",
+          "english": "to the grounds"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "zemi",
+          "ipa": "[ˈzɛmɪ]",
+          "english": "(have the) ground"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "(have the) grounds"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "ground!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "země",
+          "ipa": "[ˈzɛmɲɛ]",
+          "english": "grounds!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "zemi",
+          "ipa": "[ˈzɛmɪ]",
+          "english": "about the ground"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "zemích",
+          "ipa": "[ˈzɛmiːx]",
+          "english": "about the grounds"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "zemí",
+          "ipa": "[ˈzɛmiː]",
+          "english": "with the ground"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "zeměmi",
+          "ipa": "[ˈzɛmɲɛmɪ]",
+          "english": "with the grounds"
+        }
+      ]
     },
     {
       "id": "095c2967-7e10-43b5-aa6e-faf4d917fffb",
@@ -19977,7 +20406,7 @@
     {
       "id": "c69778ee-df0c-4704-a3ee-280285a9f878",
       "part-of-speech": "noun",
-      "english": "sister; nurse",
+      "english": "sister",
       "czech": "sestra",
       "gender": "feminine",
       "plural": "sestry",
@@ -19991,82 +20420,175 @@
           "grammar": "nominative pl",
           "form": "sestry",
           "ipa": "[ˈsɛstrɪ]",
-          "english": "sisters (sibling)"
+          "english": "sisters"
         },
         {
           "grammar": "genitive sg",
           "form": "sestry",
           "ipa": "[ˈsɛstrɪ]",
-          "english": "of the sister (sibling)"
+          "english": "of the sister"
         },
         {
           "grammar": "genitive pl",
           "form": "sester",
           "ipa": "[ˈsɛstɛr]",
-          "english": "of the sisters (sibling)"
+          "english": "of the sisters"
         },
         {
           "grammar": "dative sg",
           "form": "sestře",
           "ipa": "[ˈsɛstr̝̊ɛ]",
-          "english": "to the sister (sibling)"
+          "english": "to the sister"
         },
         {
           "grammar": "dative pl",
           "form": "sestrám",
           "ipa": "[ˈsɛstraːm]",
-          "english": "to the sisters (sibling)"
+          "english": "to the sisters"
         },
         {
           "grammar": "accusative sg",
           "form": "sestru",
           "ipa": "[ˈsɛstru]",
-          "english": "(have the) sister (sibling)"
+          "english": "(have the) sister"
         },
         {
           "grammar": "accusative pl",
           "form": "sestry",
           "ipa": "[ˈsɛstrɪ]",
-          "english": "(have the) sisters (sibling)"
+          "english": "(have the) sisters"
         },
         {
           "grammar": "vocative sg",
           "form": "sestro",
           "ipa": "[ˈsɛstro]",
-          "english": "sister (sibling)!"
+          "english": "sister!"
         },
         {
           "grammar": "vocative pl",
           "form": "sestry",
           "ipa": "[ˈsɛstrɪ]",
-          "english": "sisters (sibling)!"
+          "english": "sisters!"
         },
         {
           "grammar": "locative sg",
           "form": "sestře",
           "ipa": "[ˈsɛstr̝̊ɛ]",
-          "english": "about the sister (sibling)"
+          "english": "about the sister"
         },
         {
           "grammar": "locative pl",
           "form": "sestrách",
           "ipa": "[ˈsɛstraːx]",
-          "english": "about the sisters (sibling)"
+          "english": "about the sisters"
         },
         {
           "grammar": "instrumental sg",
           "form": "sestrou",
           "ipa": "[ˈsɛstrou̯]",
-          "english": "with the sister (sibling)"
+          "english": "with the sister"
         },
         {
           "grammar": "instrumental pl",
           "form": "sestrami",
           "ipa": "[ˈsɛstramɪ]",
-          "english": "with the sisters (sibling)"
+          "english": "with the sisters"
         }
       ],
       "image": "sister"
+    },
+    {
+      "id": "887261f4-9030-49b1-a4a8-34f39f49a68a",
+      "part-of-speech": "noun",
+      "english": "nurse",
+      "czech": "sestra",
+      "gender": "feminine",
+      "plural": "sestry",
+      "ipa": "[ˈsɛstra]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "sestry",
+          "ipa": "[ˈsɛstrɪ]",
+          "english": "nurses"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "sestry",
+          "ipa": "[ˈsɛstrɪ]",
+          "english": "of the nurse"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "sester",
+          "ipa": "[ˈsɛstɛr]",
+          "english": "of the nurses"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "sestře",
+          "ipa": "[ˈsɛstr̝̊ɛ]",
+          "english": "to the nurse"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "sestrám",
+          "ipa": "[ˈsɛstraːm]",
+          "english": "to the nurses"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "sestru",
+          "ipa": "[ˈsɛstru]",
+          "english": "(have the) nurse"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "sestry",
+          "ipa": "[ˈsɛstrɪ]",
+          "english": "(have the) nurses"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "sestro",
+          "ipa": "[ˈsɛstro]",
+          "english": "nurse!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "sestry",
+          "ipa": "[ˈsɛstrɪ]",
+          "english": "nurses!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "sestře",
+          "ipa": "[ˈsɛstr̝̊ɛ]",
+          "english": "about the nurse"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "sestrách",
+          "ipa": "[ˈsɛstraːx]",
+          "english": "about the nurses"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "sestrou",
+          "ipa": "[ˈsɛstrou̯]",
+          "english": "with the nurse"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "sestrami",
+          "ipa": "[ˈsɛstramɪ]",
+          "english": "with the nurses"
+        }
+      ]
     },
     {
       "id": "b912f54c-fbd0-4873-b401-fb27e136c7c5",
@@ -21182,7 +21704,7 @@
     {
       "id": "287377cf-57d4-4d69-a5ee-76689a7654f6",
       "part-of-speech": "adjective",
-      "english": "second; other",
+      "english": "second",
       "czech": "druhý",
       "ipa": "[ˈdruɦiː]",
       "cefr": "A2",
@@ -21194,208 +21716,426 @@
           "grammar": "masc., nominative pl",
           "form": "druzí",
           "ipa": "[ˈdruziː]",
-          "english": "other, another (men)"
+          "english": "second (men)"
         },
         {
           "grammar": "masc., genitive sg",
           "form": "druhého",
           "ipa": "[ˈdruɦɛːɦo]",
-          "english": "of the other, another (man)"
+          "english": "of the second (man)"
         },
         {
           "grammar": "masc., dative sg",
           "form": "druhému",
           "ipa": "[ˈdruɦɛːmu]",
-          "english": "to the other, another (man)"
+          "english": "to the second (man)"
         },
         {
           "grammar": "masc., accusative sg",
           "form": "druhého / druhý",
           "ipa": "[ˈdruɦɛːɦo] / [ˈdruɦiː]",
-          "english": "(have the) other, another (man)"
+          "english": "(have the) second (man)"
         },
         {
           "grammar": "masc., locative sg",
           "form": "druhém",
           "ipa": "[ˈdruɦɛːm]",
-          "english": "about the other, another (man)"
+          "english": "about the second (man)"
         },
         {
           "grammar": "masc., instrumental sg",
           "form": "druhým",
           "ipa": "[ˈdruɦiːm]",
-          "english": "with the other, another (man)"
+          "english": "with the second (man)"
         },
         {
           "grammar": "fem., nominative sg",
           "form": "druhá",
           "ipa": "[ˈdruɦaː]",
-          "english": "other, another (woman)"
+          "english": "second (woman)"
         },
         {
           "grammar": "fem., genitive sg",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "of the other, another (woman)"
+          "english": "of the second (woman)"
         },
         {
           "grammar": "fem., dative sg",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "to the other, another (woman)"
+          "english": "to the second (woman)"
         },
         {
           "grammar": "fem., accusative sg",
           "form": "druhou",
           "ipa": "[ˈdruɦou̯]",
-          "english": "(have the) other, another (woman)"
+          "english": "(have the) second (woman)"
         },
         {
           "grammar": "fem., accusative pl",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "(have the) other, another (women)"
+          "english": "(have the) second (women)"
         },
         {
           "grammar": "fem., locative sg",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "about the other, another (woman)"
+          "english": "about the second (woman)"
         },
         {
           "grammar": "fem., instrumental sg",
           "form": "druhou",
           "ipa": "[ˈdruɦou̯]",
-          "english": "with the other, another (woman)"
+          "english": "with the second (woman)"
         },
         {
           "grammar": "neut., nominative sg",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "other, another (thing)"
+          "english": "second (thing)"
         },
         {
           "grammar": "neut., nominative pl",
           "form": "druhá",
           "ipa": "[ˈdruɦaː]",
-          "english": "other, another (things)"
+          "english": "second (things)"
         },
         {
           "grammar": "neut., genitive sg",
           "form": "druhého",
           "ipa": "[ˈdruɦɛːɦo]",
-          "english": "of the other, another (thing)"
+          "english": "of the second (thing)"
         },
         {
           "grammar": "neut., dative sg",
           "form": "druhému",
           "ipa": "[ˈdruɦɛːmu]",
-          "english": "to the other, another (thing)"
+          "english": "to the second (thing)"
         },
         {
           "grammar": "neut., accusative sg",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "(have the) other, another (thing)"
+          "english": "(have the) second (thing)"
         },
         {
           "grammar": "neut., accusative pl",
           "form": "druhá",
           "ipa": "[ˈdruɦaː]",
-          "english": "(have the) other, another (things)"
+          "english": "(have the) second (things)"
         },
         {
           "grammar": "neut., locative sg",
           "form": "druhém",
           "ipa": "[ˈdruɦɛːm]",
-          "english": "about the other, another (thing)"
+          "english": "about the second (thing)"
         },
         {
           "grammar": "neut., instrumental sg",
           "form": "druhým",
           "ipa": "[ˈdruɦiːm]",
-          "english": "with the other, another (thing)"
+          "english": "with the second (thing)"
         },
         {
           "grammar": "masc., genitive pl",
           "form": "druhých",
           "ipa": "[ˈdruɦiːx]",
-          "english": "of the other, another (men)"
+          "english": "of the second (men)"
         },
         {
           "grammar": "fem., genitive pl",
           "form": "druhých",
           "ipa": "[ˈdruɦiːx]",
-          "english": "of the other, another (women)"
+          "english": "of the second (women)"
         },
         {
           "grammar": "neut., genitive pl",
           "form": "druhých",
           "ipa": "[ˈdruɦiːx]",
-          "english": "of the other, another (things)"
+          "english": "of the second (things)"
         },
         {
           "grammar": "masc., dative pl",
           "form": "druhým",
           "ipa": "[ˈdruɦiːm]",
-          "english": "to the other, another (men)"
+          "english": "to the second (men)"
         },
         {
           "grammar": "fem., dative pl",
           "form": "druhým",
           "ipa": "[ˈdruɦiːm]",
-          "english": "to the other, another (women)"
+          "english": "to the second (women)"
         },
         {
           "grammar": "neut., dative pl",
           "form": "druhým",
           "ipa": "[ˈdruɦiːm]",
-          "english": "to the other, another (things)"
+          "english": "to the second (things)"
         },
         {
           "grammar": "masc., locative pl",
           "form": "druhých",
           "ipa": "[ˈdruɦiːx]",
-          "english": "about the other, another (men)"
+          "english": "about the second (men)"
         },
         {
           "grammar": "fem., locative pl",
           "form": "druhých",
           "ipa": "[ˈdruɦiːx]",
-          "english": "about the other, another (women)"
+          "english": "about the second (women)"
         },
         {
           "grammar": "neut., locative pl",
           "form": "druhých",
           "ipa": "[ˈdruɦiːx]",
-          "english": "about the other, another (things)"
+          "english": "about the second (things)"
         },
         {
           "grammar": "masc., instrumental pl",
           "form": "druhými",
           "ipa": "[ˈdruɦiːmɪ]",
-          "english": "with the other, another (men)"
+          "english": "with the second (men)"
         },
         {
           "grammar": "fem., instrumental pl",
           "form": "druhými",
           "ipa": "[ˈdruɦiːmɪ]",
-          "english": "with the other, another (women)"
+          "english": "with the second (women)"
         },
         {
           "grammar": "neut., instrumental pl",
           "form": "druhými",
           "ipa": "[ˈdruɦiːmɪ]",
-          "english": "with the other, another (things)"
+          "english": "with the second (things)"
         },
         {
           "grammar": "masc., accusative pl",
           "form": "druhé",
           "ipa": "[ˈdruɦɛː]",
-          "english": "(have the) other, another (men)"
+          "english": "(have the) second (men)"
         }
       ],
       "image": "second"
+    },
+    {
+      "id": "1996976a-8405-439a-9335-23dab8134eff",
+      "part-of-speech": "adjective",
+      "english": "other",
+      "czech": "druhý",
+      "ipa": "[ˈdruɦiː]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "masc., nominative pl",
+          "form": "druzí",
+          "ipa": "[ˈdruziː]",
+          "english": "other (men)"
+        },
+        {
+          "grammar": "masc., genitive sg",
+          "form": "druhého",
+          "ipa": "[ˈdruɦɛːɦo]",
+          "english": "of the other (man)"
+        },
+        {
+          "grammar": "masc., dative sg",
+          "form": "druhému",
+          "ipa": "[ˈdruɦɛːmu]",
+          "english": "to the other (man)"
+        },
+        {
+          "grammar": "masc., accusative sg",
+          "form": "druhého / druhý",
+          "ipa": "[ˈdruɦɛːɦo] / [ˈdruɦiː]",
+          "english": "(have the) other (man)"
+        },
+        {
+          "grammar": "masc., locative sg",
+          "form": "druhém",
+          "ipa": "[ˈdruɦɛːm]",
+          "english": "about the other (man)"
+        },
+        {
+          "grammar": "masc., instrumental sg",
+          "form": "druhým",
+          "ipa": "[ˈdruɦiːm]",
+          "english": "with the other (man)"
+        },
+        {
+          "grammar": "fem., nominative sg",
+          "form": "druhá",
+          "ipa": "[ˈdruɦaː]",
+          "english": "other (woman)"
+        },
+        {
+          "grammar": "fem., genitive sg",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "of the other (woman)"
+        },
+        {
+          "grammar": "fem., dative sg",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "to the other (woman)"
+        },
+        {
+          "grammar": "fem., accusative sg",
+          "form": "druhou",
+          "ipa": "[ˈdruɦou̯]",
+          "english": "(have the) other (woman)"
+        },
+        {
+          "grammar": "fem., accusative pl",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "(have the) other (women)"
+        },
+        {
+          "grammar": "fem., locative sg",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "about the other (woman)"
+        },
+        {
+          "grammar": "fem., instrumental sg",
+          "form": "druhou",
+          "ipa": "[ˈdruɦou̯]",
+          "english": "with the other (woman)"
+        },
+        {
+          "grammar": "neut., nominative sg",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "other (thing)"
+        },
+        {
+          "grammar": "neut., nominative pl",
+          "form": "druhá",
+          "ipa": "[ˈdruɦaː]",
+          "english": "other (things)"
+        },
+        {
+          "grammar": "neut., genitive sg",
+          "form": "druhého",
+          "ipa": "[ˈdruɦɛːɦo]",
+          "english": "of the other (thing)"
+        },
+        {
+          "grammar": "neut., dative sg",
+          "form": "druhému",
+          "ipa": "[ˈdruɦɛːmu]",
+          "english": "to the other (thing)"
+        },
+        {
+          "grammar": "neut., accusative sg",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "(have the) other (thing)"
+        },
+        {
+          "grammar": "neut., accusative pl",
+          "form": "druhá",
+          "ipa": "[ˈdruɦaː]",
+          "english": "(have the) other (things)"
+        },
+        {
+          "grammar": "neut., locative sg",
+          "form": "druhém",
+          "ipa": "[ˈdruɦɛːm]",
+          "english": "about the other (thing)"
+        },
+        {
+          "grammar": "neut., instrumental sg",
+          "form": "druhým",
+          "ipa": "[ˈdruɦiːm]",
+          "english": "with the other (thing)"
+        },
+        {
+          "grammar": "masc., genitive pl",
+          "form": "druhých",
+          "ipa": "[ˈdruɦiːx]",
+          "english": "of the other (men)"
+        },
+        {
+          "grammar": "fem., genitive pl",
+          "form": "druhých",
+          "ipa": "[ˈdruɦiːx]",
+          "english": "of the other (women)"
+        },
+        {
+          "grammar": "neut., genitive pl",
+          "form": "druhých",
+          "ipa": "[ˈdruɦiːx]",
+          "english": "of the other (things)"
+        },
+        {
+          "grammar": "masc., dative pl",
+          "form": "druhým",
+          "ipa": "[ˈdruɦiːm]",
+          "english": "to the other (men)"
+        },
+        {
+          "grammar": "fem., dative pl",
+          "form": "druhým",
+          "ipa": "[ˈdruɦiːm]",
+          "english": "to the other (women)"
+        },
+        {
+          "grammar": "neut., dative pl",
+          "form": "druhým",
+          "ipa": "[ˈdruɦiːm]",
+          "english": "to the other (things)"
+        },
+        {
+          "grammar": "masc., locative pl",
+          "form": "druhých",
+          "ipa": "[ˈdruɦiːx]",
+          "english": "about the other (men)"
+        },
+        {
+          "grammar": "fem., locative pl",
+          "form": "druhých",
+          "ipa": "[ˈdruɦiːx]",
+          "english": "about the other (women)"
+        },
+        {
+          "grammar": "neut., locative pl",
+          "form": "druhých",
+          "ipa": "[ˈdruɦiːx]",
+          "english": "about the other (things)"
+        },
+        {
+          "grammar": "masc., instrumental pl",
+          "form": "druhými",
+          "ipa": "[ˈdruɦiːmɪ]",
+          "english": "with the other (men)"
+        },
+        {
+          "grammar": "fem., instrumental pl",
+          "form": "druhými",
+          "ipa": "[ˈdruɦiːmɪ]",
+          "english": "with the other (women)"
+        },
+        {
+          "grammar": "neut., instrumental pl",
+          "form": "druhými",
+          "ipa": "[ˈdruɦiːmɪ]",
+          "english": "with the other (things)"
+        },
+        {
+          "grammar": "masc., accusative pl",
+          "form": "druhé",
+          "ipa": "[ˈdruɦɛː]",
+          "english": "(have the) other (men)"
+        }
+      ],
+      "image": "other"
     },
     {
       "id": "6f8d704c-e64e-4fa3-909d-db9d04b9b812",
@@ -22059,7 +22799,101 @@
     {
       "id": "53e5b5a0-889e-48fa-a143-f4e7aa16ab46",
       "part-of-speech": "noun",
-      "english": "month; moon",
+      "english": "month",
+      "czech": "měsíc",
+      "gender": "masculine",
+      "plural": "měsíce",
+      "ipa": "[ˈmɲɛsiːt͡s]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "měsíce",
+          "ipa": "[ˈmɲɛsiːt͡sɛ]",
+          "english": "months"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "měsíce",
+          "ipa": "[ˈmɲɛsiːt͡sɛ]",
+          "english": "of the month"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "měsíců",
+          "ipa": "[ˈmɲɛsiːt͡suː]",
+          "english": "of the months"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "měsíci",
+          "ipa": "[ˈmɲɛsiːt͡sɪ]",
+          "english": "to the month"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "měsícům",
+          "ipa": "[ˈmɲɛsiːt͡suːm]",
+          "english": "to the months"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "měsíc",
+          "ipa": "[ˈmɲɛsiːt͡s]",
+          "english": "(have the) month"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "měsíce",
+          "ipa": "[ˈmɲɛsiːt͡sɛ]",
+          "english": "(have the) months"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "měsíci",
+          "ipa": "[ˈmɲɛsiːt͡sɪ]",
+          "english": "month!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "měsíce",
+          "ipa": "[ˈmɲɛsiːt͡sɛ]",
+          "english": "months!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "měsíci",
+          "ipa": "[ˈmɲɛsiːt͡sɪ]",
+          "english": "about the month"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "měsících",
+          "ipa": "[ˈmɲɛsiːt͡siːx]",
+          "english": "about the months"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "měsícem",
+          "ipa": "[ˈmɲɛsiːt͡sɛm]",
+          "english": "with the month"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "měsíci",
+          "ipa": "[ˈmɲɛsiːt͡sɪ]",
+          "english": "with the months"
+        }
+      ],
+      "image": "month"
+    },
+    {
+      "id": "c540e249-d56b-4101-b2b6-06c848543dd0",
+      "part-of-speech": "noun",
+      "english": "moon",
       "czech": "měsíc",
       "gender": "masculine",
       "plural": "měsíce",
@@ -22147,8 +22981,7 @@
           "ipa": "[ˈmɲɛsiːt͡sɪ]",
           "english": "with the moons"
         }
-      ],
-      "image": "month"
+      ]
     },
     {
       "id": "d6d11036-5bc8-49ba-b9f5-bfcfeefa8102",
@@ -22186,7 +23019,7 @@
     {
       "id": "e5871c56-ca30-4231-9eb4-4b8ba5039ad9",
       "part-of-speech": "noun",
-      "english": "fool; madman",
+      "english": "fool, madman",
       "czech": "blázen",
       "gender": "masculine",
       "plural": "blázni",
@@ -22512,7 +23345,7 @@
     {
       "id": "46a41479-3d40-4769-807f-c7ed64d5c66c",
       "part-of-speech": "noun",
-      "english": "right; law",
+      "english": "right",
       "czech": "právo",
       "gender": "neuter",
       "plural": "práva",
@@ -22526,19 +23359,100 @@
           "grammar": "nominative pl",
           "form": "práva",
           "ipa": "[ˈpraːva]",
-          "english": "laws"
+          "english": "rights"
         },
         {
           "grammar": "genitive sg",
           "form": "práva",
           "ipa": "[ˈpraːva]",
-          "english": "of the law"
+          "english": "of the right"
         },
         {
           "grammar": "genitive pl",
           "form": "práv",
           "ipa": "[ˈpraːf]",
-          "english": "of the laws"
+          "english": "of the rights"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "právu",
+          "ipa": "[ˈpraːvu]",
+          "english": "to the right"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "právům",
+          "ipa": "[ˈpraːvuːm]",
+          "english": "to the rights"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "právo",
+          "ipa": "[ˈpraːvo]",
+          "english": "(have the) right"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "práva",
+          "ipa": "[ˈpraːva]",
+          "english": "(have the) rights"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "právo",
+          "ipa": "[ˈpraːvo]",
+          "english": "right!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "práva",
+          "ipa": "[ˈpraːva]",
+          "english": "rights!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "právu",
+          "ipa": "[ˈpraːvu]",
+          "english": "about the right"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "právech",
+          "ipa": "[ˈpraːvɛx]",
+          "english": "about the rights"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "právem",
+          "ipa": "[ˈpraːvɛm]",
+          "english": "with the right"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "právy",
+          "ipa": "[ˈpraːvɪ]",
+          "english": "with the rights"
+        }
+      ]
+    },
+    {
+      "id": "b8be0292-48ac-47aa-8939-d32f393617c0",
+      "part-of-speech": "noun",
+      "english": "law (field of study)",
+      "czech": "právo",
+      "gender": "neuter",
+      "plural": "práva",
+      "ipa": "[ˈpraːvo]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "genitive sg",
+          "form": "práva",
+          "ipa": "[ˈpraːva]",
+          "english": "of the law"
         },
         {
           "grammar": "dative sg",
@@ -22547,22 +23461,10 @@
           "english": "to the law"
         },
         {
-          "grammar": "dative pl",
-          "form": "právům",
-          "ipa": "[ˈpraːvuːm]",
-          "english": "to the laws"
-        },
-        {
           "grammar": "accusative sg",
           "form": "právo",
           "ipa": "[ˈpraːvo]",
           "english": "(have the) law"
-        },
-        {
-          "grammar": "accusative pl",
-          "form": "práva",
-          "ipa": "[ˈpraːva]",
-          "english": "(have the) laws"
         },
         {
           "grammar": "vocative sg",
@@ -22571,34 +23473,16 @@
           "english": "law!"
         },
         {
-          "grammar": "vocative pl",
-          "form": "práva",
-          "ipa": "[ˈpraːva]",
-          "english": "laws!"
-        },
-        {
           "grammar": "locative sg",
           "form": "právu",
           "ipa": "[ˈpraːvu]",
           "english": "about the law"
         },
         {
-          "grammar": "locative pl",
-          "form": "právech",
-          "ipa": "[ˈpraːvɛx]",
-          "english": "about the laws"
-        },
-        {
           "grammar": "instrumental sg",
           "form": "právem",
           "ipa": "[ˈpraːvɛm]",
           "english": "with the law"
-        },
-        {
-          "grammar": "instrumental pl",
-          "form": "právy",
-          "ipa": "[ˈpraːvɪ]",
-          "english": "with the laws"
         }
       ]
     },
@@ -23060,7 +23944,7 @@
     {
       "id": "df29288c-c405-4663-a39e-d1dae43b2015",
       "part-of-speech": "noun",
-      "english": "way; trip; road",
+      "english": "way, road",
       "czech": "cesta",
       "gender": "feminine",
       "plural": "cesty",
@@ -23150,6 +24034,100 @@
         }
       ],
       "image": "way"
+    },
+    {
+      "id": "a5598c36-8fe1-47b1-9fe3-62a10a980935",
+      "part-of-speech": "noun",
+      "english": "trip, journey",
+      "czech": "cesta",
+      "gender": "feminine",
+      "plural": "cesty",
+      "ipa": "[ˈt͡sɛsta]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "cesty",
+          "ipa": "[ˈt͡sɛstɪ]",
+          "english": "trips"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "cesty",
+          "ipa": "[ˈt͡sɛstɪ]",
+          "english": "of the trip"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "cest",
+          "ipa": "[ˈt͡sɛst]",
+          "english": "of the trips"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "cestě",
+          "ipa": "[ˈt͡sɛscɛ]",
+          "english": "to the trip"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "cestám",
+          "ipa": "[ˈt͡sɛstaːm]",
+          "english": "to the trips"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "cestu",
+          "ipa": "[ˈt͡sɛstu]",
+          "english": "(have the) trip"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "cesty",
+          "ipa": "[ˈt͡sɛstɪ]",
+          "english": "(have the) trips"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "cesto",
+          "ipa": "[ˈt͡sɛsto]",
+          "english": "trip!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "cesty",
+          "ipa": "[ˈt͡sɛstɪ]",
+          "english": "trips!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "cestě",
+          "ipa": "[ˈt͡sɛscɛ]",
+          "english": "about the trip"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "cestách",
+          "ipa": "[ˈt͡sɛstaːx]",
+          "english": "about the trips"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "cestou",
+          "ipa": "[ˈt͡sɛstou̯]",
+          "english": "with the trip"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "cestami",
+          "ipa": "[ˈt͡sɛstamɪ]",
+          "english": "with the trips"
+        }
+      ],
+      "image": "trip"
     },
     {
       "id": "2d5050b6-94fc-4e25-bf71-80f75ff749cb",
@@ -24595,7 +25573,7 @@
     {
       "id": "79be661e-3003-4b05-b23a-7c5cb67245d4",
       "part-of-speech": "verb",
-      "english": "to feel; to smell",
+      "english": "to feel",
       "czech": "cítit",
       "ipa": "[ˈt͡siːcɪt]",
       "cefr": "A2",
@@ -24716,6 +25694,133 @@
           "form": "by cítili",
           "ipa": "[ˈbɪ ˈt͡siːcɪlɪ]",
           "english": "they would feel"
+        }
+      ]
+    },
+    {
+      "id": "bfd4a199-d881-4bca-b8cd-387a8b0196de",
+      "part-of-speech": "verb",
+      "english": "to smell",
+      "czech": "cítit",
+      "ipa": "[ˈt͡siːcɪt]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "past 1sg",
+          "form": "jsem cítil(a)",
+          "ipa": "[ˈsɛm ˈt͡siːcɪl(a)]",
+          "english": "I smelled"
+        },
+        {
+          "grammar": "past 2sg",
+          "form": "jsi cítil(a)",
+          "ipa": "[ˈsɪ ˈt͡siːcɪl(a)]",
+          "english": "you smelled"
+        },
+        {
+          "grammar": "past 3sg masc.",
+          "form": "cítil",
+          "ipa": "[ˈt͡siːcɪl]",
+          "english": "he smelled"
+        },
+        {
+          "grammar": "past 3sg fem.",
+          "form": "cítila",
+          "ipa": "[ˈt͡siːcɪla]",
+          "english": "she smelled"
+        },
+        {
+          "grammar": "past 3sg neut.",
+          "form": "cítilo",
+          "ipa": "[ˈt͡siːcɪlo]",
+          "english": "it smelled"
+        },
+        {
+          "grammar": "past 1pl masc.",
+          "form": "jsme cítili",
+          "ipa": "[ˈsmɛ ˈt͡siːcɪlɪ]",
+          "english": "we smelled (masc.)"
+        },
+        {
+          "grammar": "past 1pl fem.",
+          "form": "jsme cítily",
+          "ipa": "[ˈsmɛ ˈt͡siːcɪlɪ]",
+          "english": "we smelled (fem.)"
+        },
+        {
+          "grammar": "past 2pl masc.",
+          "form": "jste cítili",
+          "ipa": "[ˈstɛ ˈt͡siːcɪlɪ]",
+          "english": "you all smelled (masc.)"
+        },
+        {
+          "grammar": "past 2pl fem.",
+          "form": "jste cítily",
+          "ipa": "[ˈstɛ ˈt͡siːcɪlɪ]",
+          "english": "you all smelled (fem.)"
+        },
+        {
+          "grammar": "past 3pl masc.",
+          "form": "cítili",
+          "ipa": "[ˈt͡siːcɪlɪ]",
+          "english": "they smelled (masc.)"
+        },
+        {
+          "grammar": "past 3pl fem.",
+          "form": "cítily",
+          "ipa": "[ˈt͡siːcɪlɪ]",
+          "english": "they smelled (fem.)"
+        },
+        {
+          "grammar": "cond. 1sg",
+          "form": "bych cítil(a)",
+          "ipa": "[ˈbɪx ˈt͡siːcɪl(a)]",
+          "english": "I would smell"
+        },
+        {
+          "grammar": "cond. 2sg",
+          "form": "bys cítil(a)",
+          "ipa": "[ˈbɪs ˈt͡siːcɪl(a)]",
+          "english": "you would smell"
+        },
+        {
+          "grammar": "cond. 3sg masc.",
+          "form": "by cítil",
+          "ipa": "[ˈbɪ ˈt͡siːcɪl]",
+          "english": "he would smell"
+        },
+        {
+          "grammar": "cond. 3sg fem.",
+          "form": "by cítila",
+          "ipa": "[ˈbɪ ˈt͡siːcɪla]",
+          "english": "she would smell"
+        },
+        {
+          "grammar": "cond. 3sg neut.",
+          "form": "by cítilo",
+          "ipa": "[ˈbɪ ˈt͡siːcɪlo]",
+          "english": "it would smell"
+        },
+        {
+          "grammar": "cond. 1pl",
+          "form": "bychom cítili",
+          "ipa": "[ˈbɪxom ˈt͡siːcɪlɪ]",
+          "english": "we would smell"
+        },
+        {
+          "grammar": "cond. 2pl",
+          "form": "byste cítili",
+          "ipa": "[ˈbɪstɛ ˈt͡siːcɪlɪ]",
+          "english": "you all would smell"
+        },
+        {
+          "grammar": "cond. 3pl",
+          "form": "by cítili",
+          "ipa": "[ˈbɪ ˈt͡siːcɪlɪ]",
+          "english": "they would smell"
         }
       ]
     },
@@ -26720,7 +27825,7 @@
     {
       "id": "0e1edc33-69f4-425f-9895-a1c2a827e4ed",
       "part-of-speech": "noun",
-      "english": "store, shop; trade",
+      "english": "store, shop",
       "czech": "obchod",
       "gender": "masculine",
       "plural": "obchody",
@@ -26734,19 +27839,101 @@
           "grammar": "nominative pl",
           "form": "obchody",
           "ipa": "[ˈopxodɪ]",
-          "english": "trades"
+          "english": "stores"
         },
         {
           "grammar": "genitive sg",
           "form": "obchodu",
           "ipa": "[ˈopxodu]",
-          "english": "of the trade"
+          "english": "of the store"
         },
         {
           "grammar": "genitive pl",
           "form": "obchodů",
           "ipa": "[ˈopxoduː]",
-          "english": "of the trades"
+          "english": "of the stores"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "obchodu",
+          "ipa": "[ˈopxodu]",
+          "english": "to the store"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "obchodům",
+          "ipa": "[ˈopxoduːm]",
+          "english": "to the stores"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "obchod",
+          "ipa": "[ˈopxot]",
+          "english": "(have the) store"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "obchody",
+          "ipa": "[ˈopxodɪ]",
+          "english": "(have the) stores"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "obchode",
+          "ipa": "[ˈopxodɛ]",
+          "english": "store!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "obchody",
+          "ipa": "[ˈopxodɪ]",
+          "english": "stores!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "obchodě / obchodu",
+          "ipa": "[ˈopxoɟɛ] / [ˈopxodu]",
+          "english": "about the store"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "obchodech",
+          "ipa": "[ˈopxodɛx]",
+          "english": "about the stores"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "obchodem",
+          "ipa": "[ˈopxodɛm]",
+          "english": "with the store"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "obchody",
+          "ipa": "[ˈopxodɪ]",
+          "english": "with the stores"
+        }
+      ],
+      "image": "store"
+    },
+    {
+      "id": "62ce2525-fc21-4937-9dc7-03efc004cec3",
+      "part-of-speech": "noun",
+      "english": "trade, business",
+      "czech": "obchod",
+      "gender": "masculine",
+      "plural": "obchody",
+      "ipa": "[ˈopxot]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "genitive sg",
+          "form": "obchodu",
+          "ipa": "[ˈopxodu]",
+          "english": "of the trade"
         },
         {
           "grammar": "dative sg",
@@ -26755,22 +27942,10 @@
           "english": "to the trade"
         },
         {
-          "grammar": "dative pl",
-          "form": "obchodům",
-          "ipa": "[ˈopxoduːm]",
-          "english": "to the trades"
-        },
-        {
           "grammar": "accusative sg",
           "form": "obchod",
           "ipa": "[ˈopxot]",
           "english": "(have the) trade"
-        },
-        {
-          "grammar": "accusative pl",
-          "form": "obchody",
-          "ipa": "[ˈopxodɪ]",
-          "english": "(have the) trades"
         },
         {
           "grammar": "vocative sg",
@@ -26779,37 +27954,18 @@
           "english": "trade!"
         },
         {
-          "grammar": "vocative pl",
-          "form": "obchody",
-          "ipa": "[ˈopxodɪ]",
-          "english": "trades!"
-        },
-        {
           "grammar": "locative sg",
           "form": "obchodě / obchodu",
           "ipa": "[ˈopxoɟɛ] / [ˈopxodu]",
           "english": "about the trade"
         },
         {
-          "grammar": "locative pl",
-          "form": "obchodech",
-          "ipa": "[ˈopxodɛx]",
-          "english": "about the trades"
-        },
-        {
           "grammar": "instrumental sg",
           "form": "obchodem",
           "ipa": "[ˈopxodɛm]",
           "english": "with the trade"
-        },
-        {
-          "grammar": "instrumental pl",
-          "form": "obchody",
-          "ipa": "[ˈopxodɪ]",
-          "english": "with the trades"
         }
-      ],
-      "image": "store"
+      ]
     },
     {
       "id": "c9823b91-a686-465e-96bc-193e3af588a4",
@@ -29222,7 +30378,7 @@
     {
       "id": "af9f3e00-a0c5-4c14-a584-6a4af59d3e71",
       "part-of-speech": "adverb",
-      "english": "quite, fairly; in total",
+      "english": "quite, fairly",
       "czech": "celkem",
       "ipa": "[ˈt͡sɛlkɛm]",
       "cefr": "A2",
@@ -29230,6 +30386,17 @@
         "All"
       ],
       "image": "quite"
+    },
+    {
+      "id": "7f2378f6-6f8d-4f6e-99b9-c8c9e6a730c4",
+      "part-of-speech": "adverb",
+      "english": "in total",
+      "czech": "celkem",
+      "ipa": "[ˈt͡sɛlkɛm]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ]
     },
     {
       "id": "f8f807be-3487-4d82-b527-23dacc9b3fc6",
@@ -30442,7 +31609,100 @@
     {
       "id": "984e48fb-4b3c-4389-9a06-4429f046b320",
       "part-of-speech": "noun",
-      "english": "victim; sacrifice",
+      "english": "victim",
+      "czech": "oběť",
+      "gender": "feminine",
+      "plural": "oběti",
+      "ipa": "[ˈobjɛc]",
+      "cefr": "B1",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "victims"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "of the victim"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "obětí",
+          "ipa": "[ˈobjɛciː]",
+          "english": "of the victims"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "to the victim"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "obětím / obětem",
+          "ipa": "[ˈobjɛciːm] / [ˈobjɛtɛm]",
+          "english": "to the victims"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "oběť",
+          "ipa": "[ˈobjɛc]",
+          "english": "(have the) victim"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "(have the) victims"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "victim!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "victims!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "oběti",
+          "ipa": "[ˈobjɛcɪ]",
+          "english": "about the victim"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "obětích / obětech",
+          "ipa": "[ˈobjɛciːx] / [ˈobjɛtɛx]",
+          "english": "about the victims"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "obětí",
+          "ipa": "[ˈobjɛciː]",
+          "english": "with the victim"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "oběťmi",
+          "ipa": "[ˈobjɛcmɪ]",
+          "english": "with the victims"
+        }
+      ]
+    },
+    {
+      "id": "ac71d624-9af2-4609-954c-e81bc595f7d2",
+      "part-of-speech": "noun",
+      "english": "sacrifice",
       "czech": "oběť",
       "gender": "feminine",
       "plural": "oběti",
@@ -33595,7 +34855,7 @@
     {
       "id": "8956768c-47ca-4d59-85ac-486444fce77a",
       "part-of-speech": "noun",
-      "english": "girlfriend; (female) friend",
+      "english": "girlfriend",
       "czech": "přítelkyně",
       "gender": "feminine",
       "plural": "přítelkyně",
@@ -33684,6 +34944,100 @@
           "english": "with the girlfriends"
         }
       ]
+    },
+    {
+      "id": "4e8c10c8-2cce-40ba-a0d0-5f3fca5b7dbe",
+      "part-of-speech": "noun",
+      "english": "friend (female)",
+      "czech": "přítelkyně",
+      "gender": "feminine",
+      "plural": "přítelkyně",
+      "ipa": "[ˈpr̝̊iːtɛlkɪɲɛ]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "přítelkyně",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɛ]",
+          "english": "friends"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "přítelkyně",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɛ]",
+          "english": "of the friend"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "přítelkyň / přítelkyní",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲ] / [ˈpr̝̊iːtɛlkɪɲiː]",
+          "english": "of the friends"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "přítelkyni",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɪ]",
+          "english": "to the friend"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "přítelkyním",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲiːm]",
+          "english": "to the friends"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "přítelkyni",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɪ]",
+          "english": "(have the) friend"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "přítelkyně",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɛ]",
+          "english": "(have the) friends"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "přítelkyně",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɛ]",
+          "english": "friend!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "přítelkyně",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɛ]",
+          "english": "friends!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "přítelkyni",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɪ]",
+          "english": "about the friend"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "přítelkyních",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲiːx]",
+          "english": "about the friends"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "přítelkyní",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲiː]",
+          "english": "with the friend"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "přítelkyněmi",
+          "ipa": "[ˈpr̝̊iːtɛlkɪɲɛmɪ]",
+          "english": "with the friends"
+        }
+      ],
+      "image": "friend"
     },
     {
       "id": "43ab5126-e876-469b-8488-afbd1b9b6d27",
@@ -35463,7 +36817,7 @@
     {
       "id": "20457deb-de19-4c5e-9782-fcb535bc7616",
       "part-of-speech": "noun",
-      "english": "Miss; young woman",
+      "english": "Miss, young woman",
       "czech": "slečna",
       "gender": "feminine",
       "plural": "slečny",
@@ -36012,7 +37366,7 @@
     {
       "id": "31f58186-4554-42cc-a1d5-297a23fe3092",
       "part-of-speech": "noun",
-      "english": "favor; kindness",
+      "english": "favor",
       "czech": "laskavost",
       "gender": "feminine",
       "plural": "laskavosti",
@@ -36026,19 +37380,100 @@
           "grammar": "nominative pl",
           "form": "laskavosti",
           "ipa": "[ˈlaskavoscɪ]",
-          "english": "favors, kindnesses"
+          "english": "favors"
         },
         {
           "grammar": "genitive sg",
           "form": "laskavosti",
           "ipa": "[ˈlaskavoscɪ]",
-          "english": "of the kindness"
+          "english": "of the favor"
         },
         {
           "grammar": "genitive pl",
           "form": "laskavostí",
           "ipa": "[ˈlaskavosciː]",
-          "english": "of the favors, kindnesses"
+          "english": "of the favors"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "laskavosti",
+          "ipa": "[ˈlaskavoscɪ]",
+          "english": "to the favor"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "laskavostem",
+          "ipa": "[ˈlaskavostɛm]",
+          "english": "to the favors"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "laskavost",
+          "ipa": "[ˈlaskavost]",
+          "english": "(have the) favor"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "laskavosti",
+          "ipa": "[ˈlaskavoscɪ]",
+          "english": "(have the) favors"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "laskavosti",
+          "ipa": "[ˈlaskavoscɪ]",
+          "english": "favor!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "laskavosti",
+          "ipa": "[ˈlaskavoscɪ]",
+          "english": "favors!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "laskavosti",
+          "ipa": "[ˈlaskavoscɪ]",
+          "english": "about the favor"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "laskavostech",
+          "ipa": "[ˈlaskavostɛx]",
+          "english": "about the favors"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "laskavostí",
+          "ipa": "[ˈlaskavosciː]",
+          "english": "with the favor"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "laskavostmi",
+          "ipa": "[ˈlaskavostmɪ]",
+          "english": "with the favors"
+        }
+      ]
+    },
+    {
+      "id": "2e11e672-24df-4347-b5f6-536e1eae290e",
+      "part-of-speech": "noun",
+      "english": "kindness",
+      "czech": "laskavost",
+      "gender": "feminine",
+      "plural": "laskavosti",
+      "ipa": "[ˈlaskavost]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "genitive sg",
+          "form": "laskavosti",
+          "ipa": "[ˈlaskavoscɪ]",
+          "english": "of the kindness"
         },
         {
           "grammar": "dative sg",
@@ -36047,22 +37482,10 @@
           "english": "to the kindness"
         },
         {
-          "grammar": "dative pl",
-          "form": "laskavostem",
-          "ipa": "[ˈlaskavostɛm]",
-          "english": "to the favors, kindnesses"
-        },
-        {
           "grammar": "accusative sg",
           "form": "laskavost",
           "ipa": "[ˈlaskavost]",
           "english": "(have the) kindness"
-        },
-        {
-          "grammar": "accusative pl",
-          "form": "laskavosti",
-          "ipa": "[ˈlaskavoscɪ]",
-          "english": "(have the) favors, kindnesses"
         },
         {
           "grammar": "vocative sg",
@@ -36071,34 +37494,16 @@
           "english": "kindness!"
         },
         {
-          "grammar": "vocative pl",
-          "form": "laskavosti",
-          "ipa": "[ˈlaskavoscɪ]",
-          "english": "favors, kindnesses!"
-        },
-        {
           "grammar": "locative sg",
           "form": "laskavosti",
           "ipa": "[ˈlaskavoscɪ]",
           "english": "about the kindness"
         },
         {
-          "grammar": "locative pl",
-          "form": "laskavostech",
-          "ipa": "[ˈlaskavostɛx]",
-          "english": "about the favors, kindnesses"
-        },
-        {
           "grammar": "instrumental sg",
           "form": "laskavostí",
           "ipa": "[ˈlaskavosciː]",
           "english": "with the kindness"
-        },
-        {
-          "grammar": "instrumental pl",
-          "form": "laskavostmi",
-          "ipa": "[ˈlaskavostmɪ]",
-          "english": "with the favors, kindnesses"
         }
       ]
     },
@@ -38256,7 +39661,7 @@
     {
       "id": "09a3eca2-6f80-4694-bd8e-110ac50592f4",
       "part-of-speech": "verb",
-      "english": "to drive; to manage",
+      "english": "to drive",
       "czech": "řídit",
       "ipa": "[ˈr̝iːɟɪt]",
       "cefr": "A2",
@@ -38377,6 +39782,133 @@
           "form": "by řídili",
           "ipa": "[ˈbɪ ˈr̝iːɟɪlɪ]",
           "english": "they would drive"
+        }
+      ]
+    },
+    {
+      "id": "26500441-15ed-4f69-b976-4da3cdc1f834",
+      "part-of-speech": "verb",
+      "english": "to manage, to run",
+      "czech": "řídit",
+      "ipa": "[ˈr̝iːɟɪt]",
+      "cefr": "A2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "past 1sg",
+          "form": "jsem řídil(a)",
+          "ipa": "[ˈsɛm ˈr̝iːɟɪl(a)]",
+          "english": "I managed"
+        },
+        {
+          "grammar": "past 2sg",
+          "form": "jsi řídil(a)",
+          "ipa": "[ˈsɪ ˈr̝iːɟɪl(a)]",
+          "english": "you managed"
+        },
+        {
+          "grammar": "past 3sg masc.",
+          "form": "řídil",
+          "ipa": "[ˈr̝iːɟɪl]",
+          "english": "he managed"
+        },
+        {
+          "grammar": "past 3sg fem.",
+          "form": "řídila",
+          "ipa": "[ˈr̝iːɟɪla]",
+          "english": "she managed"
+        },
+        {
+          "grammar": "past 3sg neut.",
+          "form": "řídilo",
+          "ipa": "[ˈr̝iːɟɪlo]",
+          "english": "it managed"
+        },
+        {
+          "grammar": "past 1pl masc.",
+          "form": "jsme řídili",
+          "ipa": "[ˈsmɛ ˈr̝iːɟɪlɪ]",
+          "english": "we managed (masc.)"
+        },
+        {
+          "grammar": "past 1pl fem.",
+          "form": "jsme řídily",
+          "ipa": "[ˈsmɛ ˈr̝iːɟɪlɪ]",
+          "english": "we managed (fem.)"
+        },
+        {
+          "grammar": "past 2pl masc.",
+          "form": "jste řídili",
+          "ipa": "[ˈstɛ ˈr̝iːɟɪlɪ]",
+          "english": "you all managed (masc.)"
+        },
+        {
+          "grammar": "past 2pl fem.",
+          "form": "jste řídily",
+          "ipa": "[ˈstɛ ˈr̝iːɟɪlɪ]",
+          "english": "you all managed (fem.)"
+        },
+        {
+          "grammar": "past 3pl masc.",
+          "form": "řídili",
+          "ipa": "[ˈr̝iːɟɪlɪ]",
+          "english": "they managed (masc.)"
+        },
+        {
+          "grammar": "past 3pl fem.",
+          "form": "řídily",
+          "ipa": "[ˈr̝iːɟɪlɪ]",
+          "english": "they managed (fem.)"
+        },
+        {
+          "grammar": "cond. 1sg",
+          "form": "bych řídil(a)",
+          "ipa": "[ˈbɪx ˈr̝iːɟɪl(a)]",
+          "english": "I would manage"
+        },
+        {
+          "grammar": "cond. 2sg",
+          "form": "bys řídil(a)",
+          "ipa": "[ˈbɪs ˈr̝iːɟɪl(a)]",
+          "english": "you would manage"
+        },
+        {
+          "grammar": "cond. 3sg masc.",
+          "form": "by řídil",
+          "ipa": "[ˈbɪ ˈr̝iːɟɪl]",
+          "english": "he would manage"
+        },
+        {
+          "grammar": "cond. 3sg fem.",
+          "form": "by řídila",
+          "ipa": "[ˈbɪ ˈr̝iːɟɪla]",
+          "english": "she would manage"
+        },
+        {
+          "grammar": "cond. 3sg neut.",
+          "form": "by řídilo",
+          "ipa": "[ˈbɪ ˈr̝iːɟɪlo]",
+          "english": "it would manage"
+        },
+        {
+          "grammar": "cond. 1pl",
+          "form": "bychom řídili",
+          "ipa": "[ˈbɪxom ˈr̝iːɟɪlɪ]",
+          "english": "we would manage"
+        },
+        {
+          "grammar": "cond. 2pl",
+          "form": "byste řídili",
+          "ipa": "[ˈbɪstɛ ˈr̝iːɟɪlɪ]",
+          "english": "you all would manage"
+        },
+        {
+          "grammar": "cond. 3pl",
+          "form": "by řídili",
+          "ipa": "[ˈbɪ ˈr̝iːɟɪlɪ]",
+          "english": "they would manage"
         }
       ]
     },
@@ -45844,6 +47376,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -45888,7 +47421,6 @@
           "english": "with the birthdays (anniversary)"
         }
       ],
-      "countability": "plural-only",
       "image": "birthday"
     },
     {
@@ -49289,6 +50821,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -49332,8 +50865,7 @@
           "ipa": "[ˈzaːdɪ]",
           "english": "with the backs"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "8b93141a-643b-4cf0-b983-8c75d0540c1c",
@@ -56125,7 +57657,7 @@
     {
       "id": "17fe6a2e-b18f-4ccc-a7c8-8beaee63580a",
       "part-of-speech": "adverb",
-      "english": "darn; dang",
+      "english": "darn, dang",
       "czech": "kruci",
       "ipa": "[ˈkrut͡sɪ]",
       "cefr": "B1",
@@ -57615,13 +59147,106 @@
     {
       "id": "7f32b5f1-8a71-4533-8132-1c4d55bf2fd6",
       "part-of-speech": "noun",
-      "english": "language; tongue",
+      "english": "language",
       "czech": "jazyk",
       "gender": "masculine",
       "plural": "jazyky",
       "ipa": "[ˈjazɪk]",
       "cefr": "B1",
-      "context": "the fleshy muscular organ in the mouth of a mammal",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "jazyky",
+          "ipa": "[ˈjazɪkɪ]",
+          "english": "languages"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "jazyka",
+          "ipa": "[ˈjazɪka]",
+          "english": "of the language"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "jazyků",
+          "ipa": "[ˈjazɪkuː]",
+          "english": "of the languages"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "jazyku",
+          "ipa": "[ˈjazɪku]",
+          "english": "to the language"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "jazykům",
+          "ipa": "[ˈjazɪkuːm]",
+          "english": "to the languages"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "jazyk",
+          "ipa": "[ˈjazɪk]",
+          "english": "(have the) language"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "jazyky",
+          "ipa": "[ˈjazɪkɪ]",
+          "english": "(have the) languages"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "jazyku",
+          "ipa": "[ˈjazɪku]",
+          "english": "language!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "jazyky",
+          "ipa": "[ˈjazɪkɪ]",
+          "english": "languages!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "jazyku / jazyce",
+          "ipa": "[ˈjazɪku] / [ˈjazɪt͡sɛ]",
+          "english": "about the language"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "jazycích",
+          "ipa": "[ˈjazɪt͡siːx]",
+          "english": "about the languages"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "jazykem",
+          "ipa": "[ˈjazɪkɛm]",
+          "english": "with the language"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "jazyky",
+          "ipa": "[ˈjazɪkɪ]",
+          "english": "with the languages"
+        }
+      ],
+      "image": "language"
+    },
+    {
+      "id": "99f69a0a-3925-4cb0-9da8-b46582d73356",
+      "part-of-speech": "noun",
+      "english": "tongue",
+      "czech": "jazyk",
+      "gender": "masculine",
+      "plural": "jazyky",
+      "ipa": "[ˈjazɪk]",
+      "cefr": "B1",
       "register": [
         "All"
       ],
@@ -57704,8 +59329,7 @@
           "ipa": "[ˈjazɪkɪ]",
           "english": "with the tongues"
         }
-      ],
-      "image": "language"
+      ]
     },
     {
       "id": "2bcc71cf-5fd0-4fd8-9ac6-64694a3d038d",
@@ -60251,6 +61875,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -60295,7 +61920,6 @@
           "english": "with the trousers"
         }
       ],
-      "countability": "plural-only",
       "image": "pants"
     },
     {
@@ -68512,11 +70136,10 @@
     {
       "id": "dddd5247-6813-401d-9496-d76a90aee5bb",
       "part-of-speech": "verb",
-      "english": "to use, to exploit, to take advantage of [with accusative ‘something’; or with genitive ‘’]",
+      "english": "to use, to take advantage of",
       "czech": "využít",
       "ipa": "[ˈvɪjuʒiːt]",
       "cefr": "B1",
-      "context": "higher register with genitive",
       "register": [
         "All"
       ],
@@ -69912,7 +71535,7 @@
     {
       "id": "e2b246f8-e09c-4bb3-8c26-5faf0449be10",
       "part-of-speech": "verb",
-      "english": "to check; to check for",
+      "english": "to check",
       "czech": "zkontrolovat",
       "ipa": "[ˈskontrolovat]",
       "cefr": "B1",
@@ -71476,7 +73099,7 @@
     {
       "id": "1a4eec00-cd2d-40a9-9d28-7bba94d8b08e",
       "part-of-speech": "verb",
-      "english": "to use [with accusative ‘something’; or with genitive ‘’] (higher register with genitive)",
+      "english": "to use",
       "czech": "používat",
       "ipa": "[ˈpoʔuʒiːvat]",
       "cefr": "B1",
@@ -72932,6 +74555,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -72976,7 +74600,6 @@
           "english": "with the newspapers"
         }
       ],
-      "countability": "plural-only",
       "image": "newspaper"
     },
     {
@@ -76358,6 +77981,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -76402,7 +78026,6 @@
           "english": "with the watches (wearable timepiece)"
         }
       ],
-      "countability": "plural-only",
       "image": "clock"
     },
     {
@@ -83124,7 +84747,7 @@
     {
       "id": "8b1c38a1-122d-4ea9-8d66-c7d12c0a696e",
       "part-of-speech": "noun",
-      "english": "chicken; chick",
+      "english": "chicken, chick",
       "czech": "kuře",
       "gender": "neuter",
       "plural": "kuřata",
@@ -94104,6 +95727,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -94147,8 +95771,7 @@
           "ipa": "[ˈbriːlɛmɪ]",
           "english": "with the glass, spectacles"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "a15978c1-8d93-4387-b9be-2fdc93501128",
@@ -94928,7 +96551,7 @@
     {
       "id": "b6d9d169-db8d-4ecf-aa67-74fdeca907d0",
       "part-of-speech": "verb",
-      "english": "to mind, with the subject and the object swapped; to bother; a weaker form of to irritate",
+      "english": "to bother, to mind",
       "czech": "vadit",
       "ipa": "[ˈvaɟɪt]",
       "cefr": "B1",
@@ -106025,7 +107648,7 @@
     {
       "id": "bcebf580-dffe-4776-bcde-484280f9752c",
       "part-of-speech": "adverb",
-      "english": "really; indeed",
+      "english": "really, indeed",
       "czech": "vskutku",
       "ipa": "[ˈfskutku]",
       "cefr": "B1",
@@ -117103,7 +118726,7 @@
     {
       "id": "b53af45a-8bca-4b1d-bbcd-ed47ae39bb8d",
       "part-of-speech": "noun",
-      "english": "sample; specimen",
+      "english": "sample, specimen",
       "czech": "vzorek",
       "gender": "masculine",
       "plural": "vzorky",
@@ -120128,7 +121751,7 @@
     {
       "id": "3f1b23d5-bba6-48de-8c28-1cb9bfff0ab2",
       "part-of-speech": "verb",
-      "english": "(transitive) to use, to take of medicine [with accusative ‘something’; or with genitive ‘’] (higher register with genitive)",
+      "english": "to use, to take (medicine)",
       "czech": "užít",
       "ipa": "[ˈuʒiːt]",
       "cefr": "B2",
@@ -124873,8 +126496,7 @@
           "ipa": "[ˈuboɦɛː]",
           "english": "(have the) poor, wretched, miserable (men)"
         }
-      ],
-      "image": "poor"
+      ]
     },
     {
       "id": "4cef2fb3-a87d-4ebd-8e4d-4d575ae01573",
@@ -128571,13 +130193,106 @@
     {
       "id": "9e5a982a-684e-41ae-a5f2-26ac1ac6bc31",
       "part-of-speech": "noun",
-      "english": "salad; lettuce",
+      "english": "salad",
       "czech": "salát",
       "gender": "masculine",
       "plural": "saláty",
       "ipa": "[ˈsalaːt]",
       "cefr": "B2",
-      "context": "edible plant, Lactuca sativa and its close relatives, having a head of green and/or purple leaves",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "saláty",
+          "ipa": "[ˈsalaːtɪ]",
+          "english": "salads"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "salátu",
+          "ipa": "[ˈsalaːtu]",
+          "english": "of the salad"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "salátů",
+          "ipa": "[ˈsalaːtuː]",
+          "english": "of the salads"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "salátu",
+          "ipa": "[ˈsalaːtu]",
+          "english": "to the salad"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "salátům",
+          "ipa": "[ˈsalaːtuːm]",
+          "english": "to the salads"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "salát",
+          "ipa": "[ˈsalaːt]",
+          "english": "(have the) salad"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "saláty",
+          "ipa": "[ˈsalaːtɪ]",
+          "english": "(have the) salads"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "saláte",
+          "ipa": "[ˈsalaːtɛ]",
+          "english": "salad!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "saláty",
+          "ipa": "[ˈsalaːtɪ]",
+          "english": "salads!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "salátě / salátu",
+          "ipa": "[ˈsalaːcɛ] / [ˈsalaːtu]",
+          "english": "about the salad"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "salátech",
+          "ipa": "[ˈsalaːtɛx]",
+          "english": "about the salads"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "salátem",
+          "ipa": "[ˈsalaːtɛm]",
+          "english": "with the salad"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "saláty",
+          "ipa": "[ˈsalaːtɪ]",
+          "english": "with the salads"
+        }
+      ],
+      "image": "salad"
+    },
+    {
+      "id": "eb3d1e66-1605-4b07-9dc8-a63cf34924fc",
+      "part-of-speech": "noun",
+      "english": "lettuce",
+      "czech": "salát",
+      "gender": "masculine",
+      "plural": "saláty",
+      "ipa": "[ˈsalaːt]",
+      "cefr": "B2",
       "register": [
         "All"
       ],
@@ -128660,8 +130375,7 @@
           "ipa": "[ˈsalaːtɪ]",
           "english": "with the lettuces"
         }
-      ],
-      "image": "salad"
+      ]
     },
     {
       "id": "6ee5f7f3-4d50-41d3-94cf-a66cb0a2bb85",
@@ -138616,7 +140330,7 @@
     {
       "id": "6478fcad-3692-487c-bbae-55025d278a41",
       "part-of-speech": "adjective",
-      "english": "sun; solar",
+      "english": "sun, solar",
       "czech": "sluneční",
       "ipa": "[ˈslunɛt͡ʃɲiː]",
       "cefr": "B2",
@@ -143974,6 +145688,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -144053,8 +145768,7 @@
           "ipa": "[ˈrukavɪt͡sɛmɪ]",
           "english": "with the love"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "0ba313e6-4f56-4293-ad0a-d04ba7c30fd0",
@@ -145986,7 +147700,7 @@
     {
       "id": "c24edc7d-29e8-4f0a-b0b1-3b2e7dac5dda",
       "part-of-speech": "verb",
-      "english": "to check; to check for",
+      "english": "to check",
       "czech": "kontrolovat",
       "ipa": "[ˈkontrolovat]",
       "cefr": "B2",
@@ -158706,7 +160420,7 @@
     {
       "id": "67318ec6-88af-4c2e-81ae-099f9103f500",
       "part-of-speech": "noun",
-      "english": "pen; feather",
+      "english": "pen",
       "czech": "pero",
       "gender": "neuter",
       "plural": "pera",
@@ -158796,6 +160510,99 @@
         }
       ],
       "image": "pen"
+    },
+    {
+      "id": "f1b535b9-2158-4146-9621-4f34f18cf373",
+      "part-of-speech": "noun",
+      "english": "feather",
+      "czech": "pero",
+      "gender": "neuter",
+      "plural": "pera",
+      "ipa": "[ˈpɛro]",
+      "cefr": "B2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "pera",
+          "ipa": "[ˈpɛra]",
+          "english": "feathers"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "pera",
+          "ipa": "[ˈpɛra]",
+          "english": "of the feather"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "per",
+          "ipa": "[ˈpɛr]",
+          "english": "of the feathers"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "peru",
+          "ipa": "[ˈpɛru]",
+          "english": "to the feather"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "perům",
+          "ipa": "[ˈpɛruːm]",
+          "english": "to the feathers"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "pero",
+          "ipa": "[ˈpɛro]",
+          "english": "(have the) feather"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "pera",
+          "ipa": "[ˈpɛra]",
+          "english": "(have the) feathers"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "pero",
+          "ipa": "[ˈpɛro]",
+          "english": "feather!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "pera",
+          "ipa": "[ˈpɛra]",
+          "english": "feathers!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "peru",
+          "ipa": "[ˈpɛru]",
+          "english": "about the feather"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "perech",
+          "ipa": "[ˈpɛrɛx]",
+          "english": "about the feathers"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "perem",
+          "ipa": "[ˈpɛrɛm]",
+          "english": "with the feather"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "pery",
+          "ipa": "[ˈpɛrɪ]",
+          "english": "with the feathers"
+        }
+      ]
     },
     {
       "id": "7dbf0d4d-6daa-43a0-9e47-a417b55df7dc",
@@ -161551,7 +163358,7 @@
     {
       "id": "50776272-2624-4036-a82d-afc03a590884",
       "part-of-speech": "adjective",
-      "english": "step-; related through marriage or adoption rather than through a common ancestor",
+      "english": "step- (stepmother, stepbrother)",
       "czech": "nevlastní",
       "ipa": "[ˈnɛvlastɲiː]",
       "cefr": "B2",
@@ -177986,7 +179793,7 @@
     {
       "id": "b11ce475-ced8-488b-94f7-729755635e35",
       "part-of-speech": "verb",
-      "english": "to shop; to go shopping",
+      "english": "to shop, to go shopping",
       "czech": "nakupovat",
       "ipa": "[ˈnakupovat]",
       "cefr": "B2",
@@ -189030,6 +190837,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -189074,7 +190882,6 @@
           "english": "with the mouths"
         }
       ],
-      "countability": "plural-only",
       "image": "mouth"
     },
     {
@@ -193039,6 +194846,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -193118,8 +194926,7 @@
           "ipa": "[ˈplɪt͡sɛmɪ] / [ˈpliːt͡sɛmɪ]",
           "english": "with the lungs"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "179a3333-344b-4a06-bc71-1c2cde168d9c",
@@ -204627,6 +206434,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -204670,8 +206478,7 @@
           "ipa": "[ˈjaːtrɪ]",
           "english": "with the livers"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "eddb42a6-0348-42b4-bcac-c911a0c638ca",
@@ -212496,7 +214303,7 @@
     {
       "id": "9d2d95b5-f982-43fe-9c20-b937494f66f4",
       "part-of-speech": "noun",
-      "english": "sweater; pullover",
+      "english": "sweater, pullover",
       "czech": "svetr",
       "gender": "masculine",
       "plural": "svetry",
@@ -223279,7 +225086,7 @@
     {
       "id": "208ef124-9222-4c12-9fd3-c91168c41f52",
       "part-of-speech": "verb",
-      "english": "to end; to finish",
+      "english": "to end, to finish",
       "czech": "končit",
       "ipa": "[ˈkont͡ʃɪt]",
       "cefr": "C1",
@@ -227788,7 +229595,7 @@
     {
       "id": "e5b74c0f-93ee-4539-bb6d-b130aadee5a2",
       "part-of-speech": "noun",
-      "english": "wave; wool",
+      "english": "wave",
       "czech": "vlna",
       "gender": "feminine",
       "ipa": "[ˈvl̩na]",
@@ -227807,7 +229614,7 @@
           "grammar": "genitive sg",
           "form": "vlny",
           "ipa": "[ˈvl̩nɪ]",
-          "english": "of the wave; wool"
+          "english": "of the wave"
         },
         {
           "grammar": "genitive pl",
@@ -227819,7 +229626,7 @@
           "grammar": "dative sg",
           "form": "vlně",
           "ipa": "[ˈvl̩ɲɛ]",
-          "english": "to the wave; wool"
+          "english": "to the wave"
         },
         {
           "grammar": "dative pl",
@@ -227831,7 +229638,7 @@
           "grammar": "accusative sg",
           "form": "vlnu",
           "ipa": "[ˈvl̩nu]",
-          "english": "(have the) wave; wool"
+          "english": "(have the) wave"
         },
         {
           "grammar": "accusative pl",
@@ -227843,7 +229650,7 @@
           "grammar": "vocative sg",
           "form": "vlno",
           "ipa": "[ˈvl̩no]",
-          "english": "wave; wool!"
+          "english": "wave!"
         },
         {
           "grammar": "vocative pl",
@@ -227855,7 +229662,7 @@
           "grammar": "locative sg",
           "form": "vlně",
           "ipa": "[ˈvl̩ɲɛ]",
-          "english": "about the wave; wool"
+          "english": "about the wave"
         },
         {
           "grammar": "locative pl",
@@ -227867,13 +229674,63 @@
           "grammar": "instrumental sg",
           "form": "vlnou",
           "ipa": "[ˈvl̩nou̯]",
-          "english": "with the wave; wool"
+          "english": "with the wave"
         },
         {
           "grammar": "instrumental pl",
           "form": "vlnami",
           "ipa": "[ˈvl̩namɪ]",
           "english": "with the waves"
+        }
+      ]
+    },
+    {
+      "id": "e3c1a9ba-5906-424c-b5c4-644f1a42c5fc",
+      "part-of-speech": "noun",
+      "english": "wool",
+      "czech": "vlna",
+      "gender": "feminine",
+      "ipa": "[ˈvl̩na]",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "genitive sg",
+          "form": "vlny",
+          "ipa": "[ˈvl̩nɪ]",
+          "english": "of the wool"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "vlně",
+          "ipa": "[ˈvl̩ɲɛ]",
+          "english": "to the wool"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "vlnu",
+          "ipa": "[ˈvl̩nu]",
+          "english": "(have the) wool"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "vlno",
+          "ipa": "[ˈvl̩no]",
+          "english": "wool!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "vlně",
+          "ipa": "[ˈvl̩ɲɛ]",
+          "english": "about the wool"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "vlnou",
+          "ipa": "[ˈvl̩nou̯]",
+          "english": "with the wool"
         }
       ]
     },
@@ -251875,6 +253732,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -251918,8 +253776,7 @@
           "ipa": "[ˈnuːʃkamɪ]",
           "english": "with the scissors"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "160196f8-fb46-47e9-9d67-8d49eb1d7225",
@@ -295188,7 +297045,7 @@
     {
       "id": "8502409f-8862-4c4d-8b79-d9a3c5add99e",
       "part-of-speech": "adverb",
-      "english": "for what reason; why",
+      "english": "for what reason, why",
       "czech": "nač",
       "ipa": "[ˈnat͡ʃ]",
       "cefr": "C1",
@@ -317063,7 +318920,7 @@
     {
       "id": "8c39a9f4-7c1d-4e79-ac49-0b561e34d132",
       "part-of-speech": "adjective",
-      "english": "time; temporal",
+      "english": "time, temporal",
       "czech": "časový",
       "ipa": "[ˈt͡ʃasoviː]",
       "cefr": "C1",
@@ -333033,6 +334890,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -333076,8 +334934,7 @@
           "ipa": "[ˈdʒiːnamɪ] / [ˈdʒiːnɪ]",
           "english": "with the jeans, denims"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "fe99c74b-2f85-4a14-9420-35840ec4825d",
@@ -341338,6 +343195,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -341381,8 +343239,7 @@
           "ipa": "[ˈplafkamɪ]",
           "english": "with the swimsuits"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "d20b3315-4704-4296-b886-a809c6d7e92d",
@@ -341713,13 +343570,12 @@
     {
       "id": "0d10bd02-1b5b-4ae2-b393-49801de5c9fc",
       "part-of-speech": "noun",
-      "english": "little bird; beef roll",
+      "english": "little bird",
       "czech": "ptáček",
       "gender": "masculine",
       "plural": "ptáčky",
       "ipa": "[ˈptaːt͡ʃɛk]",
       "cefr": "C1",
-      "context": "španělský ptáček: beef roulade with sausage, egg and pickle; dish",
       "register": [
         "All"
       ],
@@ -341801,6 +343657,101 @@
           "form": "ptáčky",
           "ipa": "[ˈptaːt͡ʃkɪ]",
           "english": "with the little birds"
+        }
+      ],
+      "image": "bird"
+    },
+    {
+      "id": "99310c90-211d-4a95-ad80-0812ba61e2ab",
+      "part-of-speech": "noun",
+      "english": "beef roll (roulade)",
+      "czech": "ptáček",
+      "gender": "masculine",
+      "plural": "ptáčky",
+      "ipa": "[ˈptaːt͡ʃɛk]",
+      "cefr": "C1",
+      "context": "španělský ptáček",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "ptáčci / ptáčkové / ptáčky",
+          "ipa": "[ˈptaːt͡ʃt͡sɪ] / [ˈptaːt͡ʃkovɛː] / [ˈptaːt͡ʃkɪ]",
+          "english": "beef rolls"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "ptáčka / ptáčku",
+          "ipa": "[ˈptaːt͡ʃka] / [ˈptaːt͡ʃku]",
+          "english": "of the beef roll"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "ptáčků",
+          "ipa": "[ˈptaːt͡ʃkuː]",
+          "english": "of the beef rolls"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "ptáčkovi / ptáčku",
+          "ipa": "[ˈptaːt͡ʃkovɪ] / [ˈptaːt͡ʃku]",
+          "english": "to the beef roll"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "ptáčkům",
+          "ipa": "[ˈptaːt͡ʃkuːm]",
+          "english": "to the beef rolls"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "ptáčka / ptáček",
+          "ipa": "[ˈptaːt͡ʃka] / [ˈptaːt͡ʃɛk]",
+          "english": "(have the) beef roll"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "ptáčky",
+          "ipa": "[ˈptaːt͡ʃkɪ]",
+          "english": "(have the) beef rolls"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "ptáčku",
+          "ipa": "[ˈptaːt͡ʃku]",
+          "english": "beef roll!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "ptáčci / ptáčkové / ptáčky",
+          "ipa": "[ˈptaːt͡ʃt͡sɪ] / [ˈptaːt͡ʃkovɛː] / [ˈptaːt͡ʃkɪ]",
+          "english": "beef rolls!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "ptáčkovi / ptáčku",
+          "ipa": "[ˈptaːt͡ʃkovɪ] / [ˈptaːt͡ʃku]",
+          "english": "about the beef roll"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "ptáčcích / ptáčkách",
+          "ipa": "[ˈptaːt͡ʃt͡siːx] / [ˈptaːt͡ʃkaːx]",
+          "english": "about the beef rolls"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "ptáčkem",
+          "ipa": "[ˈptaːt͡ʃkɛm]",
+          "english": "with the beef roll"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "ptáčky",
+          "ipa": "[ˈptaːt͡ʃkɪ]",
+          "english": "with the beef rolls"
         }
       ]
     },
@@ -347040,6 +348991,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -347083,8 +349035,7 @@
           "ipa": "[ˈɦou̯slɛmɪ]",
           "english": "with the violins"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "4f1942f9-b056-470d-8ea2-a5a25e4e5eeb",
@@ -402399,7 +404350,7 @@
     {
       "id": "6177b332-2a4d-493c-8fbc-fe714fa6a926",
       "part-of-speech": "adverb",
-      "english": "south; southward",
+      "english": "south, southward",
       "czech": "jižně",
       "ipa": "[ˈjɪʒɲɛ]",
       "cefr": "C1",
@@ -410485,13 +412436,12 @@
     {
       "id": "44cc9b27-afed-402a-9203-afabc418f79d",
       "part-of-speech": "noun",
-      "english": "small circle, ring; club",
+      "english": "small circle, ring",
       "czech": "kroužek",
       "gender": "masculine",
       "plural": "kroužky",
       "ipa": "[ˈkrou̯ʒɛk]",
       "cefr": "C1",
-      "context": "also the ring accent on ů; after-school activity",
       "register": [
         "All"
       ],
@@ -410500,79 +412450,172 @@
           "grammar": "nominative pl",
           "form": "kroužky",
           "ipa": "[ˈkrou̯ʃkɪ]",
-          "english": "small circles"
+          "english": "rings"
         },
         {
           "grammar": "genitive sg",
           "form": "kroužku",
           "ipa": "[ˈkrou̯ʃku]",
-          "english": "of the small circle"
+          "english": "of the ring"
         },
         {
           "grammar": "genitive pl",
           "form": "kroužků",
           "ipa": "[ˈkrou̯ʃkuː]",
-          "english": "of the small circles"
+          "english": "of the rings"
         },
         {
           "grammar": "dative sg",
           "form": "kroužku",
           "ipa": "[ˈkrou̯ʃku]",
-          "english": "to the small circle"
+          "english": "to the ring"
         },
         {
           "grammar": "dative pl",
           "form": "kroužkům",
           "ipa": "[ˈkrou̯ʃkuːm]",
-          "english": "to the small circles"
+          "english": "to the rings"
         },
         {
           "grammar": "accusative sg",
           "form": "kroužek",
           "ipa": "[ˈkrou̯ʒɛk]",
-          "english": "(have the) small circle"
+          "english": "(have the) ring"
         },
         {
           "grammar": "accusative pl",
           "form": "kroužky",
           "ipa": "[ˈkrou̯ʃkɪ]",
-          "english": "(have the) small circles"
+          "english": "(have the) rings"
         },
         {
           "grammar": "vocative sg",
           "form": "kroužku",
           "ipa": "[ˈkrou̯ʃku]",
-          "english": "small circle!"
+          "english": "ring!"
         },
         {
           "grammar": "vocative pl",
           "form": "kroužky",
           "ipa": "[ˈkrou̯ʃkɪ]",
-          "english": "small circles!"
+          "english": "rings!"
         },
         {
           "grammar": "locative sg",
           "form": "kroužku",
           "ipa": "[ˈkrou̯ʃku]",
-          "english": "about the small circle"
+          "english": "about the ring"
         },
         {
           "grammar": "locative pl",
           "form": "kroužcích",
           "ipa": "[ˈkrou̯ʃt͡siːx]",
-          "english": "about the small circles"
+          "english": "about the rings"
         },
         {
           "grammar": "instrumental sg",
           "form": "kroužkem",
           "ipa": "[ˈkrou̯ʃkɛm]",
-          "english": "with the small circle"
+          "english": "with the ring"
         },
         {
           "grammar": "instrumental pl",
           "form": "kroužky",
           "ipa": "[ˈkrou̯ʃkɪ]",
-          "english": "with the small circles"
+          "english": "with the rings"
+        }
+      ]
+    },
+    {
+      "id": "08c64de5-be53-4e8c-a92c-fe590af81402",
+      "part-of-speech": "noun",
+      "english": "club (after-school activity)",
+      "czech": "kroužek",
+      "gender": "masculine",
+      "plural": "kroužky",
+      "ipa": "[ˈkrou̯ʒɛk]",
+      "cefr": "C1",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "kroužky",
+          "ipa": "[ˈkrou̯ʃkɪ]",
+          "english": "clubs"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "kroužku",
+          "ipa": "[ˈkrou̯ʃku]",
+          "english": "of the club"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "kroužků",
+          "ipa": "[ˈkrou̯ʃkuː]",
+          "english": "of the clubs"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "kroužku",
+          "ipa": "[ˈkrou̯ʃku]",
+          "english": "to the club"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "kroužkům",
+          "ipa": "[ˈkrou̯ʃkuːm]",
+          "english": "to the clubs"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "kroužek",
+          "ipa": "[ˈkrou̯ʒɛk]",
+          "english": "(have the) club"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "kroužky",
+          "ipa": "[ˈkrou̯ʃkɪ]",
+          "english": "(have the) clubs"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "kroužku",
+          "ipa": "[ˈkrou̯ʃku]",
+          "english": "club!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "kroužky",
+          "ipa": "[ˈkrou̯ʃkɪ]",
+          "english": "clubs!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "kroužku",
+          "ipa": "[ˈkrou̯ʃku]",
+          "english": "about the club"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "kroužcích",
+          "ipa": "[ˈkrou̯ʃt͡siːx]",
+          "english": "about the clubs"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "kroužkem",
+          "ipa": "[ˈkrou̯ʃkɛm]",
+          "english": "with the club"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "kroužky",
+          "ipa": "[ˈkrou̯ʃkɪ]",
+          "english": "with the clubs"
         }
       ]
     },
@@ -423490,7 +425533,7 @@
     {
       "id": "62cfc9d3-0346-4861-930a-6f7c22802fff",
       "part-of-speech": "noun",
-      "english": "shoe; boot",
+      "english": "shoe, boot",
       "czech": "bota",
       "gender": "feminine",
       "plural": "boty",
@@ -451257,7 +453300,7 @@
     {
       "id": "72f63cdc-bc68-40ba-9616-1aba33b34d6b",
       "part-of-speech": "verb",
-      "english": "to bring to mind something previously known; to recall, to remember, to think of",
+      "english": "to think of",
       "czech": "pomyslet",
       "ipa": "[ˈpomɪslɛt]",
       "cefr": "C2",
@@ -453509,7 +455552,7 @@
     {
       "id": "e659ddbb-7b15-4fc9-bc14-87b53103f9b0",
       "part-of-speech": "adjective",
-      "english": "city, town; municipal, urban",
+      "english": "city, town, municipal, urban",
       "czech": "městský",
       "ipa": "[ˈmɲɛstskiː]",
       "cefr": "C2",
@@ -485700,7 +487743,7 @@
     {
       "id": "a37b7303-f950-494e-b0cb-d254a077bf3a",
       "part-of-speech": "adverb",
-      "english": "too much; to waste, to spare",
+      "english": "too much, to waste, to spare",
       "czech": "nazbyt",
       "ipa": "[ˈnazbɪt]",
       "cefr": "C2",
@@ -489496,13 +491539,12 @@
     {
       "id": "a7a760a3-f561-41a3-abf3-2361d9afa139",
       "part-of-speech": "noun",
-      "english": "disease; sickness, illness",
+      "english": "disease, illness",
       "czech": "choroba",
       "gender": "feminine",
       "plural": "choroby",
       "ipa": "[ˈxoroba]",
       "cefr": "C2",
-      "context": "abnormal health condition",
       "register": [
         "All"
       ],
@@ -536755,7 +538797,7 @@
     {
       "id": "2ea31f8a-60f8-47e2-ba1e-575fe4409289",
       "part-of-speech": "noun",
-      "english": "adversary; opponent",
+      "english": "adversary, opponent",
       "czech": "protivník",
       "gender": "masculine",
       "plural": "protivníci",
@@ -559435,7 +561477,7 @@
     {
       "id": "d3bed526-1a99-42f8-ba3b-88a80d5b2246",
       "part-of-speech": "adjective",
-      "english": "spheres; spherical",
+      "english": "spherical",
       "czech": "kulový",
       "ipa": "[ˈkuloviː]",
       "cefr": "C2",
@@ -573412,7 +575454,7 @@
     {
       "id": "dfb4dec0-c881-45bd-a523-3ecb3751b2bd",
       "part-of-speech": "adjective",
-      "english": "mean; annoying",
+      "english": "mean, annoying",
       "czech": "protivný",
       "ipa": "[ˈprocɪvniː]",
       "cefr": "C2",
@@ -592946,7 +594988,7 @@
     {
       "id": "bd28af91-8a70-4af7-a13d-ea15ba3254cf",
       "part-of-speech": "noun",
-      "english": "a moth belonging to the family Tineidae; a fungus moth",
+      "english": "clothes moth",
       "czech": "mol",
       "gender": "masculine",
       "plural": "molové",
@@ -652771,7 +654813,7 @@
     {
       "id": "96564e4e-d628-4d2f-8140-2e3a1f3ae804",
       "part-of-speech": "noun",
-      "english": "nontransparent piece of cloth covering a window, bed, etc. to offer privacy and keep out light; curtain; drape",
+      "english": "curtain, drape",
       "czech": "závěs",
       "gender": "masculine",
       "plural": "závěsy",
@@ -658297,7 +660339,7 @@
     {
       "id": "497adb99-c790-4d23-8b82-81bbe0d2b2d1",
       "part-of-speech": "noun",
-      "english": "One who apes; a foolish imitator.",
+      "english": "male monkey",
       "czech": "opičák",
       "gender": "masculine",
       "plural": "opičáci",
@@ -658311,79 +660353,172 @@
           "grammar": "nominative pl",
           "form": "opičáci",
           "ipa": "[ˈopɪt͡ʃaːt͡sɪ]",
-          "english": "One who apes; a foolish imitator.s"
+          "english": "monkeys"
         },
         {
           "grammar": "genitive sg",
           "form": "opičáka",
           "ipa": "[ˈopɪt͡ʃaːka]",
-          "english": "of the One who apes; a foolish imitator."
+          "english": "of the monkey"
         },
         {
           "grammar": "genitive pl",
           "form": "opičáků",
           "ipa": "[ˈopɪt͡ʃaːkuː]",
-          "english": "of the One who apes; a foolish imitator.s"
+          "english": "of the monkeys"
         },
         {
           "grammar": "dative sg",
           "form": "opičákovi / opičáku",
           "ipa": "[ˈopɪt͡ʃaːkovɪ] / [ˈopɪt͡ʃaːku]",
-          "english": "to the One who apes; a foolish imitator."
+          "english": "to the monkey"
         },
         {
           "grammar": "dative pl",
           "form": "opičákům",
           "ipa": "[ˈopɪt͡ʃaːkuːm]",
-          "english": "to the One who apes; a foolish imitator.s"
+          "english": "to the monkeys"
         },
         {
           "grammar": "accusative sg",
           "form": "opičáka",
           "ipa": "[ˈopɪt͡ʃaːka]",
-          "english": "(have the) One who apes; a foolish imitator."
+          "english": "(have the) monkey"
         },
         {
           "grammar": "accusative pl",
           "form": "opičáky",
           "ipa": "[ˈopɪt͡ʃaːkɪ]",
-          "english": "(have the) One who apes; a foolish imitator.s"
+          "english": "(have the) monkeys"
         },
         {
           "grammar": "vocative sg",
           "form": "opičáku",
           "ipa": "[ˈopɪt͡ʃaːku]",
-          "english": "One who apes; a foolish imitator.!"
+          "english": "monkey!"
         },
         {
           "grammar": "vocative pl",
           "form": "opičáci",
           "ipa": "[ˈopɪt͡ʃaːt͡sɪ]",
-          "english": "One who apes; a foolish imitator.s!"
+          "english": "monkeys!"
         },
         {
           "grammar": "locative sg",
           "form": "opičákovi / opičáku",
           "ipa": "[ˈopɪt͡ʃaːkovɪ] / [ˈopɪt͡ʃaːku]",
-          "english": "about the One who apes; a foolish imitator."
+          "english": "about the monkey"
         },
         {
           "grammar": "locative pl",
           "form": "opičácích",
           "ipa": "[ˈopɪt͡ʃaːt͡siːx]",
-          "english": "about the One who apes; a foolish imitator.s"
+          "english": "about the monkeys"
         },
         {
           "grammar": "instrumental sg",
           "form": "opičákem",
           "ipa": "[ˈopɪt͡ʃaːkɛm]",
-          "english": "with the One who apes; a foolish imitator."
+          "english": "with the monkey"
         },
         {
           "grammar": "instrumental pl",
           "form": "opičáky",
           "ipa": "[ˈopɪt͡ʃaːkɪ]",
-          "english": "with the One who apes; a foolish imitator.s"
+          "english": "with the monkeys"
+        }
+      ]
+    },
+    {
+      "id": "2912fafa-b211-4d5e-a129-3be522f2aee6",
+      "part-of-speech": "noun",
+      "english": "copycat",
+      "czech": "opičák",
+      "gender": "masculine",
+      "plural": "opičáci",
+      "ipa": "[ˈopɪt͡ʃaːk]",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "opičáci",
+          "ipa": "[ˈopɪt͡ʃaːt͡sɪ]",
+          "english": "copycats"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "opičáka",
+          "ipa": "[ˈopɪt͡ʃaːka]",
+          "english": "of the copycat"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "opičáků",
+          "ipa": "[ˈopɪt͡ʃaːkuː]",
+          "english": "of the copycats"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "opičákovi / opičáku",
+          "ipa": "[ˈopɪt͡ʃaːkovɪ] / [ˈopɪt͡ʃaːku]",
+          "english": "to the copycat"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "opičákům",
+          "ipa": "[ˈopɪt͡ʃaːkuːm]",
+          "english": "to the copycats"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "opičáka",
+          "ipa": "[ˈopɪt͡ʃaːka]",
+          "english": "(have the) copycat"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "opičáky",
+          "ipa": "[ˈopɪt͡ʃaːkɪ]",
+          "english": "(have the) copycats"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "opičáku",
+          "ipa": "[ˈopɪt͡ʃaːku]",
+          "english": "copycat!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "opičáci",
+          "ipa": "[ˈopɪt͡ʃaːt͡sɪ]",
+          "english": "copycats!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "opičákovi / opičáku",
+          "ipa": "[ˈopɪt͡ʃaːkovɪ] / [ˈopɪt͡ʃaːku]",
+          "english": "about the copycat"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "opičácích",
+          "ipa": "[ˈopɪt͡ʃaːt͡siːx]",
+          "english": "about the copycats"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "opičákem",
+          "ipa": "[ˈopɪt͡ʃaːkɛm]",
+          "english": "with the copycat"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "opičáky",
+          "ipa": "[ˈopɪt͡ʃaːkɪ]",
+          "english": "with the copycats"
         }
       ]
     },
@@ -666250,13 +668385,12 @@
     {
       "id": "006b0ce2-7307-4caa-91ff-03d74b0535f3",
       "part-of-speech": "noun",
-      "english": "footballer; football player, soccer player",
+      "english": "soccer player",
       "czech": "fotbalista",
       "gender": "masculine",
       "plural": "fotbalisté",
       "ipa": "[ˈfodbalɪsta]",
       "cefr": "C2",
-      "context": "footballer: British; football player: Britain; soccer player: US, Canada, Australia",
       "register": [
         "All"
       ],
@@ -671800,11 +673934,10 @@
     {
       "id": "7483a1a7-5376-4802-93a4-abdb3f734c3d",
       "part-of-speech": "adjective",
-      "english": "brain; cerebral",
+      "english": "brain, cerebral",
       "czech": "mozkový",
       "ipa": "[ˈmoskoviː]",
       "cefr": "C2",
-      "context": "of, or relating to the brain or cerebral cortex of the brain",
       "register": [
         "All"
       ],
@@ -684998,6 +687131,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -685041,8 +687175,7 @@
           "ipa": "[ˈʃortkamɪ]",
           "english": "with the shorts"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "586aacc6-4e30-45b2-bcf3-f4b5d086f8b5",
@@ -702152,13 +704285,12 @@
     {
       "id": "6d5e563c-2993-4b86-9436-792802accb78",
       "part-of-speech": "noun",
-      "english": "little fish; pocketknife",
+      "english": "little fish",
       "czech": "rybička",
       "gender": "feminine",
       "plural": "rybičky",
       "ipa": "[ˈrɪbɪt͡ʃka]",
       "cefr": "C2",
-      "context": "Rybička is a classic Czech pocketknife",
       "register": [
         "All"
       ],
@@ -702167,79 +704299,173 @@
           "grammar": "nominative pl",
           "form": "rybičky",
           "ipa": "[ˈrɪbɪt͡ʃkɪ]",
-          "english": "little fishes"
+          "english": "little fish"
         },
         {
           "grammar": "genitive sg",
           "form": "rybičky",
           "ipa": "[ˈrɪbɪt͡ʃkɪ]",
-          "english": "of the little fish; pocketknife"
+          "english": "of the little fish"
         },
         {
           "grammar": "genitive pl",
           "form": "rybiček",
           "ipa": "[ˈrɪbɪt͡ʃɛk]",
-          "english": "of the little fishes"
+          "english": "of the little fish"
         },
         {
           "grammar": "dative sg",
           "form": "rybičce",
           "ipa": "[ˈrɪbɪt͡ʃt͡sɛ]",
-          "english": "to the little fish; pocketknife"
+          "english": "to the little fish"
         },
         {
           "grammar": "dative pl",
           "form": "rybičkám",
           "ipa": "[ˈrɪbɪt͡ʃkaːm]",
-          "english": "to the little fishes"
+          "english": "to the little fish"
         },
         {
           "grammar": "accusative sg",
           "form": "rybičku",
           "ipa": "[ˈrɪbɪt͡ʃku]",
-          "english": "(have the) little fish; pocketknife"
+          "english": "(have the) little fish"
         },
         {
           "grammar": "accusative pl",
           "form": "rybičky",
           "ipa": "[ˈrɪbɪt͡ʃkɪ]",
-          "english": "(have the) little fishes"
+          "english": "(have the) little fish"
         },
         {
           "grammar": "vocative sg",
           "form": "rybičko",
           "ipa": "[ˈrɪbɪt͡ʃko]",
-          "english": "little fish; pocketknife!"
+          "english": "little fish!"
         },
         {
           "grammar": "vocative pl",
           "form": "rybičky",
           "ipa": "[ˈrɪbɪt͡ʃkɪ]",
-          "english": "little fishes!"
+          "english": "little fish!"
         },
         {
           "grammar": "locative sg",
           "form": "rybičce",
           "ipa": "[ˈrɪbɪt͡ʃt͡sɛ]",
-          "english": "about the little fish; pocketknife"
+          "english": "about the little fish"
         },
         {
           "grammar": "locative pl",
           "form": "rybičkách",
           "ipa": "[ˈrɪbɪt͡ʃkaːx]",
-          "english": "about the little fishes"
+          "english": "about the little fish"
         },
         {
           "grammar": "instrumental sg",
           "form": "rybičkou",
           "ipa": "[ˈrɪbɪt͡ʃkou̯]",
-          "english": "with the little fish; pocketknife"
+          "english": "with the little fish"
         },
         {
           "grammar": "instrumental pl",
           "form": "rybičkami",
           "ipa": "[ˈrɪbɪt͡ʃkamɪ]",
-          "english": "with the little fishes"
+          "english": "with the little fish"
+        }
+      ],
+      "image": "fish"
+    },
+    {
+      "id": "e5110426-b1b0-4a5d-bd49-ccb2535660c3",
+      "part-of-speech": "noun",
+      "english": "pocketknife",
+      "czech": "rybička",
+      "gender": "feminine",
+      "plural": "rybičky",
+      "ipa": "[ˈrɪbɪt͡ʃka]",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "rybičky",
+          "ipa": "[ˈrɪbɪt͡ʃkɪ]",
+          "english": "pocketknives"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "rybičky",
+          "ipa": "[ˈrɪbɪt͡ʃkɪ]",
+          "english": "of the pocketknife"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "rybiček",
+          "ipa": "[ˈrɪbɪt͡ʃɛk]",
+          "english": "of the pocketknives"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "rybičce",
+          "ipa": "[ˈrɪbɪt͡ʃt͡sɛ]",
+          "english": "to the pocketknife"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "rybičkám",
+          "ipa": "[ˈrɪbɪt͡ʃkaːm]",
+          "english": "to the pocketknives"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "rybičku",
+          "ipa": "[ˈrɪbɪt͡ʃku]",
+          "english": "(have the) pocketknife"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "rybičky",
+          "ipa": "[ˈrɪbɪt͡ʃkɪ]",
+          "english": "(have the) pocketknives"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "rybičko",
+          "ipa": "[ˈrɪbɪt͡ʃko]",
+          "english": "pocketknife!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "rybičky",
+          "ipa": "[ˈrɪbɪt͡ʃkɪ]",
+          "english": "pocketknives!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "rybičce",
+          "ipa": "[ˈrɪbɪt͡ʃt͡sɛ]",
+          "english": "about the pocketknife"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "rybičkách",
+          "ipa": "[ˈrɪbɪt͡ʃkaːx]",
+          "english": "about the pocketknives"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "rybičkou",
+          "ipa": "[ˈrɪbɪt͡ʃkou̯]",
+          "english": "with the pocketknife"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "rybičkami",
+          "ipa": "[ˈrɪbɪt͡ʃkamɪ]",
+          "english": "with the pocketknives"
         }
       ]
     },
@@ -705061,7 +707287,7 @@
     {
       "id": "5289dfa9-640c-4277-923c-646cfe142a24",
       "part-of-speech": "verb",
-      "english": "to be satisfied; to be content; to require no more than",
+      "english": "to be satisfied, to settle for",
       "czech": "spokojit",
       "ipa": "[ˈspokojɪt]",
       "cefr": "C2",
@@ -710019,11 +712245,10 @@
     {
       "id": "f9b2e9f1-47b9-4f30-8a8f-4b332b693f8b",
       "part-of-speech": "verb",
-      "english": "to run; to operate",
+      "english": "to run, to operate",
       "czech": "provozovat",
       "ipa": "[ˈprovozovat]",
       "cefr": "C2",
-      "context": "to control or manage, be in charge of",
       "register": [
         "All"
       ],
@@ -717648,7 +719873,7 @@
     {
       "id": "051e7dc1-2c63-43b2-b3ef-994f4d68d195",
       "part-of-speech": "adjective",
-      "english": "tiger; tigrine",
+      "english": "tiger, tigrine",
       "czech": "tygří",
       "ipa": "[ˈtɪɡr̝iː]",
       "cefr": "C2",
@@ -734203,7 +736428,7 @@
     {
       "id": "bd658d0b-fcab-41c1-b179-edf6fc1b2e2a",
       "part-of-speech": "adjective",
-      "english": "mountain, montane; highland",
+      "english": "mountain, montane, highland",
       "czech": "horský",
       "ipa": "[ˈɦorskiː]",
       "cefr": "C2",
@@ -756898,7 +759123,7 @@
     {
       "id": "b1002799-1b21-41b1-978d-5a88113a48e8",
       "part-of-speech": "noun",
-      "english": "hard work; elbow grease",
+      "english": "hard work, elbow grease",
       "czech": "fuška",
       "gender": "feminine",
       "plural": "fušky",
@@ -770589,6 +772814,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -770632,8 +772858,7 @@
           "ipa": "[ˈtɛplaːkɪ]",
           "english": "with the sweatpants"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "77e482d9-5fc4-4619-9db9-2daffa7c10fc",
@@ -771857,7 +774082,7 @@
     {
       "id": "b7d5a65e-1dfa-4c45-aaa5-2f4b639946f0",
       "part-of-speech": "noun",
-      "english": "Porcelain; china",
+      "english": "porcelain, china",
       "czech": "porcelán",
       "gender": "masculine",
       "plural": "porcelány",
@@ -809924,7 +812149,7 @@
     {
       "id": "f99fd833-6a2a-40d9-a10d-5999b1a2766d",
       "part-of-speech": "noun",
-      "english": "quarter; fourth",
+      "english": "quarter, fourth",
       "czech": "čtvrtina",
       "gender": "feminine",
       "plural": "čtvrtiny",
@@ -835959,7 +838184,7 @@
     {
       "id": "111482fc-7e43-488e-94d9-0c133b7c975b",
       "part-of-speech": "noun",
-      "english": "quarter; fourth",
+      "english": "quarter, fourth",
       "czech": "čtvrtka",
       "gender": "feminine",
       "plural": "čtvrtky",
@@ -846135,7 +848360,7 @@
     {
       "id": "5112cf4b-4454-4556-b580-a1b4dea00b2f",
       "part-of-speech": "noun",
-      "english": "little butterfly; bow tie",
+      "english": "little butterfly",
       "czech": "motýlek",
       "gender": "masculine",
       "plural": "motýlci",
@@ -846149,79 +848374,172 @@
           "grammar": "nominative pl",
           "form": "motýlci / motýlkové / motýlky",
           "ipa": "[ˈmotiːlt͡sɪ] / [ˈmotiːlkovɛː] / [ˈmotiːlkɪ]",
-          "english": "little butterflies; bow ties"
+          "english": "little butterflies"
         },
         {
           "grammar": "genitive sg",
           "form": "motýlka / motýlku",
           "ipa": "[ˈmotiːlka] / [ˈmotiːlku]",
-          "english": "of the little butterfly; bow tie"
+          "english": "of the little butterfly"
         },
         {
           "grammar": "genitive pl",
           "form": "motýlků",
           "ipa": "[ˈmotiːlkuː]",
-          "english": "of the little butterflies; bow ties"
+          "english": "of the little butterflies"
         },
         {
           "grammar": "dative sg",
           "form": "motýlkovi / motýlku",
           "ipa": "[ˈmotiːlkovɪ] / [ˈmotiːlku]",
-          "english": "to the little butterfly; bow tie"
+          "english": "to the little butterfly"
         },
         {
           "grammar": "dative pl",
           "form": "motýlkům",
           "ipa": "[ˈmotiːlkuːm]",
-          "english": "to the little butterflies; bow ties"
+          "english": "to the little butterflies"
         },
         {
           "grammar": "accusative sg",
           "form": "motýlka / motýlek",
           "ipa": "[ˈmotiːlka] / [ˈmotiːlɛk]",
-          "english": "(have the) little butterfly; bow tie"
+          "english": "(have the) little butterfly"
         },
         {
           "grammar": "accusative pl",
           "form": "motýlky",
           "ipa": "[ˈmotiːlkɪ]",
-          "english": "(have the) little butterflies; bow ties"
+          "english": "(have the) little butterflies"
         },
         {
           "grammar": "vocative sg",
           "form": "motýlku",
           "ipa": "[ˈmotiːlku]",
-          "english": "little butterfly; bow tie!"
+          "english": "little butterfly!"
         },
         {
           "grammar": "vocative pl",
           "form": "motýlci / motýlkové / motýlky",
           "ipa": "[ˈmotiːlt͡sɪ] / [ˈmotiːlkovɛː] / [ˈmotiːlkɪ]",
-          "english": "little butterflies; bow ties!"
+          "english": "little butterflies!"
         },
         {
           "grammar": "locative sg",
           "form": "motýlkovi / motýlku",
           "ipa": "[ˈmotiːlkovɪ] / [ˈmotiːlku]",
-          "english": "about the little butterfly; bow tie"
+          "english": "about the little butterfly"
         },
         {
           "grammar": "locative pl",
           "form": "motýlcích / motýlkách",
           "ipa": "[ˈmotiːlt͡siːx] / [ˈmotiːlkaːx]",
-          "english": "about the little butterflies; bow ties"
+          "english": "about the little butterflies"
         },
         {
           "grammar": "instrumental sg",
           "form": "motýlkem",
           "ipa": "[ˈmotiːlkɛm]",
-          "english": "with the little butterfly; bow tie"
+          "english": "with the little butterfly"
         },
         {
           "grammar": "instrumental pl",
           "form": "motýlky",
           "ipa": "[ˈmotiːlkɪ]",
-          "english": "with the little butterflies; bow ties"
+          "english": "with the little butterflies"
+        }
+      ]
+    },
+    {
+      "id": "1494fd3e-7c39-4990-b621-2feb3f187bae",
+      "part-of-speech": "noun",
+      "english": "bow tie",
+      "czech": "motýlek",
+      "gender": "masculine",
+      "plural": "motýlci",
+      "ipa": "[ˈmotiːlɛk]",
+      "cefr": "C2",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "motýlci / motýlkové / motýlky",
+          "ipa": "[ˈmotiːlt͡sɪ] / [ˈmotiːlkovɛː] / [ˈmotiːlkɪ]",
+          "english": "bow ties"
+        },
+        {
+          "grammar": "genitive sg",
+          "form": "motýlka / motýlku",
+          "ipa": "[ˈmotiːlka] / [ˈmotiːlku]",
+          "english": "of the bow tie"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "motýlků",
+          "ipa": "[ˈmotiːlkuː]",
+          "english": "of the bow ties"
+        },
+        {
+          "grammar": "dative sg",
+          "form": "motýlkovi / motýlku",
+          "ipa": "[ˈmotiːlkovɪ] / [ˈmotiːlku]",
+          "english": "to the bow tie"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "motýlkům",
+          "ipa": "[ˈmotiːlkuːm]",
+          "english": "to the bow ties"
+        },
+        {
+          "grammar": "accusative sg",
+          "form": "motýlka / motýlek",
+          "ipa": "[ˈmotiːlka] / [ˈmotiːlɛk]",
+          "english": "(have the) bow tie"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "motýlky",
+          "ipa": "[ˈmotiːlkɪ]",
+          "english": "(have the) bow ties"
+        },
+        {
+          "grammar": "vocative sg",
+          "form": "motýlku",
+          "ipa": "[ˈmotiːlku]",
+          "english": "bow tie!"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "motýlci / motýlkové / motýlky",
+          "ipa": "[ˈmotiːlt͡sɪ] / [ˈmotiːlkovɛː] / [ˈmotiːlkɪ]",
+          "english": "bow ties!"
+        },
+        {
+          "grammar": "locative sg",
+          "form": "motýlkovi / motýlku",
+          "ipa": "[ˈmotiːlkovɪ] / [ˈmotiːlku]",
+          "english": "about the bow tie"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "motýlcích / motýlkách",
+          "ipa": "[ˈmotiːlt͡siːx] / [ˈmotiːlkaːx]",
+          "english": "about the bow ties"
+        },
+        {
+          "grammar": "instrumental sg",
+          "form": "motýlkem",
+          "ipa": "[ˈmotiːlkɛm]",
+          "english": "with the bow tie"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "motýlky",
+          "ipa": "[ˈmotiːlkɪ]",
+          "english": "with the bow ties"
         }
       ]
     },
@@ -847234,7 +849552,7 @@
     {
       "id": "f8a4fa34-1809-4b53-9320-da36cd8a9540",
       "part-of-speech": "adjective",
-      "english": "river; fluvial",
+      "english": "river, fluvial",
       "czech": "říční",
       "ipa": "[ˈr̝iːt͡ʃɲiː]",
       "cefr": "C2",
@@ -859466,6 +861784,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "nominative pl",
@@ -859509,8 +861828,7 @@
           "ipa": "[ˈkamnɪ]",
           "english": "with the stoves, heater"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "dae19f64-0027-4b11-9a7a-2c08295cc37a",
@@ -872859,139 +875177,6 @@
       "image": "each"
     },
     {
-      "id": "99d091e0-2613-414f-b602-122178aafa46",
-      "part-of-speech": "pronoun",
-      "english": "alone, by oneself",
-      "czech": "sám",
-      "ipa": "[ˈsaːm]",
-      "cefr": "A2",
-      "register": [
-        "All"
-      ],
-      "inflections": [
-        {
-          "grammar": "masc., genitive sg",
-          "form": "samého",
-          "ipa": "[ˈsamɛːɦo]",
-          "english": "of alone, by oneself (man)"
-        },
-        {
-          "grammar": "masc., dative sg",
-          "form": "samému",
-          "ipa": "[ˈsamɛːmu]",
-          "english": "to alone, by oneself (man)"
-        },
-        {
-          "grammar": "masc., accusative sg",
-          "form": "sama / samého",
-          "ipa": "[ˈsama] / [ˈsamɛːɦo]",
-          "english": "(have) alone, by oneself (man)"
-        },
-        {
-          "grammar": "masc., locative sg",
-          "form": "samém",
-          "ipa": "[ˈsamɛːm]",
-          "english": "about alone, by oneself (man)"
-        },
-        {
-          "grammar": "masc., instrumental sg",
-          "form": "samým",
-          "ipa": "[ˈsamiːm]",
-          "english": "with alone, by oneself (man)"
-        },
-        {
-          "grammar": "fem., nominative sg",
-          "form": "sama",
-          "ipa": "[ˈsama]",
-          "english": "alone, by oneself (woman)"
-        },
-        {
-          "grammar": "fem., genitive sg",
-          "form": "samé",
-          "ipa": "[ˈsamɛː]",
-          "english": "of alone, by oneself (woman)"
-        },
-        {
-          "grammar": "fem., dative sg",
-          "form": "samé",
-          "ipa": "[ˈsamɛː]",
-          "english": "to alone, by oneself (woman)"
-        },
-        {
-          "grammar": "fem., accusative sg",
-          "form": "samu",
-          "ipa": "[ˈsamu]",
-          "english": "(have) alone, by oneself (woman)"
-        },
-        {
-          "grammar": "fem., accusative pl",
-          "form": "samy",
-          "ipa": "[ˈsamɪ]",
-          "english": "(have) alone, by oneself (women)"
-        },
-        {
-          "grammar": "fem., locative sg",
-          "form": "samé",
-          "ipa": "[ˈsamɛː]",
-          "english": "about alone, by oneself (woman)"
-        },
-        {
-          "grammar": "fem., instrumental sg",
-          "form": "samou",
-          "ipa": "[ˈsamou̯]",
-          "english": "with alone, by oneself (woman)"
-        },
-        {
-          "grammar": "neut., nominative sg",
-          "form": "samo",
-          "ipa": "[ˈsamo]",
-          "english": "alone, by oneself (thing)"
-        },
-        {
-          "grammar": "neut., nominative pl",
-          "form": "sama",
-          "ipa": "[ˈsama]",
-          "english": "alone, by oneself (things)"
-        },
-        {
-          "grammar": "neut., genitive sg",
-          "form": "samého",
-          "ipa": "[ˈsamɛːɦo]",
-          "english": "of alone, by oneself (thing)"
-        },
-        {
-          "grammar": "neut., dative sg",
-          "form": "samému",
-          "ipa": "[ˈsamɛːmu]",
-          "english": "to alone, by oneself (thing)"
-        },
-        {
-          "grammar": "neut., accusative sg",
-          "form": "samo",
-          "ipa": "[ˈsamo]",
-          "english": "(have) alone, by oneself (thing)"
-        },
-        {
-          "grammar": "neut., accusative pl",
-          "form": "sama",
-          "ipa": "[ˈsama]",
-          "english": "(have) alone, by oneself (things)"
-        },
-        {
-          "grammar": "neut., locative sg",
-          "form": "samém",
-          "ipa": "[ˈsamɛːm]",
-          "english": "about alone, by oneself (thing)"
-        },
-        {
-          "grammar": "neut., instrumental sg",
-          "form": "samým",
-          "ipa": "[ˈsamiːm]",
-          "english": "with alone, by oneself (thing)"
-        }
-      ]
-    },
-    {
       "id": "39c57200-bdd5-42a7-89e2-b6f3a3390caa",
       "part-of-speech": "pronoun",
       "english": "both",
@@ -873406,7 +875591,7 @@
     {
       "id": "09f43615-0119-4b59-b9d6-05e5649b3b62",
       "part-of-speech": "adverb",
-      "english": "no; not",
+      "english": "no, not",
       "czech": "ne",
       "ipa": "[ˈnɛ]",
       "cefr": "A1",
@@ -873643,6 +875828,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "genitive pl",
@@ -873650,8 +875836,7 @@
           "ipa": "[ˈbuɟɛjovɪt͡s]",
           "english": "České Budějovice"
         }
-      ],
-      "countability": "plural-only"
+      ]
     },
     {
       "id": "2a3ae399-3a87-4401-a981-7c8bc6252194",
@@ -873714,7 +875899,7 @@
     {
       "id": "018ef9df-1be6-4a88-8a75-796d24543fe1",
       "part-of-speech": "noun",
-      "english": "Bohemia; the Czech lands",
+      "english": "Bohemia, the Czech lands",
       "czech": "Čechy",
       "gender": "feminine",
       "plural": "Čechy",
@@ -873723,6 +875908,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "genitive pl",
@@ -873731,7 +875917,6 @@
           "english": "Bohemia; the Czech lands"
         }
       ],
-      "countability": "plural-only",
       "image": "bohemia"
     },
     {
@@ -873852,7 +876037,7 @@
     {
       "id": "a452a37e-42ca-4f0f-87e9-f608bc6e1819",
       "part-of-speech": "noun",
-      "english": "dress; clothes",
+      "english": "dress",
       "czech": "šaty",
       "gender": "masculine",
       "plural": "šaty",
@@ -873862,7 +876047,110 @@
         "All"
       ],
       "countability": "plural-only",
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "dresses"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "šatů",
+          "ipa": "[ˈʃatuː]",
+          "english": "of the dresses"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "šatům",
+          "ipa": "[ˈʃatuːm]",
+          "english": "to the dresses"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "(have the) dresses"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "dresses!"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "šatech",
+          "ipa": "[ˈʃatɛx]",
+          "english": "about the dresses"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "with the dresses"
+        }
+      ],
       "image": "dress"
+    },
+    {
+      "id": "48bf7401-a18d-4db6-b3d7-1c18bca57bcd",
+      "part-of-speech": "noun",
+      "english": "clothes",
+      "czech": "šaty",
+      "gender": "masculine",
+      "plural": "šaty",
+      "ipa": "[ˈʃatɪ]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "countability": "plural-only",
+      "inflections": [
+        {
+          "grammar": "nominative pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "clothes"
+        },
+        {
+          "grammar": "genitive pl",
+          "form": "šatů",
+          "ipa": "[ˈʃatuː]",
+          "english": "of the clothes"
+        },
+        {
+          "grammar": "dative pl",
+          "form": "šatům",
+          "ipa": "[ˈʃatuːm]",
+          "english": "to the clothes"
+        },
+        {
+          "grammar": "accusative pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "(have the) clothes"
+        },
+        {
+          "grammar": "vocative pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "clothes!"
+        },
+        {
+          "grammar": "locative pl",
+          "form": "šatech",
+          "ipa": "[ˈʃatɛx]",
+          "english": "about the clothes"
+        },
+        {
+          "grammar": "instrumental pl",
+          "form": "šaty",
+          "ipa": "[ˈʃatɪ]",
+          "english": "with the clothes"
+        }
+      ],
+      "image": "clothes"
     },
     {
       "id": "9625c65e-b090-4e07-8408-cfc70f865903",
@@ -874928,6 +877216,7 @@
       "register": [
         "All"
       ],
+      "countability": "plural-only",
       "inflections": [
         {
           "grammar": "locative pl",
@@ -874936,7 +877225,6 @@
           "english": "Christmas"
         }
       ],
-      "countability": "plural-only",
       "image": "christmas"
     },
     {
@@ -875437,7 +877725,7 @@
     {
       "id": "79192aee-87f0-492a-aa51-8b0d590f2585",
       "part-of-speech": "interjection",
-      "english": "hello; good day",
+      "english": "hello, good day",
       "czech": "dobrý den",
       "ipa": "[ˈdobriː ˈdɛn]",
       "cefr": "A1",
@@ -875462,7 +877750,7 @@
     {
       "id": "10a78fa5-0344-40c4-9d22-f258275fd5c2",
       "part-of-speech": "interjection",
-      "english": "please; here you go",
+      "english": "please",
       "czech": "prosím",
       "ipa": "[ˈprosiːm]",
       "cefr": "A1",
@@ -875470,6 +877758,18 @@
         "All"
       ],
       "image": "please"
+    },
+    {
+      "id": "899214ad-210d-415c-9d14-97f36a968d23",
+      "part-of-speech": "interjection",
+      "english": "here you go",
+      "czech": "prosím",
+      "ipa": "[ˈprosiːm]",
+      "cefr": "A1",
+      "register": [
+        "All"
+      ],
+      "image": "here-you-go"
     },
     {
       "id": "49d2cdcf-29fb-48b7-8e1f-df1733892aee",
@@ -875712,7 +878012,7 @@
     {
       "id": "4fb865c8-73f9-4e4a-ae71-09eaef0c4d5a",
       "part-of-speech": "noun",
-      "english": "Mr.; gentleman",
+      "english": "Mr., gentleman",
       "czech": "pan",
       "gender": "masculine",
       "plural": "páni",
@@ -876253,7 +878553,7 @@
     {
       "id": "b6e30fad-6626-4783-8a47-089e40f929ee",
       "part-of-speech": "preposition",
-      "english": "across; through",
+      "english": "across, through",
       "czech": "přes",
       "ipa": "[ˈpr̝̊ɛs]",
       "cefr": "A1",
@@ -876265,7 +878565,7 @@
     {
       "id": "6134129b-28b5-47e6-b9ae-8b0cd74244e6",
       "part-of-speech": "preposition",
-      "english": "except; besides",
+      "english": "except, besides",
       "czech": "kromě",
       "ipa": "[ˈkromɲɛ]",
       "cefr": "A1",
@@ -876277,7 +878577,7 @@
     {
       "id": "6a122e03-a9fc-45ab-aee1-f4e82654ad0f",
       "part-of-speech": "preposition",
-      "english": "above; over",
+      "english": "above, over",
       "czech": "nad",
       "ipa": "[ˈnat]",
       "cefr": "A1",
@@ -876301,7 +878601,7 @@
     {
       "id": "22b7dc0b-aad3-46f5-8475-b1912b95acb4",
       "part-of-speech": "adverb",
-      "english": "how much; how many",
+      "english": "how much, how many",
       "czech": "kolik",
       "ipa": "[ˈkolɪk]",
       "cefr": "A1",
@@ -876337,7 +878637,7 @@
     {
       "id": "022054af-3a40-43a1-a461-387d025fa0bc",
       "part-of-speech": "adverb",
-      "english": "no longer; not anymore",
+      "english": "no longer, not anymore",
       "czech": "už ne",
       "ipa": "[ˈuʃ ˈnɛ]",
       "cefr": "A1",
@@ -876362,7 +878662,7 @@
     {
       "id": "182c1ef7-32d8-403d-b5d8-5c84aa00a7be",
       "part-of-speech": "verb",
-      "english": "to become; to happen",
+      "english": "to become",
       "czech": "stát",
       "ipa": "[ˈstaːt]",
       "cefr": "A1",
@@ -876487,6 +878787,135 @@
         }
       ],
       "image": "become"
+    },
+    {
+      "id": "dce8f81d-53d2-4c08-9774-5578b18c47e0",
+      "part-of-speech": "verb",
+      "english": "to happen",
+      "czech": "stát",
+      "ipa": "[ˈstaːt]",
+      "cefr": "A1",
+      "context": "stát se",
+      "register": [
+        "All"
+      ],
+      "inflections": [
+        {
+          "grammar": "past 1sg",
+          "form": "stal(a) jsem se",
+          "ipa": "[ˈstal(a) ˈsɛm ˈsɛ]",
+          "english": "I happened"
+        },
+        {
+          "grammar": "past 2sg",
+          "form": "stal(a) ses",
+          "ipa": "[ˈstal(a) ˈsɛs]",
+          "english": "you happened"
+        },
+        {
+          "grammar": "past 3sg masc.",
+          "form": "stal se",
+          "ipa": "[ˈstal ˈsɛ]",
+          "english": "he happened"
+        },
+        {
+          "grammar": "past 3sg fem.",
+          "form": "stala se",
+          "ipa": "[ˈstala ˈsɛ]",
+          "english": "she happened"
+        },
+        {
+          "grammar": "past 3sg neut.",
+          "form": "stalo se",
+          "ipa": "[ˈstalo ˈsɛ]",
+          "english": "it happened"
+        },
+        {
+          "grammar": "past 1pl masc.",
+          "form": "stali jsme se",
+          "ipa": "[ˈstalɪ ˈsmɛ ˈsɛ]",
+          "english": "we happened (masc.)"
+        },
+        {
+          "grammar": "past 1pl fem.",
+          "form": "staly jsme se",
+          "ipa": "[ˈstalɪ ˈsmɛ ˈsɛ]",
+          "english": "we happened (fem.)"
+        },
+        {
+          "grammar": "past 2pl masc.",
+          "form": "stali jste se",
+          "ipa": "[ˈstalɪ ˈstɛ ˈsɛ]",
+          "english": "you all happened (masc.)"
+        },
+        {
+          "grammar": "past 2pl fem.",
+          "form": "staly jste se",
+          "ipa": "[ˈstalɪ ˈstɛ ˈsɛ]",
+          "english": "you all happened (fem.)"
+        },
+        {
+          "grammar": "past 3pl masc.",
+          "form": "stali se",
+          "ipa": "[ˈstalɪ ˈsɛ]",
+          "english": "they happened (masc.)"
+        },
+        {
+          "grammar": "past 3pl fem.",
+          "form": "staly se",
+          "ipa": "[ˈstalɪ ˈsɛ]",
+          "english": "they happened (fem.)"
+        },
+        {
+          "grammar": "cond. 1sg",
+          "form": "stal(a) bych se",
+          "ipa": "[ˈstal(a) ˈbɪx ˈsɛ]",
+          "english": "I would happen"
+        },
+        {
+          "grammar": "cond. 2sg",
+          "form": "stal(a) by ses",
+          "ipa": "[ˈstal(a) ˈbɪ ˈsɛs]",
+          "english": "you would happen"
+        },
+        {
+          "grammar": "cond. 3sg masc.",
+          "form": "stal by se",
+          "ipa": "[ˈstal ˈbɪ ˈsɛ]",
+          "english": "he would happen"
+        },
+        {
+          "grammar": "cond. 3sg fem.",
+          "form": "stala by se",
+          "ipa": "[ˈstala ˈbɪ ˈsɛ]",
+          "english": "she would happen"
+        },
+        {
+          "grammar": "cond. 3sg neut.",
+          "form": "stalo by se",
+          "ipa": "[ˈstalo ˈbɪ ˈsɛ]",
+          "english": "it would happen"
+        },
+        {
+          "grammar": "cond. 1pl",
+          "form": "stali bychom se",
+          "ipa": "[ˈstalɪ ˈbɪxom ˈsɛ]",
+          "english": "we would happen"
+        },
+        {
+          "grammar": "cond. 2pl",
+          "form": "stali byste se",
+          "ipa": "[ˈstalɪ ˈbɪstɛ ˈsɛ]",
+          "english": "you all would happen"
+        },
+        {
+          "grammar": "cond. 3pl",
+          "form": "stali by se",
+          "ipa": "[ˈstalɪ ˈbɪ ˈsɛ]",
+          "english": "they would happen"
+        }
+      ],
+      "image": "happen"
     },
     {
       "id": "c504f35d-9845-4918-a156-796c2a5213d0",

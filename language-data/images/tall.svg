@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 92h88" stroke-width="2.5"/>
+  <g class="pic-accent-line"><circle cx="40" cy="14" r="6.5"/><path d="M40 20.5V60M40 60l-8 32M40 60l8 32M40 28l-10 16M40 28l10 16"/></g>
+  <circle cx="70" cy="56" r="5.5"/><path d="M70 61.5V78M70 78l-6 14M70 78l6 14M70 66l-7 9M70 66l7 9"/>
+  <path d="M16 10v80M11 15l5-5 5 5M11 85l5 5 5-5" stroke-width="2.5"/>
+</svg>

@@ -985,8 +985,10 @@ function makeQuestion(word, { showNative = Math.random() < 0.5 } = {}) {
   const label  = w => showNative ? formatTarget(w) : w.english
   const prompt = w => showNative ? w.english : formatTarget(w)
   // With a picture as the question, another word drawn with the same
-  // picture would also be a right answer.
-  const usable = w => !pictureprompt || w.image !== word.image
+  // picture would also be a right answer. So would another sense of the same
+  // word (Czech šaty "dress" and šaty "clothes"), or another word with the
+  // same meaning when the meaning is the question.
+  const usable = w => (!pictureprompt || w.image !== word.image) && prompt(w) !== prompt(word)
 
   // A declined or conjugated form is quizzed against the other forms of the
   // same word, so the question tests the ending, not the vocabulary. There

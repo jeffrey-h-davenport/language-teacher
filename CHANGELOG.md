@@ -1,5 +1,95 @@
 # Changelog
 
+## 0.88.7 — 2026-12-19
+- German der Rettungswagen "ambulance" moved from C2 to B1
+
+## 0.88.6 — 2026-12-19
+- German retten is now "save, rescue" (was "escape"), with the context "a life"
+- German "save" verbs are told apart by context: retten (a life), sparen (money; was "economise"), speichern (a file)
+- German die Rettung is now "rescue" (was "ambulance", an Austrian usage) and der Rettungswagen is "ambulance" (was "Mobile Intensive Care Unit")
+- German flüchten is now "flee" at B2 (was "escape", C1)
+
+## 0.88.5 — 2026-12-19
+- Redrew the vegetable picture as a group of lettuce, celery and broccoli (the single carrot looked like a hot dog)
+
+## 0.88.4 — 2026-12-19
+- German erschrecken now shows which verb is meant: "be startled" (erschrak, ist erschrocken) and "frighten, scare" (jemanden; erschreckte, hat erschreckt)
+- German der Schrecken is now "terror, fright" (was "fear")
+- New German word: der Schreck "fright, scare" (B1)
+
+## 0.88.3 — 2026-12-18
+- German schnalzen is now "click, snap" with the context "mit der Zunge, mit den Fingern" (was a bare "snap")
+- New German word: schnipsen "snap (one's fingers)" (B2)
+
+## 0.88.2 — 2026-12-18
+- German gar "even" now has the context "oder gar" and is B2, since everyday "even" is sogar; gar "at all" has the shorter context "gar nicht, gar nichts"
+- New German word: gar "cooked, done" (B1, food)
+- German sogar is now just "even" (was "even, actually, in fact")
+
+## 0.88.1 — 2026-12-18
+- Redrew the husband and wife pictures as a wedding couple holding hands: a groom with a bow tie and a bride with a veil and bouquet (replacing a ring that was too small to recognize)
+
+## 0.88.0 — 2026-12-17
+- German words with two or more unrelated meanings are now separate entries, so each meaning is learned and quizzed on its own: 85 words split into 93 new entries, e.g. halten "to hold" / "to stop", Kater "tomcat" / "hangover", Karte "card" / "ticket" / "map", nach "to" / "after" / "according to", als "when" / "than" / "as", Frau "woman" / "wife" / "Mrs."
+  - Each original entry keeps the meaning it was shown with (and its picture and progress); the other meanings start fresh, each with its own context where it helps (vor "ago": + dative)
+- 20 entries that were one meaning said two ways now use commas ("Mr., gentleman", "in, inside, into", "still, yet"); der Drang now means "urge, drive" (was "pressure; stress"), verheiraten "marry off"
+- 11 new pictures for the new A1 meanings: tall, o'clock, wife, boyfriend, heavy, light (not heavy), safe, to wear, map, ago, at (a time)
+
+## 0.87.4 — 2026-12-17
+- German meanings that explained a word instead of translating it are now translations, e.g. wobei "whereby, in doing so" (was a two-sentence grammar note), Neues "something new" (was "nominalization of neues: …"), Stück "piece", promovieren "do a doctorate" (was "Ph.D."), Geste "gesture" (was "act of friendship"), bejahen "say yes to", Verfilmung "film adaptation" (was "filming (of documents etc)"), 28 in all
+- Wrong German meanings fixed along the way: die Rechnung "bill, check" (was "act of calculation"), die Mark "mark (former currency)" (was "march"), das Mark "marrow, pith", der Angehörige "relative" (was "affiliate")
+- New German entries: wobei "though, mind you", die Rechnung "calculation", der Hammer "hammer" (the list had only "Hamm inhabitant" and the slang "something else")
+
+## 0.87.3 — 2026-12-17
+- German der Räuber now means "robber" (was "brigand") and rauben "rob, steal" (was "plunder")
+
+## 0.87.2 — 2026-12-17
+- German längst now means "long since, long ago" (was "long since, for a long time", which is lange)
+
+## 0.87.1 — 2026-12-17
+- New German word: der Bauer "farmer" (A2); the list had only the colloquial "boor" sense
+
+## 0.87.0 — 2026-12-17
+- 35 new German words: baggern, die Bahre, aufbahren, bald "almost", der Balg, sich balgen, der Balsam, balzen, der Bammel, der Banause, bändigen, bang, bange, bangen, bannen ("spellbind" and "ward off"), die Baracke, bärbeißig, barmherzig, der Barren ("bar, ingot" and "parallel bars"), barsch, der Bast, der Batzen, bauchig, baulich, the trees die Linde, die Pappel and die Weide "willow", sich bäumen, der Bausch, bedächtig, bedauerlich, bedauerlicherweise, bedauernswert
+- German glosses fixed: der Bagger "excavator" (was "digger"), das Band "ribbon, tape", der Band "volume (book)", die Band "band (music)", die Bande "gang" (was "band"), beauftragen "commission, put in charge" (was "ask"), das Bedenken "doubts, reservations", bedenklich "worrying, questionable"
+
+## 0.86.6 — 2026-12-11
+- French s'allumer now means "to turn on (by itself)" (a light, a screen) instead of "to come on, to light up"
+- New French words: allumer "to turn on" (a light, a device), alongside allumer "to light" (a candle, a fire), and s'éteindre "to turn off (by itself)", completing allumer / éteindre / s'allumer / s'éteindre
+
+## 0.86.5 — 2026-12-11
+- Finnish -ko/-kö now means simply "yes/no question"; where it goes is in Grammar and the example (tuletko? "are you coming?") in Notes
+
+## 0.86.4 — 2026-12-11
+- "Poor" picture redrawn: one person pulling both front pants pockets inside out to show they're empty
+- Czech ubohý ("pitiful, wretched") no longer uses the "poor" (no money) picture
+
+## 0.86.3 — 2026-12-11
+- "Please" picture redrawn the same way as "hopefully": slimmer hands with rounded fingertips and lighter lines, each hand and forearm one outline with no line at the wrist
+
+## 0.86.2 — 2026-12-11
+- "Hopefully" picture redrawn: a narrower hand with slimmer fingers and lighter lines, where the thumb, fingers and wrist join the palm without dividing lines
+
+## 0.86.1 — 2026-12-11
+- Czech sám "alone, by oneself" was listed twice (A1 and A2); the A2 copy is removed
+
+## 0.86.0 — 2026-12-11
+- Czech words with two unrelated meanings are now separate entries, so each meaning is learned and quizzed on its own: 38 words split into 40 new entries, e.g. šaty "dress" / "clothes", měsíc "month" / "moon", sestra "sister" / "nurse", třeba "maybe" / "for example" / "necessary" (je třeba), dál "further" / "come in!", stát se "to become" / "to happen", země "country" / "Earth" / "ground"
+  - Each original entry keeps the meaning it was already shown with (and its picture and progress); the other meanings start fresh
+  - Case and verb forms are glossed for each meaning ("I let" vs "I left", "of the nurse")
+- New pictures: a few, come in!, approximately, to happen
+- Meanings that are really one sense now use commas instead of semicolons ("really, indeed", "Mr., gentleman"); garbled dictionary glosses cleaned up (používat "to use", fotbalista "soccer player", mol "clothes moth", vadit "to bother, to mind" and others)
+- Quiz: another meaning of the same word is never offered as a wrong answer (it would also be right)
+
+## 0.85.4 — 2026-12-11
+- "Please" picture redrawn: two hands pressed palm to palm, with fingers and thumbs, and the forearms angled apart below the wrists
+
+## 0.85.3 — 2026-12-11
+- "Hopefully" picture redrawn again: an open hand with the thumb, ring finger and pinky extended and only the index and middle fingers crossed
+
+## 0.85.2 — 2026-12-11
+- Redrawn pictures: "for" is now a present with a gift tag showing who it's for; "hopefully" is now a clearer crossed-fingers hand
+
 ## 0.85.1 — 2026-12-09
 - Czech A1–A2 verbs: English for 745 past, conditional and present forms rewritten in 50 verbs. The old ones were built from whole dictionary glosses ("I walk, goed", "I stop, desist, ceased", "I would must, to have to"); now they read "I went", "I stopped", "I would have to"
   - být: "I was / you were" (was "was/were" for every person); moci: "I could", "I would be able to"; bát se: "I was afraid"
