@@ -2,12 +2,15 @@
   <rect x="4" y="4" width="22" height="14" rx="4" stroke-width="2.5"/>
   <path d="M12 18l-2 6 7-6" stroke-width="2.5"/>
   <circle cx="14" cy="50.5" r="5.25"/>
-  <path d="M14 55.75V76M14 76l-5.25 18M14 76l5.25 18M14 60.25l8 12M14 60.25l8 12"/>
+  <path d="M14 55.75V76L8.75 94M14 76L19.25 94M14 60.25l8 12M14 60.25l8 12"/>
   <circle cx="38" cy="50.5" r="5.25"/>
-  <path d="M38 55.75V76M38 76l-5.25 18M38 76l5.25 18M38 60.25l-8 12M38 60.25l-8 12"/>
-  <circle class="pic-accent-line" cx="64" cy="50.5" r="5.25"/>
-  <path class="pic-accent-line" d="M64 55.75V76M64 76l-5.25 18M64 76l5.25 18M64 60.25l-7 -12M64 60.25l7 -12"/>
-  <circle cx="86" cy="50.5" r="5.25"/>
-  <path d="M86 55.75V76M86 76l-5.25 18M86 76l5.25 18M86 60.25l-6.75 11.25M86 60.25l6.75 11.25"/>
-  <rect class="pic-accent" x="58" y="26" width="12" height="12" rx="1.5" stroke-width="2"/>
+  <path d="M38 55.75V76L32.75 94M38 76L43.25 94M38 60.25l-8 12"/>
+  <circle class="pic-accent-line" cx="59" cy="50.5" r="5.25"/>
+  <path class="pic-accent-line" d="M59 55.75V76L53.75 94M59 76L64.25 94M59 60.25L50.75 48.25M59 60.25L67.25 48.25"/>
+  <circle class="pic-accent-line" cx="88" cy="50.5" r="5.25"/>
+  <path class="pic-accent-line" d="M86.5 61.75L79.75 79.75H96.25L89.5 61.75z"/>
+  <path class="pic-accent-line" d="M88 55.75V61.75M86.16 79.75L82.75 94M89.84 79.75L93.25 94M88 60.25L79.75 48.25M88 60.25L96.25 48.25"/>
+  <path class="pic-accent-line" d="M71 80l5-16" stroke-width="2.5"/>
+  <rect class="pic-accent" x="53" y="26" width="12" height="12" rx="1.5" stroke-width="2"/>
+  <rect class="pic-accent" x="82" y="26" width="12" height="12" rx="1.5" stroke-width="2"/>
 </svg>

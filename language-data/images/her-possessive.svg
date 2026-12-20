@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4" y="4" width="22" height="14" rx="4" stroke-width="2.5"/>
+  <path d="M12 18l-2 6 7-6" stroke-width="2.5"/>
+  <circle cx="14" cy="50.5" r="5.25"/>
+  <path d="M14 55.75V76L8.75 94M14 76L19.25 94M14 60.25l8 12M14 60.25l8 12"/>
+  <circle cx="38" cy="50.5" r="5.25"/>
+  <path d="M38 55.75V76L32.75 94M38 76L43.25 94M38 60.25l-8 12"/>
+  <circle class="pic-accent-line" cx="62" cy="50.5" r="5.25"/>
+  <path class="pic-accent-line" d="M60.5 61.75L53.75 79.75H70.25L63.5 61.75z"/>
+  <path class="pic-accent-line" d="M62 55.75V61.75M60.16 79.75L56.75 94M63.84 79.75L67.25 94M62 60.25L53.75 48.25M62 60.25L70.25 48.25"/>
+  <rect class="pic-accent" x="56" y="26" width="12" height="12" rx="1.5" stroke-width="2"/>
+  <circle cx="87" cy="50.5" r="5.25"/>
+  <path d="M87 55.75V76L81.75 94M87 76L92.25 94M87 60.25L80.25 71.5M87 60.25L93.75 71.5"/>
+</svg>

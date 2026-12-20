@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.98.3 — 2026-12-20
+- Redrew the chocolate picture: a half-unwrapped bar with a bite missing, beside an open cocoa pod full of beans
+
+## 0.98.2 — 2026-12-20
+- The "or" picture has a question mark beside each branch, so it no longer looks like "both"; "or (in questions)" (Finnish vai) adds a speech bubble with a question mark
+
+## 0.98.1 — 2026-12-20
+- Redrew the "too (much)" picture: a pitcher still pouring into a full glass that spills over into a puddle, marked ✗
+
+## 0.98.0 — 2026-12-20
+- Pictures: where a word is about a person's sex, female figures now wear skirts and stand beside a contrasting male figure; "he", "she", "him", "her" (object), "his", "her" (possessive) and feminine "they" each have their own picture instead of sharing one
+- Words that cover both sexes ("he, she"; "him, her"; "his, her") show a man and a woman
+- New pictures for the female friend, doctor and student; grandmother has a proper skirt
+
+## 0.97.1 — 2026-12-19
+- German: geladen is now "loaded" (a gun) instead of "armed", plus new senses "charged, tense" (an atmosphere), "furious" (colloquial) and "invited" (guests, formal); new laden senses "invite" (formal) and "summon" (to court)
+
 ## 0.97.0 — 2026-12-19
 - German pronunciation: all 5,141 C2 entries now have bracketed IPA, so every German entry has one; separable and inseparable homographs get their own stress (umfassen "clasp" [ʔʊmˈfasn̩] vs. "change grip" [ˈʔʊmˌfasn̩]; likewise umstellen, umbauen, umschreiben, unterziehen, unterstellen, unterbreiten, überziehen, überstehen), and die Promotion "doctorate" [pʁomoˈtsi̯oːn] vs. "promo" [pʁoˈmoːʃn̩]
 

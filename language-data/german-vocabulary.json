@@ -10233,6 +10233,29 @@
       ]
     },
     {
+      "id": "bf3b30b2-5968-4579-aa14-ce8e2af5edd1",
+      "part-of-speech": "verb",
+      "english": "invite",
+      "german": "laden",
+      "cefr": "C2",
+      "ipa": "[ˈlaːdn̩]",
+      "register": [
+        "gehoben"
+      ]
+    },
+    {
+      "id": "d6363e08-fb96-4d55-8e2f-9124b347e89d",
+      "part-of-speech": "verb",
+      "english": "summon",
+      "german": "laden",
+      "cefr": "C2",
+      "ipa": "[ˈlaːdn̩]",
+      "context": "to court",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "db5549db-6fdf-44e3-a9bf-51ad1a3d7b01",
       "part-of-speech": "noun",
       "english": "approach",
@@ -74311,12 +74334,48 @@
     {
       "id": "1360eaa9-f670-4de2-8981-2a60b799bdd6",
       "part-of-speech": "adjective",
-      "english": "armed",
+      "english": "loaded",
       "german": "geladen",
       "cefr": "B2",
       "ipa": "[ɡəˈlaːdn̩]",
+      "context": "a gun",
       "register": [
         "All"
+      ]
+    },
+    {
+      "id": "4484d5b8-64d3-4b2c-84e1-0f292abbe6bf",
+      "part-of-speech": "adjective",
+      "english": "charged, tense",
+      "german": "geladen",
+      "cefr": "C1",
+      "ipa": "[ɡəˈlaːdn̩]",
+      "context": "an atmosphere",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "37bf7b72-a201-4129-9545-984256a81d26",
+      "part-of-speech": "adjective",
+      "english": "furious",
+      "german": "geladen",
+      "cefr": "C1",
+      "ipa": "[ɡəˈlaːdn̩]",
+      "register": [
+        "umgangssprachlich"
+      ]
+    },
+    {
+      "id": "df63aac6-c060-4362-a4a3-73f4c9a764ea",
+      "part-of-speech": "adjective",
+      "english": "invited",
+      "german": "geladen",
+      "cefr": "C1",
+      "ipa": "[ɡəˈlaːdn̩]",
+      "context": "guests",
+      "register": [
+        "gehoben"
       ]
     },
     {
@@ -134707,7 +134766,7 @@
       "register": [
         "All"
       ],
-      "image": "he-she"
+      "image": "he"
     },
     {
       "id": "3a5cd460-18dc-4a42-9336-ab419fb923b7",
@@ -134720,7 +134779,7 @@
       "register": [
         "All"
       ],
-      "image": "he-she"
+      "image": "she"
     },
     {
       "id": "5a652585-587c-45dd-8340-aea52fc7d9b1",
@@ -135578,7 +135637,7 @@
       "register": [
         "All"
       ],
-      "image": "him-her"
+      "image": "him"
     },
     {
       "id": "4fcf2951-57fa-483c-8e59-e23b0b045f3e",
@@ -135677,7 +135736,7 @@
       "register": [
         "All"
       ],
-      "image": "his-her"
+      "image": "his"
     },
     {
       "id": "b537c6d7-9309-4231-9549-d739b95482c1",
@@ -135703,7 +135762,7 @@
       "register": [
         "All"
       ],
-      "image": "his-her"
+      "image": "her-possessive"
     },
     {
       "id": "c295ff0f-d8b2-409b-8ebc-484f90fbfba6",

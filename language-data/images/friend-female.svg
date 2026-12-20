@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle class="pic-accent-line" cx="36" cy="26" r="7"/>
+  <path class="pic-accent-line" d="M34 41L25 65H47L38 41z"/>
+  <path class="pic-accent-line" d="M36 33V41M33.55 65L29 84M38.45 65L43 84M36 39l-9 15M36 39l14 10"/>
+  <path class="pic-accent-line" d="M29 26q-2 9 -4 12M43 26q2 9 4 12" stroke-width="2.5"/>
+  <circle class="pic-accent-line" cx="64" cy="26" r="7"/>
+  <path class="pic-accent-line" d="M62 41L53 65H75L66 41z"/>
+  <path class="pic-accent-line" d="M64 33V41M61.55 65L57 84M66.45 65L71 84M64 39l9 15M64 39l-14 10"/>
+  <path class="pic-accent-line" d="M57 26q-2 9 -4 12M71 26q2 9 4 12" stroke-width="2.5"/>
+  <path class="pic-accent" d="M50 20c-4-3-6-6-3.5-8 1.5-1 3-.3 3.5.8.5-1.1 2-1.8 3.5-.8 2.5 2 .5 5-3.5 8z" stroke-width="1.5"/>
+</svg>

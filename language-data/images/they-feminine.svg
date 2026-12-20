@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4" y="6" width="22" height="14" rx="4" stroke-width="2.5"/>
+  <path d="M12 20l-2 6 7-6" stroke-width="2.5"/>
+  <circle cx="14" cy="37.6" r="5.6"/>
+  <path d="M14 43.2V64.8L8.4 84M14 64.8L19.6 84M14 48l8 12M14 48l8 12"/>
+  <circle cx="38" cy="37.6" r="5.6"/>
+  <path d="M38 43.2V64.8L32.4 84M38 64.8L43.6 84M38 48l-8 12"/>
+  <circle class="pic-accent-line" cx="62" cy="37.6" r="5.6"/>
+  <path class="pic-accent-line" d="M60.4 49.6L53.2 68.8H70.8L63.6 49.6z"/>
+  <path class="pic-accent-line" d="M62 43.2V49.6M60.04 68.8L56.4 84M63.96 68.8L67.6 84M62 48L54.8 60M62 48L69.2 60"/>
+  <path class="pic-accent-line" d="M56.4 37.6Q54.8 44.8 53.2 47.2M67.6 37.6Q69.2 44.8 70.8 47.2" stroke-width="2.5"/>
+  <circle class="pic-accent-line" cx="86" cy="37.6" r="5.6"/>
+  <path class="pic-accent-line" d="M84.4 49.6L77.2 68.8H94.8L87.6 49.6z"/>
+  <path class="pic-accent-line" d="M86 43.2V49.6M84.04 68.8L80.4 84M87.96 68.8L91.6 84M86 48L78.8 60M86 48L93.2 60"/>
+  <path class="pic-accent-line" d="M80.4 37.6Q78.8 44.8 77.2 47.2M91.6 37.6Q93.2 44.8 94.8 47.2" stroke-width="2.5"/>
+</svg>

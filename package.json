@@ -1,6 +1,6 @@
 {
   "name": "language-teacher",
-  "version": "0.97.0",
+  "version": "0.98.3",
   "description": "Language learning app for macOS",
   "main": "app/main.js",
   "scripts": {

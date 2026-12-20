@@ -35037,7 +35037,7 @@
           "english": "with the friends"
         }
       ],
-      "image": "friend"
+      "image": "friend-female"
     },
     {
       "id": "43ab5126-e876-469b-8488-afbd1b9b6d27",
@@ -50476,7 +50476,7 @@
           "english": "with the friends (female)"
         }
       ],
-      "image": "friend"
+      "image": "friend-female"
     },
     {
       "id": "f29bbf89-4718-49e4-a5e8-394d4045b02c",
@@ -82438,7 +82438,7 @@
           "english": "with the doctors (female)"
         }
       ],
-      "image": "doctor"
+      "image": "doctor-female"
     },
     {
       "id": "a370bb7e-6dc7-4a90-8c5c-a41c810aac49",
@@ -296091,7 +296091,7 @@
           "english": "with the students"
         }
       ],
-      "image": "student"
+      "image": "student-female"
     },
     {
       "id": "1ea72a8c-2deb-4a80-8f3d-da4afde45f24",
@@ -591901,7 +591901,7 @@
           "english": "with the doctors, physician (female)"
         }
       ],
-      "image": "doctor"
+      "image": "doctor-female"
     },
     {
       "id": "5e777bf2-e277-4e80-9436-995e74ba741b",
@@ -872900,7 +872900,7 @@
           "english": "with him"
         }
       ],
-      "image": "he-she"
+      "image": "he"
     },
     {
       "id": "79e67069-e18b-40d9-bf44-9da8f8c5bfce",
@@ -872944,7 +872944,7 @@
           "english": "with her"
         }
       ],
-      "image": "he-she"
+      "image": "she"
     },
     {
       "id": "b091f4ec-f3c0-4911-885e-535fcda45869",
@@ -875254,7 +875254,7 @@
       "register": [
         "All"
       ],
-      "image": "his-her"
+      "image": "her-possessive"
     },
     {
       "id": "2a10b97f-80c0-4996-835e-d8536b8b24ea",
@@ -875299,7 +875299,7 @@
       "register": [
         "All"
       ],
-      "image": "his-her"
+      "image": "his"
     },
     {
       "id": "7b2fea10-8cac-40cc-b2c0-80c624f339e5",
