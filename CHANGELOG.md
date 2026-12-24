@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.99.0 — 2026-12-24
+- Quiz: "Your level" now shows the highest level among the words you are learning (started but not yet learned, or new in this session), instead of the lowest level that still has words to learn; session size is unchanged
+
+## 0.98.8 — 2026-12-20
+- German: new mitmachen sense "join in, take part" (A2); beitragen is "contribute" (B1, was "add to", C1); Beitrag "news article" is now "article, post" (B2), plus new senses "contribution" and "fee, dues" (B1); mitwirken is "take part, be involved" (C1, was "collaborate", C2)
+
+## 0.98.7 — 2026-12-20
+- German: mitspielen "contribute" is now "play a part, be a factor" (a cause, a factor), plus new senses "play along, join in" (a game, A2), "be in, play in" (a film, a team, B1) and "cooperate, go along with" (the weather, a plan; colloquial, B2)
+
+## 0.98.6 — 2026-12-20
+- German: verbreitet is now "widespread, common" instead of "popular"; Verbreitung is "spread, distribution" instead of "circulation"; gängig is "common, standard" and moves from C2 to B2
+
+## 0.98.5 — 2026-12-20
+- German: befördern "promote" is now "give a job promotion" and Beförderung "promotion" is now "job promotion", so neither reads as promoting a product
+
+## 0.98.4 — 2026-12-20
+- German: verstoßen "cast out" is now "disown, reject" (a family member, C1), plus the everyday sense "violate, break" (gegen + accusative: a rule, the law, B2); Verstoß is "violation, breach"; wegwerfen is "throw away, discard"
+
 ## 0.98.3 — 2026-12-20
 - Redrew the chocolate picture: a half-unwrapped bar with a bite missing, beside an open cocoa pod full of beans
 

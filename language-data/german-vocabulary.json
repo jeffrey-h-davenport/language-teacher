@@ -2686,12 +2686,41 @@
     {
       "id": "bc22cc8c-c017-4dd6-bb31-2f7e132a3603",
       "part-of-speech": "noun",
-      "english": "news article",
+      "english": "article, post",
+      "german": "Beitrag",
+      "gender": "masculine",
+      "plural": "Beiträge",
+      "cefr": "B2",
+      "ipa": "[ˈbaɪ̯ˌtʁaːk]",
+      "context": "a newspaper, a broadcast, social media",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a5de5294-0eae-4e0a-9456-32b310962c42",
+      "part-of-speech": "noun",
+      "english": "contribution",
       "german": "Beitrag",
       "gender": "masculine",
       "plural": "Beiträge",
       "cefr": "B1",
       "ipa": "[ˈbaɪ̯ˌtʁaːk]",
+      "context": "to a cause, a discussion",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "22d3baa5-002f-4b37-883f-d7d936d60226",
+      "part-of-speech": "noun",
+      "english": "fee, dues",
+      "german": "Beitrag",
+      "gender": "masculine",
+      "plural": "Beiträge",
+      "cefr": "B1",
+      "ipa": "[ˈbaɪ̯ˌtʁaːk]",
+      "context": "membership, insurance",
       "register": [
         "All"
       ]
@@ -6748,9 +6777,9 @@
     {
       "id": "ee5c3d91-43ba-4f6c-90b3-a2a9f69e5759",
       "part-of-speech": "verb",
-      "english": "add to",
+      "english": "contribute",
       "german": "beitragen",
-      "cefr": "C1",
+      "cefr": "B1",
       "ipa": "[ˈbaɪ̯ˌtʁaːɡn̩]",
       "register": [
         "All"
@@ -25915,6 +25944,18 @@
       ]
     },
     {
+      "id": "3dbbdbce-0e8b-4179-a546-601ff9a25aa6",
+      "part-of-speech": "verb",
+      "english": "join in, take part",
+      "german": "mitmachen",
+      "cefr": "A2",
+      "ipa": "[ˈmɪtˌmaxn̩]",
+      "context": "a game, an activity",
+      "register": [
+        "All"
+      ]
+    },
+    {
       "id": "e5e716c7-a791-44d7-a5c4-d2e08e291031",
       "part-of-speech": "adjective",
       "english": "organizational",
@@ -28017,7 +28058,7 @@
     {
       "id": "be7e75f2-562e-4abc-94d8-52cb5ab0f7ca",
       "part-of-speech": "noun",
-      "english": "circulation",
+      "english": "spread, distribution",
       "german": "Verbreitung",
       "gender": "feminine",
       "plural": "Verbreitungen",
@@ -28395,9 +28436,9 @@
     {
       "id": "b2a6b879-8278-4e19-bcfd-977835bfb221",
       "part-of-speech": "adjective",
-      "english": "common",
+      "english": "common, standard",
       "german": "gängig",
-      "cefr": "C2",
+      "cefr": "B2",
       "ipa": "[ˈɡɛŋɪç]",
       "register": [
         "All"
@@ -31233,7 +31274,7 @@
     {
       "id": "5f3479a8-d9e4-4663-8d50-6bb689548b34",
       "part-of-speech": "noun",
-      "english": "breach",
+      "english": "violation, breach",
       "german": "Verstoß",
       "gender": "masculine",
       "plural": "Verstöße",
@@ -31968,9 +32009,9 @@
     {
       "id": "e194e52a-3013-4b8a-8867-2bb5ce5508d8",
       "part-of-speech": "verb",
-      "english": "collaborate",
+      "english": "take part, be involved",
       "german": "mitwirken",
-      "cefr": "C2",
+      "cefr": "C1",
       "ipa": "[ˈmɪtˌvɪɐ̯kn̩]",
       "register": [
         "All"
@@ -43008,7 +43049,7 @@
     {
       "id": "700450f1-551f-4720-877b-0faeb66e349f",
       "part-of-speech": "verb",
-      "english": "promote",
+      "english": "give a job promotion",
       "german": "befördern",
       "cefr": "B1",
       "ipa": "[bəˈfœɐ̯dɐn]",
@@ -43744,10 +43785,23 @@
     {
       "id": "6d131f46-501e-4fd0-81af-b8fd90c3fc77",
       "part-of-speech": "verb",
-      "english": "cast out",
+      "english": "disown, reject",
+      "german": "verstoßen",
+      "cefr": "C1",
+      "ipa": "[fɛɐ̯ˈʃtoːsn̩]",
+      "context": "a family member",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d11d67f2-c32c-40e7-9c5d-5d9635d143c8",
+      "part-of-speech": "verb",
+      "english": "violate, break",
       "german": "verstoßen",
       "cefr": "B2",
       "ipa": "[fɛɐ̯ˈʃtoːsn̩]",
+      "context": "gegen + accusative: a rule, the law",
       "register": [
         "All"
       ]
@@ -45276,7 +45330,7 @@
     {
       "id": "8c2b0924-21ba-46be-b9e0-ffff674175ff",
       "part-of-speech": "adjective",
-      "english": "popular",
+      "english": "widespread, common",
       "german": "verbreitet",
       "cefr": "B2",
       "ipa": "[fɛɐ̯ˈbʁaɪ̯tʰət]",
@@ -53177,12 +53231,49 @@
     {
       "id": "440392e7-700d-4078-a06f-273dea9609e9",
       "part-of-speech": "verb",
-      "english": "contribute",
+      "english": "play a part, be a factor",
       "german": "mitspielen",
       "cefr": "B2",
       "ipa": "[ˈmɪtˌʃpiːlən]",
+      "context": "a cause, a factor",
       "register": [
         "All"
+      ]
+    },
+    {
+      "id": "73035222-505f-490c-85fd-260b992857d9",
+      "part-of-speech": "verb",
+      "english": "play along, join in",
+      "german": "mitspielen",
+      "cefr": "A2",
+      "ipa": "[ˈmɪtˌʃpiːlən]",
+      "context": "a game",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "76504e45-f83e-4fff-9e9d-0fc639b9b8d3",
+      "part-of-speech": "verb",
+      "english": "be in, play in",
+      "german": "mitspielen",
+      "cefr": "B1",
+      "ipa": "[ˈmɪtˌʃpiːlən]",
+      "context": "a film, a team",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "30aba743-69cc-4067-a9d7-bebf719083a9",
+      "part-of-speech": "verb",
+      "english": "cooperate, go along with",
+      "german": "mitspielen",
+      "cefr": "B2",
+      "ipa": "[ˈmɪtˌʃpiːlən]",
+      "context": "the weather, a plan",
+      "register": [
+        "umgangssprachlich"
       ]
     },
     {
@@ -67601,7 +67692,7 @@
     {
       "id": "883eb47b-9e9b-4c49-a92f-42cb7864fe98",
       "part-of-speech": "noun",
-      "english": "promotion",
+      "english": "job promotion",
       "german": "Beförderung",
       "gender": "feminine",
       "plural": "Beförderungen",
@@ -91717,7 +91808,7 @@
     {
       "id": "937e9044-1ec8-4828-bc4e-607e8b82725f",
       "part-of-speech": "verb",
-      "english": "discard",
+      "english": "throw away, discard",
       "german": "wegwerfen",
       "cefr": "B2",
       "ipa": "[ˈvɛkˌvɛɐ̯fn̩]",

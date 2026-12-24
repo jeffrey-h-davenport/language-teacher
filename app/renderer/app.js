@@ -714,6 +714,19 @@ function currentCefrLevel() {
   return null
 }
 
+// The level shown to the learner: the highest level among the words they are
+// learning — started but not yet learned, or new in this session. Before
+// anything is started it falls back to the lowest level still to learn.
+// (Session size keeps using currentCefrLevel.)
+function learnerLevel() {
+  const learning = new Set(allWords.filter(w => w.score > 0 && !w.learned))
+  for (const w of sessionWords) if (!w.learned) learning.add(w)
+  for (const level of [...CEFR_ORDER].reverse()) {
+    for (const w of learning) if (w.cefr === level) return level
+  }
+  return currentCefrLevel()
+}
+
 // ── Session Selection ─────────────────────────────────
 // Declined and conjugated forms carry a `baseId` linking them back to their
 // dictionary word (the nominative singular, or for verbs the infinitive).
@@ -1065,9 +1078,9 @@ function displayQuestion(q) {
   const toLang   = mode === 'picture-choices' ? 'Picture' : showNative ? targetLang : nativeLang
   setFlagAndText($('direction-badge'), currentMeta?.languageCode, `\u00a0 ${fromLang} → ${toLang}`)
 
-  const level = currentCefrLevel()
+  const level = learnerLevel()
   $('cefr-level-chip').textContent = level ? `Your level: ${level}` : '✓ All'
-  $('cefr-level-chip').title = 'The level you are working through'
+  $('cefr-level-chip').title = 'The highest level of the words you are learning'
   const wordLevel = $('word-level-badge')
   const checkup = !!wordById(word.id)?.learned
   wordLevel.className = `cefr-badge word-level-badge${word.cefr ? ` cefr-${word.cefr}` : checkup ? '' : ' hidden'}${checkup ? ' checkup-badge' : ''}`
