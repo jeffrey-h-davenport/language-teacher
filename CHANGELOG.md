@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.99.2 — 2026-12-24
+- German B2 review of unstarted words: 100 entries corrected, 45 new sense entries, 3 duplicates removed
+  - Everyday meanings that were missing: Krone "crown", Ziege "goat", Fuchs "fox", Eimer "bucket", Becher "cup, mug", Narbe "scar", Busch "bush", Schublade "drawer", Umschlag "envelope", Brand "fire", Leib "body", Haken "hook", Sprung "jump", Rahmen "frame", Ebene "level", Ansicht "opinion", Muster "pattern", Schicht "layer"/"shift", Austausch "exchange", Kenntnis "knowledge", Abstand "distance", heilig "holy", mächtig "powerful", köstlich "delicious", spenden "donate", reißen "tear", ausschalten "switch off", der Chor "choir", verlegen "embarrassed", and more
+  - Clearer glosses and sense splits for ermitteln, anlegen, eingehen, angehen, stoßen, begehen, streichen, abhalten, anzeigen, verlegen, Staffel, Schütze, Anhänger and others; American words for Kofferraum "trunk" and Wohnwagen "camper, trailer"
+  - Removed das Chor "pack", a duplicate umgeben and a duplicate bezüglich (the preposition moves to B2); die Feste and der Militär move to C2
+  - Colloquial senses added recently (geladen "furious", mitspielen "cooperate", anlangen "touch") now cover the full colloquial range like other colloquial words
+
+## 0.99.1 — 2026-12-24
+- German: anlangen is "arrive, reach" (a destination; formal, C1), plus new senses "concern" (was … anlangt; formal) and "touch" (colloquial, southern Germany and Austria), both C2; gelangen is "reach, get to" instead of "attain"; betreffen is "affect, concern" and moves from C1 to B1
+
 ## 0.99.0 — 2026-12-24
 - Quiz: "Your level" now shows the highest level among the words you are learning (started but not yet learned, or new in this session), instead of the lowest level that still has words to learn; session size is unchanged
 

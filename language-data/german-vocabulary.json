@@ -910,12 +910,27 @@
     {
       "id": "809c6599-a923-4aa2-af12-70ff17370827",
       "part-of-speech": "noun",
-      "english": "area",
+      "english": "frame",
       "german": "Rahmen",
       "gender": "masculine",
       "plural": "Rahmen",
       "cefr": "B2",
       "ipa": "[ˈʁaːmən]",
+      "context": "a picture, a door",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "a8ae4a1e-8dd5-48b9-8238-cc49b35a8f03",
+      "part-of-speech": "noun",
+      "english": "framework, scope",
+      "german": "Rahmen",
+      "gender": "masculine",
+      "plural": "Rahmen",
+      "cefr": "B2",
+      "ipa": "[ˈʁaːmən]",
+      "context": "im Rahmen",
       "register": [
         "All"
       ]
@@ -5791,7 +5806,7 @@
     {
       "id": "c4b4861a-c8a0-4967-bb64-d035a4123160",
       "part-of-speech": "adjective",
-      "english": "considerable",
+      "english": "essential, substantial",
       "german": "wesentlich",
       "cefr": "B2",
       "ipa": "[ˈveːzn̩tlɪç]",
@@ -5921,9 +5936,9 @@
     {
       "id": "5f085fb6-1da2-4943-82cd-a41412841528",
       "part-of-speech": "verb",
-      "english": "affect",
+      "english": "affect, concern",
       "german": "betreffen",
-      "cefr": "C1",
+      "cefr": "B1",
       "ipa": "[bəˈtʁɛfn̩]",
       "register": [
         "All"
@@ -7053,9 +7068,9 @@
     {
       "id": "4818e688-c318-4398-856f-39b4f3e0b043",
       "part-of-speech": "verb",
-      "english": "accumulate",
+      "english": "build up, set up, assemble",
       "german": "aufbauen",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔaʊ̯fˌbaʊ̯ən]",
       "register": [
         "All"
@@ -8168,11 +8183,11 @@
     {
       "id": "b7f6d2b6-1466-4eec-a634-eb9987871db2",
       "part-of-speech": "noun",
-      "english": "discussion",
+      "english": "exchange",
       "german": "Austausch",
       "gender": "masculine",
       "plural": "Austausche",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔaʊ̯sˌtʰaʊ̯ʃ]",
       "register": [
         "All"
@@ -8339,10 +8354,23 @@
     {
       "id": "b48569b1-a4ba-4cfe-a060-7e1fd856cdc7",
       "part-of-speech": "verb",
-      "english": "announce",
+      "english": "report",
       "german": "anzeigen",
       "cefr": "B2",
       "ipa": "[ˈʔanˌtsaɪ̯ɡn̩]",
+      "context": "to the police",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3c578d4b-9f6b-4c7b-bc78-4627c0f81c91",
+      "part-of-speech": "verb",
+      "english": "display, show",
+      "german": "anzeigen",
+      "cefr": "B2",
+      "ipa": "[ˈʔanˌtsaɪ̯ɡn̩]",
+      "context": "a screen, a device",
       "register": [
         "All"
       ]
@@ -9437,7 +9465,7 @@
     {
       "id": "0fde7c4d-f282-48a2-bd81-595f5b96a144",
       "part-of-speech": "noun",
-      "english": "acquaintance",
+      "english": "knowledge",
       "german": "Kenntnis",
       "gender": "feminine",
       "plural": "Kenntnisse",
@@ -10631,12 +10659,27 @@
     {
       "id": "74098453-3c39-43a6-8c2f-ec6c02b85bd3",
       "part-of-speech": "noun",
-      "english": "floor",
+      "english": "level",
       "german": "Ebene",
       "gender": "feminine",
       "plural": "Ebenen",
       "cefr": "B2",
       "ipa": "[ˈʔeːbənə]",
+      "context": "a building, politics",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d8788509-4de5-4410-bdcd-c3f94f0a7ca8",
+      "part-of-speech": "noun",
+      "english": "plain",
+      "german": "Ebene",
+      "gender": "feminine",
+      "plural": "Ebenen",
+      "cefr": "C1",
+      "ipa": "[ˈʔeːbənə]",
+      "context": "landscape",
       "register": [
         "All"
       ]
@@ -11043,10 +11086,23 @@
     {
       "id": "bb458a43-e246-43d4-9eca-cdbb37a13fc7",
       "part-of-speech": "verb",
-      "english": "accept",
+      "english": "take, enter into",
       "german": "eingehen",
       "cefr": "B2",
       "ipa": "[ˈʔaɪ̯nˌɡeːən]",
+      "context": "a risk, an agreement",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2100dd0f-9333-4921-b64a-763df9d06ce2",
+      "part-of-speech": "verb",
+      "english": "go into, address",
+      "german": "eingehen",
+      "cefr": "B2",
+      "ipa": "[ˈʔaɪ̯nˌɡeːən]",
+      "context": "auf + accusative",
       "register": [
         "All"
       ]
@@ -11525,10 +11581,23 @@
     {
       "id": "acaaaa35-ba8b-4b29-b95e-f7de9ebf9734",
       "part-of-speech": "verb",
-      "english": "calculate",
+      "english": "investigate",
       "german": "ermitteln",
       "cefr": "B2",
       "ipa": "[ʔɛɐ̯ˈmɪtl̩n]",
+      "context": "the police",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "e57e6acb-d0f8-4ceb-92a6-f532d8a657bd",
+      "part-of-speech": "verb",
+      "english": "determine, establish",
+      "german": "ermitteln",
+      "cefr": "B2",
+      "ipa": "[ʔɛɐ̯ˈmɪtl̩n]",
+      "context": "a cause, a value",
       "register": [
         "All"
       ]
@@ -11685,10 +11754,22 @@
     {
       "id": "c54c0a78-ffae-44d0-8f3f-99b58410dc2e",
       "part-of-speech": "verb",
-      "english": "assure",
+      "english": "ensure, make sure",
       "german": "sicherstellen",
       "cefr": "B2",
       "ipa": "[ˈzɪçɐˌʃtɛlən]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "dfc006b4-6ade-4960-aa8a-f8435cc215d1",
+      "part-of-speech": "verb",
+      "english": "seize, confiscate",
+      "german": "sicherstellen",
+      "cefr": "C1",
+      "ipa": "[ˈzɪçɐˌʃtɛlən]",
+      "context": "the police",
       "register": [
         "All"
       ]
@@ -11806,10 +11887,11 @@
     {
       "id": "83348d9a-a77f-4b7b-af78-99f4705fd4ee",
       "part-of-speech": "verb",
-      "english": "charge",
+      "english": "levy, charge",
       "german": "erheben",
       "cefr": "B2",
       "ipa": "[ʔɛɐ̯ˈheːbn̩]",
+      "context": "a fee, a tax",
       "register": [
         "All"
       ]
@@ -12632,10 +12714,35 @@
     {
       "id": "0b861847-65a9-499e-83a6-fce976e1538e",
       "part-of-speech": "verb",
-      "english": "create",
+      "english": "set up, create",
       "german": "anlegen",
       "cefr": "B2",
       "ipa": "[ˈʔanˌleːɡn̩]",
+      "context": "a file, an account",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "3e7aa129-3c44-444b-8f5e-ed031fb36b00",
+      "part-of-speech": "verb",
+      "english": "invest",
+      "german": "anlegen",
+      "cefr": "B2",
+      "ipa": "[ˈʔanˌleːɡn̩]",
+      "context": "money",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "b2cd154a-0431-4e59-8ec6-de0fd17f1e1a",
+      "part-of-speech": "verb",
+      "english": "put on",
+      "german": "anlegen",
+      "cefr": "C1",
+      "ipa": "[ˈʔanˌleːɡn̩]",
+      "context": "a seatbelt, a bandage",
       "register": [
         "All"
       ]
@@ -13045,6 +13152,7 @@
       "plural": "Rechnungen",
       "cefr": "B2",
       "ipa": "[ˈʁɛçnʊŋ]",
+      "context": "math",
       "register": [
         "All"
       ]
@@ -15243,11 +15351,11 @@
     {
       "id": "eb4fc857-e1b7-4bb7-b521-852025597e40",
       "part-of-speech": "noun",
-      "english": "compensation",
+      "english": "distance, gap",
       "german": "Abstand",
       "gender": "masculine",
       "plural": "Abstände",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔapˌʃtant]",
       "register": [
         "All"
@@ -16636,7 +16744,7 @@
     {
       "id": "c038a920-633c-4455-883c-dd665949c08d",
       "part-of-speech": "noun",
-      "english": "allowance",
+      "english": "recognition, appreciation",
       "german": "Anerkennung",
       "gender": "feminine",
       "plural": "Anerkennungen",
@@ -16948,10 +17056,11 @@
     {
       "id": "8a5e1c2e-5c96-4f24-a70b-1f67d146f6c5",
       "part-of-speech": "verb",
-      "english": "give",
+      "english": "grant, give",
       "german": "erteilen",
       "cefr": "B2",
       "ipa": "[ʔɛɐ̯ˈtʰaɪ̯lən]",
+      "context": "permission, advice",
       "register": [
         "All"
       ]
@@ -17737,7 +17846,7 @@
     {
       "id": "efa210a1-911a-43c8-aa35-1d4e83881560",
       "part-of-speech": "noun",
-      "english": "terrain",
+      "english": "grounds, site, terrain",
       "german": "Gelände",
       "gender": "neuter",
       "plural": "Gelände",
@@ -18798,7 +18907,7 @@
     {
       "id": "3ccdaffa-3958-4c90-8e5d-c891f2619607",
       "part-of-speech": "verb",
-      "english": "induce",
+      "english": "trigger, set off",
       "german": "auslösen",
       "cefr": "B2",
       "ipa": "[ˈʔaʊ̯sˌløːzn̩]",
@@ -19549,10 +19658,23 @@
     {
       "id": "346ae9e6-9d57-4ce2-8c34-37422dcbc723",
       "part-of-speech": "verb",
-      "english": "attack",
+      "english": "tackle, deal with",
       "german": "angehen",
       "cefr": "B2",
       "ipa": "[ˈʔanˌɡeːən]",
+      "context": "a problem",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d6a3603e-c6a1-4ff9-8b96-19e87d3cf05d",
+      "part-of-speech": "verb",
+      "english": "concern",
+      "german": "angehen",
+      "cefr": "B2",
+      "ipa": "[ˈʔanˌɡeːən]",
+      "context": "das geht dich nichts an",
       "register": [
         "All"
       ]
@@ -20054,9 +20176,21 @@
     {
       "id": "e43c1ad8-1b1e-43c7-b521-87e3f46a4417",
       "part-of-speech": "verb",
-      "english": "encounter",
+      "english": "come across",
       "german": "stoßen",
       "cefr": "B2",
+      "ipa": "[ˈʃtoːsn̩]",
+      "context": "auf + accusative",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "8a7701ce-b25e-4d35-941a-6e5ab2408f8e",
+      "part-of-speech": "verb",
+      "english": "push, shove",
+      "german": "stoßen",
+      "cefr": "B1",
       "ipa": "[ˈʃtoːsn̩]",
       "register": [
         "All"
@@ -20879,10 +21013,11 @@
     {
       "id": "d3c8cef0-95ef-41a4-8763-0601844b7fcc",
       "part-of-speech": "verb",
-      "english": "begin",
+      "english": "take up, start",
       "german": "antreten",
       "cefr": "B2",
       "ipa": "[ˈʔanˌtʁeːtn̩]",
+      "context": "a job, a journey",
       "register": [
         "All"
       ]
@@ -22556,7 +22691,7 @@
     {
       "id": "3747c996-e2ea-4015-88b6-4ca6d7f6fecf",
       "part-of-speech": "adjective",
-      "english": "concerned",
+      "english": "involved",
       "german": "beteiligt",
       "cefr": "B2",
       "ipa": "[bəˈtʰaɪ̯lɪçt]",
@@ -22617,11 +22752,11 @@
     {
       "id": "50bd2c84-5bf5-4999-a9c0-8e1eff4cb175",
       "part-of-speech": "noun",
-      "english": "elevation",
+      "english": "opinion, view",
       "german": "Ansicht",
       "gender": "feminine",
       "plural": "Ansichten",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔanˌzɪçt]",
       "register": [
         "All"
@@ -24795,9 +24930,9 @@
     {
       "id": "e3d3366e-c928-41d0-88b4-f492da6bf9e0",
       "part-of-speech": "adjective",
-      "english": "awed",
+      "english": "holy, sacred",
       "german": "heilig",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈhaɪ̯lɪç]",
       "register": [
         "All"
@@ -27835,7 +27970,7 @@
     {
       "id": "db1dce3a-81d7-4ff8-8abe-753cb04c046f",
       "part-of-speech": "noun",
-      "english": "baking",
+      "english": "fire, blaze",
       "german": "Brand",
       "gender": "masculine",
       "plural": "Brände",
@@ -27920,12 +28055,27 @@
     {
       "id": "1384e4b5-6b61-4770-8b65-b2582fbdac7a",
       "part-of-speech": "noun",
-      "english": "example",
+      "english": "pattern",
       "german": "Muster",
       "gender": "neuter",
       "plural": "Muster",
       "cefr": "B2",
       "ipa": "[ˈmʊstɐ]",
+      "context": "fabric, behavior",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7a77d361-6073-47d3-83fc-7ca100c4f99f",
+      "part-of-speech": "noun",
+      "english": "sample",
+      "german": "Muster",
+      "gender": "neuter",
+      "plural": "Muster",
+      "cefr": "B2",
+      "ipa": "[ˈmʊstɐ]",
+      "context": "a product",
       "register": [
         "All"
       ]
@@ -30259,10 +30409,11 @@
     {
       "id": "f1dea564-0f13-46b9-8241-41f2183d9ba7",
       "part-of-speech": "verb",
-      "english": "experience",
+      "english": "feel",
       "german": "empfinden",
       "cefr": "B2",
       "ipa": "[ʔɛmˈpfɪndn̩]",
+      "context": "an emotion",
       "register": [
         "All"
       ]
@@ -30338,6 +30489,42 @@
       "english": "lay",
       "german": "verlegen",
       "cefr": "B2",
+      "ipa": "[fɛɐ̯ˈleːɡn̩]",
+      "context": "cables, tiles",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4a521afd-44bb-419c-946a-dcf97b411f05",
+      "part-of-speech": "verb",
+      "english": "move, postpone",
+      "german": "verlegen",
+      "cefr": "B2",
+      "ipa": "[fɛɐ̯ˈleːɡn̩]",
+      "context": "an office, a date",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d007f3c1-f447-4f27-8840-41a5b41badef",
+      "part-of-speech": "verb",
+      "english": "misplace",
+      "german": "verlegen",
+      "cefr": "B2",
+      "ipa": "[fɛɐ̯ˈleːɡn̩]",
+      "context": "keys",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "d7fdd7c4-7fd5-4de6-aa39-876273631efd",
+      "part-of-speech": "adjective",
+      "english": "embarrassed",
+      "german": "verlegen",
+      "cefr": "B1",
       "ipa": "[fɛɐ̯ˈleːɡn̩]",
       "register": [
         "All"
@@ -30822,6 +31009,21 @@
       "plural": "Staffeln",
       "cefr": "B2",
       "ipa": "[ˈʃtafl̩]",
+      "context": "a race",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "42c269c8-c981-4cee-a765-0513836bb61a",
+      "part-of-speech": "noun",
+      "english": "season",
+      "german": "Staffel",
+      "gender": "feminine",
+      "plural": "Staffeln",
+      "cefr": "B2",
+      "ipa": "[ˈʃtafl̩]",
+      "context": "a TV series",
       "register": [
         "All"
       ]
@@ -30952,12 +31154,12 @@
     {
       "id": "73aed786-731e-4fc2-b178-3dd7aab8515c",
       "part-of-speech": "verb",
-      "english": "dispose",
+      "english": "remove, get rid of",
       "german": "beseitigen",
       "cefr": "B2",
       "ipa": "[bəˈzaɪ̯tʰɪɡn̩]",
       "register": [
-        "gehoben"
+        "All"
       ]
     },
     {
@@ -31067,7 +31269,7 @@
     {
       "id": "12f8a89f-9d0d-4318-8074-351431ca8261",
       "part-of-speech": "noun",
-      "english": "state",
+      "english": "status",
       "german": "Status",
       "gender": "masculine",
       "plural": "Status",
@@ -31721,9 +31923,9 @@
     {
       "id": "15508ab5-73e9-4c80-a549-139d7f19937b",
       "part-of-speech": "verb",
-      "english": "dispense",
+      "english": "donate",
       "german": "spenden",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʃpɛndn̩]",
       "register": [
         "All"
@@ -32083,10 +32285,23 @@
     {
       "id": "bdf5084e-2e87-4ffe-915f-c3e8e8560e40",
       "part-of-speech": "verb",
-      "english": "bear",
+      "english": "rescue, recover",
       "german": "bergen",
       "cefr": "B2",
       "ipa": "[ˈbɛɐ̯ɡn̩]",
+      "context": "victims, a wreck",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "117cf064-acee-440c-a7ea-3a9d21256661",
+      "part-of-speech": "verb",
+      "english": "hold, contain",
+      "german": "bergen",
+      "cefr": "C1",
+      "ipa": "[ˈbɛɐ̯ɡn̩]",
+      "context": "a risk, a danger",
       "register": [
         "All"
       ]
@@ -33079,10 +33294,11 @@
     {
       "id": "6337d116-2ec7-4362-bc85-485b27384445",
       "part-of-speech": "verb",
-      "english": "consult",
+      "english": "try hard, make an effort",
       "german": "bemühen",
       "cefr": "B2",
       "ipa": "[bəˈmyːən]",
+      "context": "sich bemühen",
       "register": [
         "All"
       ]
@@ -33153,12 +33369,41 @@
     {
       "id": "a47c6266-8f56-4904-8659-226b90e4207c",
       "part-of-speech": "noun",
-      "english": "class",
+      "english": "layer",
       "german": "Schicht",
       "gender": "feminine",
       "plural": "Schichten",
       "cefr": "B2",
       "ipa": "[ʃɪçt]",
+      "context": "dust, paint",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "125e6d8c-64ac-4dd0-9130-3f7c57672423",
+      "part-of-speech": "noun",
+      "english": "shift",
+      "german": "Schicht",
+      "gender": "feminine",
+      "plural": "Schichten",
+      "cefr": "B2",
+      "ipa": "[ʃɪçt]",
+      "context": "at work",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "05153a39-4a29-46f9-bae5-94106ef6ea7e",
+      "part-of-speech": "noun",
+      "english": "class",
+      "german": "Schicht",
+      "gender": "feminine",
+      "plural": "Schichten",
+      "cefr": "C1",
+      "ipa": "[ʃɪçt]",
+      "context": "society",
       "register": [
         "All"
       ]
@@ -33290,8 +33535,21 @@
       "part-of-speech": "verb",
       "english": "celebrate",
       "german": "begehen",
+      "cefr": "C1",
+      "ipa": "[bəˈɡeːən]",
+      "context": "an occasion",
+      "register": [
+        "gehoben"
+      ]
+    },
+    {
+      "id": "2aef8d43-d989-47a5-ab55-0c37bca78b47",
+      "part-of-speech": "verb",
+      "english": "commit",
+      "german": "begehen",
       "cefr": "B2",
       "ipa": "[bəˈɡeːən]",
+      "context": "a crime",
       "register": [
         "All"
       ]
@@ -34459,10 +34717,35 @@
     {
       "id": "c2827f90-6ec0-4a7f-b6d2-1e65c929dffe",
       "part-of-speech": "verb",
-      "english": "cancel",
+      "english": "cross out, cancel",
       "german": "streichen",
       "cefr": "B2",
       "ipa": "[ˈʃtʁaɪ̯çn̩]",
+      "context": "a word, a flight",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "312ee94e-fb85-436c-bf0d-6911ea5d994e",
+      "part-of-speech": "verb",
+      "english": "paint",
+      "german": "streichen",
+      "cefr": "B1",
+      "ipa": "[ˈʃtʁaɪ̯çn̩]",
+      "context": "a wall",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "205ba478-8120-497f-808c-38490ac0f7a8",
+      "part-of-speech": "verb",
+      "english": "spread",
+      "german": "streichen",
+      "cefr": "B1",
+      "ipa": "[ˈʃtʁaɪ̯çn̩]",
+      "context": "butter",
       "register": [
         "All"
       ]
@@ -35787,10 +36070,22 @@
     {
       "id": "a069f4cb-8f47-4d8c-9bc9-880ad322766f",
       "part-of-speech": "verb",
-      "english": "banish",
+      "english": "drive away, expel",
       "german": "vertreiben",
       "cefr": "B2",
       "ipa": "[fɛɐ̯ˈtʁaɪ̯bn̩]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "89dbc660-662a-4256-9178-ad9a0c6b7a8e",
+      "part-of-speech": "verb",
+      "english": "sell, distribute",
+      "german": "vertreiben",
+      "cefr": "C1",
+      "ipa": "[fɛɐ̯ˈtʁaɪ̯bn̩]",
+      "context": "goods",
       "register": [
         "All"
       ]
@@ -35835,12 +36130,40 @@
     {
       "id": "f878adbe-65a6-418a-85f0-6a33f609490b",
       "part-of-speech": "noun",
-      "english": "follower",
+      "english": "supporter, follower",
       "german": "Anhänger",
       "gender": "masculine",
       "plural": "Anhänger",
       "cefr": "B2",
       "ipa": "[ˈʔanˌhɛŋɐ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "6b3ca6c1-a972-49ee-8bbe-0d9b6c5aab53",
+      "part-of-speech": "noun",
+      "english": "trailer",
+      "german": "Anhänger",
+      "gender": "masculine",
+      "plural": "Anhänger",
+      "cefr": "B2",
+      "ipa": "[ˈʔanˌhɛŋɐ]",
+      "context": "a car",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "01db075b-5bda-402c-ad93-64c238c00a99",
+      "part-of-speech": "noun",
+      "english": "pendant",
+      "german": "Anhänger",
+      "gender": "masculine",
+      "plural": "Anhänger",
+      "cefr": "C1",
+      "ipa": "[ˈʔanˌhɛŋɐ]",
+      "context": "jewelry",
       "register": [
         "All"
       ]
@@ -35883,14 +36206,15 @@
       ]
     },
     {
-      "id": "e5dd6710-2285-4687-85ae-521511cc2161",
+      "id": "6e76821d-af05-4576-bf8b-a8ffa3f4dbe8",
       "part-of-speech": "noun",
-      "english": "pack",
+      "english": "choir",
       "german": "Chor",
-      "gender": "neuter",
+      "gender": "masculine",
       "plural": "Chöre",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[kʰoːɐ̯]",
+      "context": "singers",
       "register": [
         "All"
       ]
@@ -36155,9 +36479,9 @@
     {
       "id": "aeacdad0-9b09-4041-9367-777a288f6867",
       "part-of-speech": "adjective",
-      "english": "master",
+      "english": "powerful",
       "german": "mächtig",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈmɛçtʰɪç]",
       "register": [
         "All"
@@ -37537,12 +37861,26 @@
     {
       "id": "c082b48b-584c-4815-866c-69666145d234",
       "part-of-speech": "noun",
-      "english": "crack",
+      "english": "jump, leap",
       "german": "Sprung",
       "gender": "masculine",
       "plural": "Sprünge",
       "cefr": "B2",
       "ipa": "[ʃpʁʊŋ]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "97bf3a1b-8775-48fa-8cea-51b6d96e00c4",
+      "part-of-speech": "noun",
+      "english": "crack",
+      "german": "Sprung",
+      "gender": "masculine",
+      "plural": "Sprünge",
+      "cefr": "C1",
+      "ipa": "[ʃpʁʊŋ]",
+      "context": "glass, a cup",
       "register": [
         "All"
       ]
@@ -38733,6 +39071,20 @@
       "plural": "Berufungen",
       "cefr": "B2",
       "ipa": "[bəˈʁuːfʊŋ]",
+      "context": "court",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "47613e5f-c0f2-4b4b-b5fa-4ced5f2054dd",
+      "part-of-speech": "noun",
+      "english": "calling, vocation",
+      "german": "Berufung",
+      "gender": "feminine",
+      "plural": "Berufungen",
+      "cefr": "C1",
+      "ipa": "[bəˈʁuːfʊŋ]",
       "register": [
         "All"
       ]
@@ -39144,17 +39496,6 @@
     },
     {
       "id": "804e3225-4c32-4446-9cb4-a88e017b859d",
-      "part-of-speech": "verb",
-      "english": "surround",
-      "german": "umgeben",
-      "cefr": "B2",
-      "ipa": "[ʔʊmˈɡeːbn̩]",
-      "register": [
-        "All"
-      ]
-    },
-    {
-      "id": "f3350f8f-018b-4e04-a4ba-0174d817d7ec",
       "part-of-speech": "verb",
       "english": "surround",
       "german": "umgeben",
@@ -40464,10 +40805,10 @@
       "german": "Feste",
       "gender": "feminine",
       "plural": "Festen",
-      "cefr": "B2",
+      "cefr": "C2",
       "ipa": "[ˈfɛstə]",
       "register": [
-        "All"
+        "gehoben"
       ]
     },
     {
@@ -41117,10 +41458,23 @@
     {
       "id": "861dce00-cc2e-403f-9449-69b760eaf7a0",
       "part-of-speech": "verb",
-      "english": "die",
+      "english": "pass",
       "german": "vergehen",
       "cefr": "B2",
       "ipa": "[fɛɐ̯ˈɡeːən]",
+      "context": "time",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0fc2da2e-4a67-43ea-8dbf-522938786521",
+      "part-of-speech": "verb",
+      "english": "fade, wear off",
+      "german": "vergehen",
+      "cefr": "C1",
+      "ipa": "[fɛɐ̯ˈɡeːən]",
+      "context": "pain, a feeling",
       "register": [
         "All"
       ]
@@ -41657,6 +42011,7 @@
       "plural": "Pools",
       "cefr": "B2",
       "ipa": "[pʰuːl]",
+      "context": "swimming",
       "register": [
         "All"
       ]
@@ -41669,6 +42024,7 @@
       "gender": "neuter",
       "cefr": "B2",
       "ipa": "[pʰuːl]",
+      "context": "resources, a group",
       "register": [
         "All"
       ]
@@ -43157,10 +43513,23 @@
     {
       "id": "9e6f3ad9-a08d-45cb-9e19-06979f1852ee",
       "part-of-speech": "verb",
-      "english": "abort",
+      "english": "stop, cancel",
       "german": "abbrechen",
       "cefr": "B2",
       "ipa": "[ˈʔapˌbʁɛçn̩]",
+      "context": "a trip, talks",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "79355e22-e1b6-4b83-b7d7-8e59f856ed8b",
+      "part-of-speech": "verb",
+      "english": "break off",
+      "german": "abbrechen",
+      "cefr": "B2",
+      "ipa": "[ˈʔapˌbʁɛçn̩]",
+      "context": "a branch",
       "register": [
         "All"
       ]
@@ -44486,10 +44855,23 @@
     {
       "id": "e5d38bb4-9a27-4dca-8c73-f0543150d299",
       "part-of-speech": "verb",
-      "english": "detain",
+      "english": "hold",
       "german": "abhalten",
       "cefr": "B2",
       "ipa": "[ˈʔapˌhaltn̩]",
+      "context": "a meeting, an event",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "f990d726-908d-4794-990a-d8f70a03e198",
+      "part-of-speech": "verb",
+      "english": "keep from, prevent",
+      "german": "abhalten",
+      "cefr": "B2",
+      "ipa": "[ˈʔapˌhaltn̩]",
+      "context": "jemanden von etwas",
       "register": [
         "All"
       ]
@@ -45937,7 +46319,7 @@
     {
       "id": "97adbe34-649f-432e-a9cf-ad18eacc02dc",
       "part-of-speech": "verb",
-      "english": "borrow",
+      "english": "borrow, lend",
       "german": "ausleihen",
       "cefr": "B2",
       "ipa": "[ˈʔaʊ̯sˌlaɪ̯ən]",
@@ -48945,7 +49327,7 @@
     {
       "id": "ef24e608-8c8b-409b-9954-4e071162d4bc",
       "part-of-speech": "noun",
-      "english": "directive",
+      "english": "instruction",
       "german": "Anweisung",
       "gender": "feminine",
       "plural": "Anweisungen",
@@ -52875,7 +53257,7 @@
     {
       "id": "07d2e327-c119-420d-a5ab-9954fd9a9231",
       "part-of-speech": "verb",
-      "english": "carve",
+      "english": "tear, rip",
       "german": "reißen",
       "cefr": "B2",
       "ipa": "[ˈʁaɪ̯sn̩]",
@@ -53273,7 +53655,10 @@
       "ipa": "[ˈmɪtˌʃpiːlən]",
       "context": "the weather, a plan",
       "register": [
-        "umgangssprachlich"
+        "umgangssprachlich",
+        "salopp",
+        "derb",
+        "vulgär"
       ]
     },
     {
@@ -56001,7 +56386,7 @@
     {
       "id": "c164158e-e986-4506-8575-d85b5adbc6fd",
       "part-of-speech": "noun",
-      "english": "film",
+      "english": "film, flick",
       "german": "Streifen",
       "gender": "masculine",
       "plural": "Streifen",
@@ -56012,6 +56397,19 @@
         "salopp",
         "derb",
         "vulgär"
+      ]
+    },
+    {
+      "id": "3bf4ac90-ff4b-4188-a02c-47e313892e8a",
+      "part-of-speech": "noun",
+      "english": "stripe, strip",
+      "german": "Streifen",
+      "gender": "masculine",
+      "plural": "Streifen",
+      "cefr": "B2",
+      "ipa": "[ˈʃtʁaɪ̯fn̩]",
+      "register": [
+        "All"
       ]
     },
     {
@@ -59792,17 +60190,6 @@
       ]
     },
     {
-      "id": "41cddb56-330e-472f-92f8-77c0ec85215c",
-      "part-of-speech": "adjective",
-      "english": "regarding, concerning",
-      "german": "bezüglich",
-      "cefr": "B2",
-      "ipa": "[bəˈtsyːklɪç]",
-      "register": [
-        "All"
-      ]
-    },
-    {
       "id": "62e83c19-1ff9-4850-a711-35ff9f6d0b31",
       "part-of-speech": "noun",
       "english": "educational system",
@@ -62286,10 +62673,22 @@
     {
       "id": "41bd14b2-b0af-4f3f-9d1d-703ed36628d7",
       "part-of-speech": "adjective",
+      "english": "delicious",
+      "german": "köstlich",
+      "cefr": "B1",
+      "ipa": "[ˈkʰœstlɪç]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "7c917498-9205-4fbd-8b35-e14e9cb06d86",
+      "part-of-speech": "adjective",
       "english": "amusing",
       "german": "köstlich",
-      "cefr": "B2",
+      "cefr": "C1",
       "ipa": "[ˈkʰœstlɪç]",
+      "context": "a story, a joke",
       "register": [
         "All"
       ]
@@ -62334,11 +62733,11 @@
     {
       "id": "dda2d117-ff9e-4fe9-840c-3b472158c667",
       "part-of-speech": "noun",
-      "english": "serviceman",
+      "english": "military officer",
       "german": "Militär",
       "gender": "masculine",
       "plural": "Militärs",
-      "cefr": "B2",
+      "cefr": "C2",
       "ipa": "[miliˈtʰɛːɐ̯]",
       "register": [
         "All"
@@ -63029,7 +63428,7 @@
     {
       "id": "34cb775b-bd71-45e8-bf6f-8c4efb307849",
       "part-of-speech": "adjective",
-      "english": "constructed",
+      "english": "made, manufactured",
       "german": "hergestellt",
       "cefr": "B2",
       "ipa": "[ˈheːɐ̯ɡəˌʃtɛlt]",
@@ -63117,10 +63516,23 @@
     {
       "id": "0cf3f77c-1255-4098-a07e-c44f9758a052",
       "part-of-speech": "verb",
-      "english": "move",
+      "english": "move, touch",
       "german": "rühren",
       "cefr": "B2",
       "ipa": "[ˈʁyːʁən]",
+      "context": "emotionally",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "ef8f64b2-7a94-4f5c-b4c0-daeb388e8722",
+      "part-of-speech": "verb",
+      "english": "stir",
+      "german": "rühren",
+      "cefr": "B1",
+      "ipa": "[ˈʁyːʁən]",
+      "context": "soup, batter",
       "register": [
         "All"
       ]
@@ -63797,7 +64209,7 @@
     {
       "id": "2fa6ae6c-d5d4-47ae-b2bf-6df7ded70977",
       "part-of-speech": "noun",
-      "english": "belly",
+      "english": "body",
       "german": "Leib",
       "gender": "masculine",
       "plural": "Leiber",
@@ -64092,7 +64504,7 @@
     {
       "id": "7f0d320f-be63-434a-936a-56b4ab757ff4",
       "part-of-speech": "verb",
-      "english": "detect",
+      "english": "track down",
       "german": "aufspüren",
       "cefr": "B2",
       "ipa": "[ˈʔaʊ̯fˌʃpyːʁən]",
@@ -64639,9 +65051,9 @@
     {
       "id": "82bc2fc5-f66c-424e-964e-15b11e808a38",
       "part-of-speech": "verb",
-      "english": "given",
+      "english": "notice, catch",
       "german": "mitbekommen",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈmɪtbəˌkʰɔmən]",
       "register": [
         "All"
@@ -64713,7 +65125,7 @@
     {
       "id": "2803b4b8-4521-4472-96e8-f64eb5ddbd91",
       "part-of-speech": "noun",
-      "english": "burst",
+      "english": "crack, tear",
       "german": "Riss",
       "gender": "masculine",
       "plural": "Risse",
@@ -66709,12 +67121,26 @@
     {
       "id": "ec9878e7-1f12-4f1c-9536-696d7096faf4",
       "part-of-speech": "noun",
-      "english": "check",
+      "english": "hook",
       "german": "Haken",
       "gender": "masculine",
       "plural": "Haken",
       "cefr": "B2",
       "ipa": "[ˈhaːkn̩]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "c2f229dc-9f7a-4ac8-b95f-e1a1f034356a",
+      "part-of-speech": "noun",
+      "english": "catch, snag",
+      "german": "Haken",
+      "gender": "masculine",
+      "plural": "Haken",
+      "cefr": "B2",
+      "ipa": "[ˈhaːkn̩]",
+      "context": "a plan, a deal",
       "register": [
         "All"
       ]
@@ -68104,11 +68530,25 @@
     {
       "id": "834f864c-1f8a-44e6-9458-6f4119510e83",
       "part-of-speech": "noun",
-      "english": "beer head",
+      "english": "head, foam",
       "german": "Krone",
       "gender": "feminine",
       "plural": "Kronen",
-      "cefr": "B2",
+      "cefr": "C2",
+      "ipa": "[ˈkʁoːnə]",
+      "context": "beer",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5653d302-f8d6-4469-83d5-c3492c2f3607",
+      "part-of-speech": "noun",
+      "english": "crown",
+      "german": "Krone",
+      "gender": "feminine",
+      "plural": "Kronen",
+      "cefr": "B1",
       "ipa": "[ˈkʁoːnə]",
       "register": [
         "All"
@@ -68298,7 +68738,7 @@
     {
       "id": "45ca2d09-90fe-4669-b3ff-3ec41cbdedde",
       "part-of-speech": "noun",
-      "english": "boxing agency",
+      "english": "stable, barn",
       "german": "Stall",
       "gender": "masculine",
       "plural": "Ställe",
@@ -68848,9 +69288,9 @@
     {
       "id": "bf4b07f1-05c2-4cb0-bd49-c81bdacad44e",
       "part-of-speech": "verb",
-      "english": "eliminate",
+      "english": "switch off, turn off",
       "german": "ausschalten",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔaʊ̯sˌʃaltn̩]",
       "register": [
         "All"
@@ -69995,7 +70435,7 @@
     {
       "id": "3f78240e-c3bf-418f-a4c2-f67048a53e06",
       "part-of-speech": "adjective",
-      "english": "certified",
+      "english": "controlled, checked",
       "german": "kontrolliert",
       "cefr": "B2",
       "ipa": "[kʰɔntʁɔˈliːɐ̯t]",
@@ -73254,7 +73694,7 @@
     {
       "id": "55e1eb76-7867-4d95-9c21-a7a357fe75e9",
       "part-of-speech": "noun",
-      "english": "looking",
+      "english": "sight",
       "german": "Anblick",
       "gender": "masculine",
       "plural": "Anblicke",
@@ -74454,7 +74894,10 @@
       "cefr": "C1",
       "ipa": "[ɡəˈlaːdn̩]",
       "register": [
-        "umgangssprachlich"
+        "umgangssprachlich",
+        "salopp",
+        "derb",
+        "vulgär"
       ]
     },
     {
@@ -75924,7 +76367,7 @@
     {
       "id": "cfea2552-99f5-48d0-b410-1cf46c7d50fd",
       "part-of-speech": "noun",
-      "english": "shuttle",
+      "english": "van",
       "german": "Transporter",
       "gender": "masculine",
       "plural": "Transporter",
@@ -77122,11 +77565,11 @@
     {
       "id": "8f407120-96f3-4de1-8141-d296d336fe3a",
       "part-of-speech": "noun",
-      "english": "box",
+      "english": "drawer",
       "german": "Schublade",
       "gender": "feminine",
       "plural": "Schubladen",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʃuːpˌlaːdə]",
       "register": [
         "All"
@@ -78189,10 +78632,11 @@
     {
       "id": "3cf3f4cf-be8e-4797-9b8f-4b0a8c6665b4",
       "part-of-speech": "verb",
-      "english": "bang",
+      "english": "chop",
       "german": "hacken",
       "cefr": "B2",
       "ipa": "[ˈhakn̩]",
+      "context": "wood, vegetables",
       "register": [
         "All"
       ]
@@ -79742,8 +80186,36 @@
       "german": "Schütze",
       "gender": "masculine",
       "plural": "Schützen",
+      "cefr": "C1",
+      "ipa": "[ˈʃʏtsə]",
+      "context": "the zodiac",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "2e7a220d-728f-4dff-9646-7b2486a0f45f",
+      "part-of-speech": "noun",
+      "english": "marksman, shooter",
+      "german": "Schütze",
+      "gender": "masculine",
+      "plural": "Schützen",
       "cefr": "B2",
       "ipa": "[ˈʃʏtsə]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "0cfa38a7-5fd1-4d7d-ab09-f501f477730b",
+      "part-of-speech": "noun",
+      "english": "scorer",
+      "german": "Schütze",
+      "gender": "masculine",
+      "plural": "Schützen",
+      "cefr": "B2",
+      "ipa": "[ˈʃʏtsə]",
+      "context": "soccer",
       "register": [
         "All"
       ]
@@ -80761,7 +81233,7 @@
     {
       "id": "7bb121d0-c01d-422e-be89-521edbfc0544",
       "part-of-speech": "verb",
-      "english": "attain",
+      "english": "reach, get to",
       "german": "gelangen",
       "cefr": "B2",
       "ipa": "[ɡəˈlaŋən]",
@@ -81121,12 +81593,26 @@
     {
       "id": "23213a7a-4d13-42c1-94c5-6f15b34f4978",
       "part-of-speech": "noun",
-      "english": "(book) cover",
+      "english": "envelope",
+      "german": "Umschlag",
+      "gender": "masculine",
+      "plural": "Umschläge",
+      "cefr": "B1",
+      "ipa": "[ˈʔʊmˌʃlaːk]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "5b71bfe6-bb6f-431c-9779-5e95598380ca",
+      "part-of-speech": "noun",
+      "english": "cover, jacket",
       "german": "Umschlag",
       "gender": "masculine",
       "plural": "Umschläge",
       "cefr": "B2",
       "ipa": "[ˈʔʊmˌʃlaːk]",
+      "context": "a book",
       "register": [
         "All"
       ]
@@ -81171,14 +81657,31 @@
     {
       "id": "b279a958-ffad-4a84-88bf-8f297136ce23",
       "part-of-speech": "noun",
-      "english": "bag",
+      "english": "goat",
       "german": "Ziege",
       "gender": "feminine",
       "plural": "Ziegen",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈtsiːɡə]",
       "register": [
         "All"
+      ]
+    },
+    {
+      "id": "3b1e5f9b-7113-4675-81af-49be9a92f898",
+      "part-of-speech": "noun",
+      "english": "old bag, cow",
+      "german": "Ziege",
+      "gender": "feminine",
+      "plural": "Ziegen",
+      "cefr": "C1",
+      "ipa": "[ˈtsiːɡə]",
+      "context": "an insult for a woman",
+      "register": [
+        "umgangssprachlich",
+        "salopp",
+        "derb",
+        "vulgär"
       ]
     },
     {
@@ -84105,11 +84608,11 @@
     {
       "id": "6e77714f-a61d-437d-82b4-49b06d1c1e0d",
       "part-of-speech": "noun",
-      "english": "Crater",
+      "english": "cup, mug",
       "german": "Becher",
       "gender": "masculine",
       "plural": "Becher",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈbɛçɐ]",
       "register": [
         "All"
@@ -85134,12 +85637,13 @@
     {
       "id": "40e622c1-d062-48af-895b-3c78ad504882",
       "part-of-speech": "noun",
-      "english": "boot",
+      "english": "trunk",
       "german": "Kofferraum",
       "gender": "masculine",
       "plural": "Kofferräume",
       "cefr": "B2",
       "ipa": "[ˈkʰɔfɐˌʁaʊ̯m]",
+      "context": "a car",
       "register": [
         "All"
       ]
@@ -85440,9 +85944,9 @@
     {
       "id": "f7316e3c-0e25-4eb6-a171-604d3fc8ae1b",
       "part-of-speech": "verb",
-      "english": "browse",
+      "english": "look around",
       "german": "umsehen",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔʊmˌzeːən]",
       "register": [
         "All"
@@ -85714,7 +86218,7 @@
     {
       "id": "cb8d97b5-d234-44e4-87c0-61b0d67b174c",
       "part-of-speech": "noun",
-      "english": "appeal",
+      "english": "objection",
       "german": "Einspruch",
       "gender": "masculine",
       "plural": "Einsprüche",
@@ -86581,7 +87085,7 @@
     {
       "id": "7d69aab0-fca5-425b-ab07-f6ad78eab246",
       "part-of-speech": "noun",
-      "english": "airline fleet",
+      "english": "fleet",
       "german": "Flotte",
       "gender": "feminine",
       "plural": "Flotten",
@@ -87284,7 +87788,7 @@
     {
       "id": "64bcfe94-e4dc-41f1-801e-aa672cd01938",
       "part-of-speech": "noun",
-      "english": "solution",
+      "english": "way out",
       "german": "Ausweg",
       "gender": "masculine",
       "plural": "Auswege",
@@ -90532,12 +91036,26 @@
     {
       "id": "94499337-61c0-459f-bca7-4d34a20aa0b2",
       "part-of-speech": "noun",
+      "english": "fox",
+      "german": "Fuchs",
+      "gender": "masculine",
+      "plural": "Füchse",
+      "cefr": "B1",
+      "ipa": "[fʊks]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "727ee054-aed8-42ed-9174-7044d681e279",
+      "part-of-speech": "noun",
       "english": "chestnut",
       "german": "Fuchs",
       "gender": "masculine",
       "plural": "Füchse",
-      "cefr": "B2",
+      "cefr": "C2",
       "ipa": "[fʊks]",
+      "context": "a horse",
       "register": [
         "All"
       ]
@@ -91055,7 +91573,7 @@
     {
       "id": "c4f2b0f5-eec2-4b65-bc6f-d6d406c09c86",
       "part-of-speech": "noun",
-      "english": "deflection",
+      "english": "distraction",
       "german": "Ablenkung",
       "gender": "feminine",
       "plural": "Ablenkungen",
@@ -97909,7 +98427,7 @@
     {
       "id": "3aecd119-f4f7-4432-8d65-b341c4bc6ccf",
       "part-of-speech": "noun",
-      "english": "caravan",
+      "english": "camper, trailer",
       "german": "Wohnwagen",
       "gender": "masculine",
       "plural": "Wohnwagen",
@@ -98606,7 +99124,7 @@
     {
       "id": "39aa61be-9a8f-4094-8458-e220ed898443",
       "part-of-speech": "noun",
-      "english": "grain",
+      "english": "scar",
       "german": "Narbe",
       "gender": "feminine",
       "plural": "Narben",
@@ -103183,11 +103701,11 @@
     {
       "id": "27c7795d-6280-42a3-b385-d33087fc2443",
       "part-of-speech": "noun",
-      "english": "brush",
+      "english": "bush",
       "german": "Busch",
       "gender": "masculine",
       "plural": "Büsche",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[bʊʃ]",
       "register": [
         "All"
@@ -103366,7 +103884,7 @@
     {
       "id": "2f768447-b108-493b-b48d-7ebc100c15d2",
       "part-of-speech": "verb",
-      "english": "avert",
+      "english": "keep away",
       "german": "fernhalten",
       "cefr": "B2",
       "ipa": "[ˈfɛɐ̯nˌhaltn̩]",
@@ -104994,7 +105512,7 @@
     {
       "id": "816f883e-6064-4e2b-84dd-7ed1949efd59",
       "part-of-speech": "noun",
-      "english": "fear",
+      "english": "horror, dread",
       "german": "Grauen",
       "gender": "neuter",
       "cefr": "B2",
@@ -106186,11 +106704,11 @@
     {
       "id": "54e4d16d-2e33-4a4d-86cd-4571b08a1ff0",
       "part-of-speech": "noun",
-      "english": "blow",
+      "english": "bucket",
       "german": "Eimer",
       "gender": "masculine",
       "plural": "Eimer",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔaɪ̯mɐ]",
       "register": [
         "All"
@@ -109968,11 +110486,11 @@
     {
       "id": "190a40cb-022b-4ea1-913a-b99efcc0dea7",
       "part-of-speech": "noun",
-      "english": "pretext",
+      "english": "excuse",
       "german": "Ausrede",
       "gender": "feminine",
       "plural": "Ausreden",
-      "cefr": "B2",
+      "cefr": "B1",
       "ipa": "[ˈʔaʊ̯sˌʁeːdə]",
       "register": [
         "All"
@@ -110881,7 +111399,7 @@
     {
       "id": "a6741510-5a96-46fa-823b-9f1311d0e693",
       "part-of-speech": "noun",
-      "english": "chemical species",
+      "english": "species",
       "german": "Spezies",
       "gender": "feminine",
       "plural": "Spezies",
@@ -112670,12 +113188,26 @@
     {
       "id": "1ec988e8-964b-4311-b885-e927c7aa6400",
       "part-of-speech": "noun",
-      "english": "memory",
+      "english": "souvenir, keepsake",
       "german": "Andenken",
       "gender": "neuter",
       "plural": "Andenken",
       "cefr": "B2",
       "ipa": "[ˈʔanˌdɛŋkn̩]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "43217ce6-f6d0-489d-a264-c473d2bcbc75",
+      "part-of-speech": "noun",
+      "english": "memory, remembrance",
+      "german": "Andenken",
+      "gender": "neuter",
+      "plural": "Andenken",
+      "cefr": "C1",
+      "ipa": "[ˈʔanˌdɛŋkn̩]",
+      "context": "in memory of someone",
       "register": [
         "All"
       ]
@@ -114508,10 +115040,23 @@
     {
       "id": "5842f28a-b348-4086-87aa-4c8b5711349d",
       "part-of-speech": "verb",
-      "english": "attract",
+      "english": "captivate",
       "german": "fesseln",
       "cefr": "B2",
       "ipa": "[ˈfɛsl̩n]",
+      "context": "a book, a film",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "878dd6dd-8573-4e05-8a67-8daddbf6072e",
+      "part-of-speech": "verb",
+      "english": "tie up",
+      "german": "fesseln",
+      "cefr": "B2",
+      "ipa": "[ˈfɛsl̩n]",
+      "context": "a prisoner",
       "register": [
         "All"
       ]
@@ -116105,7 +116650,7 @@
     {
       "id": "764247a3-1a58-4b04-bffe-19e5c8d2660b",
       "part-of-speech": "noun",
-      "english": "grid",
+      "english": "bars, grating",
       "german": "Gitter",
       "gender": "neuter",
       "plural": "Gitter",
@@ -116281,12 +116826,27 @@
     {
       "id": "91d9062d-6d77-4c13-a1f0-1f59acad67c3",
       "part-of-speech": "noun",
-      "english": "cord",
+      "english": "leash",
       "german": "Leine",
       "gender": "feminine",
       "plural": "Leinen",
       "cefr": "B2",
       "ipa": "[ˈlaɪ̯nə]",
+      "context": "a dog",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "4694bc51-4e8a-429f-8283-7cf9870fbcf3",
+      "part-of-speech": "noun",
+      "english": "line",
+      "german": "Leine",
+      "gender": "feminine",
+      "plural": "Leinen",
+      "cefr": "B2",
+      "ipa": "[ˈlaɪ̯nə]",
+      "context": "laundry",
       "register": [
         "All"
       ]
@@ -123130,7 +123690,7 @@
     {
       "id": "e80074cc-b715-4ab0-b22a-5a3b75edef81",
       "part-of-speech": "adverb",
-      "english": "in the first place",
+      "english": "first of all",
       "german": "zunächst mal",
       "cefr": "B2",
       "ipa": "[tsuˈnɛːçst maːl]",
@@ -124914,7 +125474,7 @@
     {
       "id": "aa6854b3-a8ae-46e0-8920-81bca02d66d1",
       "part-of-speech": "adverb",
-      "english": "as usual",
+      "english": "as ever, as always",
       "german": "wie eh und je",
       "cefr": "B2",
       "ipa": "[viː ˈʔeː ʔʊnt ˈjeː]",
@@ -124958,12 +125518,40 @@
     {
       "id": "034fe6c3-465c-41fe-8317-c8a4a01da18a",
       "part-of-speech": "verb",
-      "english": "arrive",
+      "english": "arrive, reach",
       "german": "anlangen",
-      "cefr": "B2",
+      "cefr": "C1",
       "ipa": "[ˈʔanˌlaŋən]",
+      "context": "a destination",
       "register": [
-        "All"
+        "gehoben"
+      ]
+    },
+    {
+      "id": "d9f76a47-1a49-434d-9ac0-7047efd8d1bb",
+      "part-of-speech": "verb",
+      "english": "concern",
+      "german": "anlangen",
+      "cefr": "C2",
+      "ipa": "[ˈʔanˌlaŋən]",
+      "context": "was … anlangt",
+      "register": [
+        "gehoben"
+      ]
+    },
+    {
+      "id": "fcc4e22f-c798-4dce-9f97-f26b9a2ed306",
+      "part-of-speech": "verb",
+      "english": "touch",
+      "german": "anlangen",
+      "cefr": "C2",
+      "ipa": "[ˈʔanˌlaŋən]",
+      "context": "Regional: southern Germany, Austria",
+      "register": [
+        "umgangssprachlich",
+        "salopp",
+        "derb",
+        "vulgär"
       ]
     },
     {
@@ -128012,7 +128600,7 @@
       "german": "auffinden",
       "cefr": "B2",
       "ipa": "[ˈʔaʊ̯fˌfɪndn̩]",
-      "context": "e.g. a body",
+      "context": "a body, a missing person",
       "register": [
         "All"
       ]
@@ -128177,6 +128765,21 @@
       "plural": "Blasen",
       "cefr": "B2",
       "ipa": "[ˈblaːzə]",
+      "context": "on the skin",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "13acfcdc-ee9a-4218-b12f-200d7f4c4f30",
+      "part-of-speech": "noun",
+      "english": "bubble",
+      "german": "Blase",
+      "gender": "feminine",
+      "plural": "Blasen",
+      "cefr": "B2",
+      "ipa": "[ˈblaːzə]",
+      "context": "soap, air",
       "register": [
         "All"
       ]
@@ -128368,10 +128971,22 @@
     {
       "id": "9f9a7c95-08ba-4cb3-adb0-88f3dbafdf14",
       "part-of-speech": "adjective",
-      "english": "barely, fleetingly",
+      "english": "fleeting, cursory",
       "german": "flüchtig",
       "cefr": "B2",
       "ipa": "[ˈflʏçtʰɪç]",
+      "register": [
+        "All"
+      ]
+    },
+    {
+      "id": "819e72de-ce71-4eca-a2b5-b78050c36302",
+      "part-of-speech": "adjective",
+      "english": "on the run",
+      "german": "flüchtig",
+      "cefr": "B2",
+      "ipa": "[ˈflʏçtʰɪç]",
+      "context": "a suspect",
       "register": [
         "All"
       ]
@@ -133021,7 +133636,7 @@
       "part-of-speech": "preposition",
       "english": "regarding, concerning",
       "german": "bezüglich",
-      "cefr": "C1",
+      "cefr": "B2",
       "ipa": "[bəˈtsyːklɪç]",
       "context": "+ genitive",
       "register": [
@@ -134188,7 +134803,6 @@
       "german": "alleinstehend",
       "cefr": "B2",
       "ipa": "[ʔaˈlaɪ̯nˌʃteːənt]",
-      "context": "formerly written allein stehend; as a noun: der/die Alleinstehende",
       "register": [
         "All"
       ]
@@ -134222,7 +134836,6 @@
       "german": "allerhand",
       "cefr": "B2",
       "ipa": "[ˈʔalɐˈhant]",
-      "context": "never declined: allerhand Probleme; Das ist ja allerhand! That's a bit much!",
       "register": [
         "All"
       ]
